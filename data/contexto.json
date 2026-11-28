@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-11-28T07:58:00-03:00",
- "resumen": "Sábado 28 de noviembre: el Paraná sigue bajando despacio en Santa Fe, con 5,67 m en el puerto el viernes a las 18 h (Prefectura), por debajo de la evacuación (5,70 m) y unos 37 cm sobre la alerta; continúan 315 personas asistidas en Alto Verde y Colastiné Sur y el sistema de defensas sigue cerrado. Yacyretá mantiene abierto el vertedero principal con un efluente de unos 27.500 m³/s, mientras Itaipú erogó unos 9.600 m³/s en aguas medias altas; el INA no descarta incrementos en 7 a 15 días si llueve sobre el Alto Paraná. La nueva tabla del INA (27/11) ve a Santa Fe en 5,54 m el 1/12 y a Rosario en 5,04 m, apenas sobre su alerta (5,00 m), con un leve ascenso en Corrientes (5,92 m) y niveles cercanos a la evacuación en Reconquista y La Paz en sus valores máximos.",
+ "actualizado": "2026-11-28T20:05:00-03:00",
+ "resumen": "Sábado 28 de noviembre: el Paraná sigue bajando de a poco en Santa Fe, con 5,64 m en el puerto a las 6 h (Prefectura), unos 3 cm menos que el día anterior, por debajo del nivel de evacuación (5,70 m) y todavía sobre la alerta; continúan 315 personas asistidas en Alto Verde y Colastiné Sur y el sistema de defensas sigue operando, con bombas y módulos en ampliación. Yacyretá mantiene el vertedero principal abierto con unos 27.500 m³/s de efluente e Itaipú erogó unos 9.600 m³/s según el último reporte del INA (27/11), sin datos nuevos de represas hoy. Corrientes repuntó (5,73 m) y Rosario ronda los 4,98 m, a centímetros de su alerta de 5,00 m; el INA publicará nuevo pronóstico el martes 1/12 y no descarta subas si llueve sobre el Alto Paraná.",
  "represas": [
   {
    "nombre": "Itaipú",
@@ -43,7 +43,7 @@
      "max": 6.2
     }
    ],
-   "nota": "Tabla del INA del viernes 27/11 (preliminar al 1/12 y tendencia al 8/12); valores centrales con rango mínimo-máximo. Corrientes marcó 5,65 m el 27/11; el central queda bajo la alerta (6,50 m) y bajo la evacuación (7,00 m). Próxima actualización: 1/12."
+   "nota": "Tabla del INA del viernes 27/11 (preliminar al 1/12 y tendencia al 8/12); valores centrales con rango mínimo-máximo. Corrientes marcó 5,65 m el 27/11; el central queda bajo la alerta (6,50 m) y bajo la evacuación (7,00 m). Próxima actualización: 1/12. Pendiente la actualización del INA del martes 1/12."
   },
   "20": {
    "emitido": "2026-11-27",
@@ -62,7 +62,7 @@
      "max": 6.2
     }
    ],
-   "nota": "Tabla del INA del viernes 27/11 (preliminar al 1/12 y tendencia al 8/12); valores centrales con rango mínimo-máximo. Barranqueras marcó 5,56 m el 27/11; el central queda bajo la alerta (6,00 m), aunque el máximo (6,20 m) la supera. Próxima actualización: 1/12."
+   "nota": "Tabla del INA del viernes 27/11 (preliminar al 1/12 y tendencia al 8/12); valores centrales con rango mínimo-máximo. Barranqueras marcó 5,56 m el 27/11; el central queda bajo la alerta (6,00 m), aunque el máximo (6,20 m) la supera. Próxima actualización: 1/12. Pendiente la actualización del INA del martes 1/12."
   },
   "23": {
    "emitido": "2026-11-27",
@@ -81,7 +81,7 @@
      "max": 5.8
     }
    ],
-   "nota": "Tabla del INA del viernes 27/11 (preliminar al 1/12 y tendencia al 8/12); valores centrales con rango mínimo-máximo. Goya marcó 5,37 m el 27/11; el central supera la alerta (5,20 m) y queda bajo la evacuación (5,70 m), que el máximo alcanza o supera. Próxima actualización: 1/12."
+   "nota": "Tabla del INA del viernes 27/11 (preliminar al 1/12 y tendencia al 8/12); valores centrales con rango mínimo-máximo. Goya marcó 5,37 m el 27/11; el central supera la alerta (5,20 m) y queda bajo la evacuación (5,70 m), que el máximo alcanza o supera. Próxima actualización: 1/12. Pendiente la actualización del INA del martes 1/12."
   },
   "24": {
    "emitido": "2026-11-27",
@@ -100,7 +100,7 @@
      "max": 5.5
     }
    ],
-   "nota": "Tabla del INA del viernes 27/11 (preliminar al 1/12 y tendencia al 8/12); valores centrales con rango mínimo-máximo. Reconquista marcó 5,18 m el 27/11; el central apenas supera la alerta (5,10 m) y el máximo supera la evacuación (5,30 m). Próxima actualización: 1/12."
+   "nota": "Tabla del INA del viernes 27/11 (preliminar al 1/12 y tendencia al 8/12); valores centrales con rango mínimo-máximo. Reconquista marcó 5,18 m el 27/11; el central apenas supera la alerta (5,10 m) y el máximo supera la evacuación (5,30 m). Próxima actualización: 1/12. Pendiente la actualización del INA del martes 1/12."
   },
   "26": {
    "emitido": "2026-11-27",
@@ -119,7 +119,7 @@
      "max": 6.2
     }
    ],
-   "nota": "Tabla del INA del viernes 27/11 (preliminar al 1/12 y tendencia al 8/12); valores centrales con rango mínimo-máximo. La Paz marcó 5,99 m el 27/11; el central supera la alerta (5,80 m) y queda bajo la evacuación (6,15 m), que el máximo supera. Próxima actualización: 1/12."
+   "nota": "Tabla del INA del viernes 27/11 (preliminar al 1/12 y tendencia al 8/12); valores centrales con rango mínimo-máximo. La Paz marcó 5,99 m el 27/11; el central supera la alerta (5,80 m) y queda bajo la evacuación (6,15 m), que el máximo supera. Próxima actualización: 1/12. Pendiente la actualización del INA del martes 1/12."
   },
   "29": {
    "emitido": "2026-11-27",
@@ -138,7 +138,7 @@
      "max": 5.6
     }
    ],
-   "nota": "Tabla del INA del viernes 27/11 (preliminar al 1/12 y tendencia al 8/12); valores centrales con rango mínimo-máximo. Paraná marcó 5,49 m el 27/11; todo el rango queda en o sobre la evacuación (5,00 m). Próxima actualización: 1/12."
+   "nota": "Tabla del INA del viernes 27/11 (preliminar al 1/12 y tendencia al 8/12); valores centrales con rango mínimo-máximo. Paraná marcó 5,49 m el 27/11; todo el rango queda en o sobre la evacuación (5,00 m). Próxima actualización: 1/12. Pendiente la actualización del INA del martes 1/12."
   },
   "30": {
    "emitido": "2026-11-27",
@@ -157,7 +157,7 @@
      "max": 5.8
     }
    ],
-   "nota": "Tabla del INA del viernes 27/11 (preliminar al 1/12 y tendencia al 8/12); valores centrales con rango mínimo-máximo. Santa Fe marcó 5,70 m el 27/11 según el INA; el central queda sobre la alerta (5,30 m) y bajo la evacuación (5,70 m), que el máximo (5,80 m) supera. Próxima actualización: 1/12."
+   "nota": "Tabla del INA del viernes 27/11 (preliminar al 1/12 y tendencia al 8/12); valores centrales con rango mínimo-máximo. Santa Fe marcó 5,70 m el 27/11 según el INA; el central queda sobre la alerta (5,30 m) y bajo la evacuación (5,70 m), que el máximo (5,80 m) supera. Próxima actualización: 1/12. Pendiente la actualización del INA del martes 1/12."
   },
   "34": {
    "emitido": "2026-11-27",
@@ -176,23 +176,37 @@
      "max": 5.2
     }
    ],
-   "nota": "Tabla del INA del viernes 27/11 (preliminar al 1/12 y tendencia al 8/12); valores centrales con rango mínimo-máximo. Rosario marcó 4,98 m el 27/11; el central supera por poco la alerta (5,00 m) el 1/12 y vuelve a quedar justo debajo el 8/12; evacuación en 5,30 m. Próxima actualización: 1/12."
+   "nota": "Tabla del INA del viernes 27/11 (preliminar al 1/12 y tendencia al 8/12); valores centrales con rango mínimo-máximo. Rosario marcó 4,98 m el 27/11; el central supera por poco la alerta (5,00 m) el 1/12 y vuelve a quedar justo debajo el 8/12; evacuación en 5,30 m. Próxima actualización: 1/12. Pendiente la actualización del INA del martes 1/12."
   }
  },
  "noticias": [
   {
-   "titulo": "El Paraná cierra la semana en bajante y Santa Fe mantiene a sus evacuados",
-   "fuente": "Telefe Santa Fe",
-   "fecha": "2026-11-27",
-   "url": "https://santafe.mitelefe.com/noticias/el-parana-cierra-la-semana-en-bajante-y-santa-fe-mantiene-los-evacuados-pid2573286",
-   "resumen": "A las 18 h el río marcaba 5,67 m en el puerto, bajo el nivel de evacuación. Siguen 285 personas en el centro de Alto Verde y 30 en el de Colastiné Sur, y terminaron las obras de módulos nuevos en Alto Verde."
+   "titulo": "El Paraná bajó a 5,64 m en Santa Fe y terminaron 10 nuevos módulos en Alto Verde",
+   "fuente": "UNO Santa Fe",
+   "fecha": "2026-11-28",
+   "url": "https://www.unosantafe.com.ar/santa-fe/el-rio-parana-564-metros-santa-fe-y-terminaron-10-nuevos-modulos-alto-verde-n10294690.html",
+   "resumen": "A las 6 de la mañana el puerto marcaba 5,64 m según Prefectura. Siguen 315 personas asistidas, 285 en Alto Verde y 30 en Colastiné Sur, se suman módulos de TECHO, se prepara un tercer centro en Colastiné Norte y la semana próxima llegarán cuatro bombas más."
   },
   {
-   "titulo": "El Paraná volvió a bajar en Santa Fe y quedó en 5,68 m, dentro del nivel de alerta",
-   "fuente": "UNO Santa Fe",
+   "titulo": "El Paraná bajó, pero hay 315 evacuados y ya suman 89 módulos en Alto Verde",
+   "fuente": "El Monterizo",
+   "fecha": "2026-11-28",
+   "url": "https://elmonterizo.com/el-parana-bajo-pero-hay-315-evacuados-y-ya-suman-89-modulos-en-alto-verde",
+   "resumen": "El río perdió tres centímetros respecto del día anterior y la cifra de asistidos no cambió: 191 adultos y 124 chicos. Avanza la instalación de viviendas transitorias en Alto Verde."
+  },
+  {
+   "titulo": "Vecinos de la Costa hicieron un abrazo simbólico al terraplén Garello y reclamaron obras",
+   "fuente": "Radio EME",
+   "fecha": "2026-11-28",
+   "url": "https://www.radioeme.com/2026/11/vecinos-de-la-costa-realizaron-un-abrazo-simbolico-al-terraplen-garello-y-reclamaron-obras/",
+   "resumen": "Habitantes de la Costa santafesina piden que se complete el terraplén, con más de 200 metros sin terminar según ellos, y que se refuerce con geotextil. Son reclamos de los vecinos; la nota no reporta filtraciones ni daños."
+  },
+  {
+   "titulo": "Crecida del Paraná: Santa Fe amplió los módulos en Alto Verde y mantiene la asistencia a 315 evacuados",
+   "fuente": "El Litoral",
    "fecha": "2026-11-27",
-   "url": "https://www.unosantafe.com.ar/santa-fe/el-rio-parana-volvio-bajar-santa-fe-llego-los-568-metros-y-se-mantiene-nivel-alerta-n10294598.html",
-   "resumen": "Al mediodía de este viernes el puerto registró 5,68 m, un centímetro menos que en la lectura anterior. Se mantienen 315 personas alojadas y avanzan los operativos de prevención y la ampliación de módulos."
+   "url": "https://www.ellitoral.com/area-metropolitana/municipalidaddesantafe-rioparana-altoverde-colastinesur-puertodesantafe-prefecturanavalargentina-riosalado-techo_0_sHVmNI0NgE.html",
+   "resumen": "Con 5,67 m en el puerto a las 18 h, la ciudad sigue asistiendo a 315 personas y suma módulos y bombeo. El Salado en Recreo está en 2,77 m."
   },
   {
    "titulo": "Santa Fe respira pero Rosario se acerca a la alerta: \"dependemos de las lluvias en la cuenca\"",
@@ -207,20 +221,6 @@
    "fecha": "2026-11-27",
    "url": "https://master.com.ar/crecida-del-parana-cuando-llegara-el-aumento-del-rio-a-chaco-y-corrientes-tras-la-apertura-de-yacyreta/",
    "resumen": "Con las 18 compuertas del vertedero abiertas, la APA anticipa que Barranqueras podría acercarse otra vez a los 6 m. El INA proyecta unos 5,9 m para el 1/12 y en Corrientes una suba que no llegaría a la alerta."
-  },
-  {
-   "titulo": "APA anticipó una nueva crecida del río Paraná y pidió mantener la alerta por las lluvias",
-   "fuente": "Diario Norte (vía Examedia)",
-   "fecha": "2026-11-27",
-   "url": "https://examedia.com.ar/portada/post/88313936",
-   "resumen": "El titular de la APA del Chaco dice que la apertura de compuertas en Yacyretá llevará el caudal a unos 26.000 m³/s y que el repunte llegaría al Chaco ribereño en una o dos semanas, con Barranqueras cerca de 6 m. Advierte que la cuenca está cargada y que seguirán las lluvias."
-  },
-  {
-   "titulo": "Yacyretá volvió a abrir compuertas y emitió una alerta hidrológica por la crecida del Paraná",
-   "fuente": "Elonce",
-   "fecha": "2026-11-26",
-   "url": "https://www.elonce.com/sociedad/yacyreta-volvio-a-abrir-compuertas-y-emitio-una-alerta-hidrologica-por-la-crecida-del-parana.htm",
-   "resumen": "La EBY abrió las 18 compuertas del vertedero principal ante un afluente de unos 24.500 m³/s que subiría a 25.000–26.000, y en Isla Apipé (Corrientes) deberán reevaluar a las familias que habían vuelto a sus casas."
   }
  ],
  "fuentes_consultadas": [
@@ -228,11 +228,11 @@
   "https://www.ina.gob.ar/alerta/",
   "https://alerta.ina.gob.ar/ina/06-INFORMES/diario/pdf/reporte_diario_2026-11-27.pdf (el del 28/11 todavía no estaba publicado)",
   "https://www.eby.gov.py/alerta-hidrologico-n08-noviembre/",
-  "https://santafe.mitelefe.com/noticias/el-parana-cierra-la-semana-en-bajante-y-santa-fe-mantiene-los-evacuados-pid2573286",
-  "https://www.unosantafe.com.ar/santa-fe/el-rio-parana-volvio-bajar-santa-fe-llego-los-568-metros-y-se-mantiene-nivel-alerta-n10294598.html",
   "https://www.rosario3.com/informaciongeneral/el-rio-parana-dio-una-tregua-en-santa-fe-capital-pero-en-rosario-se-acerca-al-nivel-de-alerta-20261127-0033.html",
   "https://master.com.ar/crecida-del-parana-cuando-llegara-el-aumento-del-rio-a-chaco-y-corrientes-tras-la-apertura-de-yacyreta/",
-  "https://examedia.com.ar/portada/post/88313936",
-  "https://www.elonce.com/sociedad/yacyreta-volvio-a-abrir-compuertas-y-emitio-una-alerta-hidrologica-por-la-crecida-del-parana.htm"
+  "https://www.unosantafe.com.ar/santa-fe/el-rio-parana-564-metros-santa-fe-y-terminaron-10-nuevos-modulos-alto-verde-n10294690.html",
+  "https://elmonterizo.com/el-parana-bajo-pero-hay-315-evacuados-y-ya-suman-89-modulos-en-alto-verde",
+  "https://www.radioeme.com/2026/11/vecinos-de-la-costa-realizaron-un-abrazo-simbolico-al-terraplen-garello-y-reclamaron-obras/",
+  "https://www.ellitoral.com/area-metropolitana/municipalidaddesantafe-rioparana-altoverde-colastinesur-puertodesantafe-prefecturanavalargentina-riosalado-techo_0_sHVmNI0NgE.html"
  ]
 }
