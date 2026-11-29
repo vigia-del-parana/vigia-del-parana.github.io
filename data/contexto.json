@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-11-28T20:05:00-03:00",
- "resumen": "Sábado 28 de noviembre: el Paraná sigue bajando de a poco en Santa Fe, con 5,64 m en el puerto a las 6 h (Prefectura), unos 3 cm menos que el día anterior, por debajo del nivel de evacuación (5,70 m) y todavía sobre la alerta; continúan 315 personas asistidas en Alto Verde y Colastiné Sur y el sistema de defensas sigue operando, con bombas y módulos en ampliación. Yacyretá mantiene el vertedero principal abierto con unos 27.500 m³/s de efluente e Itaipú erogó unos 9.600 m³/s según el último reporte del INA (27/11), sin datos nuevos de represas hoy. Corrientes repuntó (5,73 m) y Rosario ronda los 4,98 m, a centímetros de su alerta de 5,00 m; el INA publicará nuevo pronóstico el martes 1/12 y no descarta subas si llueve sobre el Alto Paraná.",
+ "actualizado": "2026-11-29T08:10:00-03:00",
+ "resumen": "Domingo 29 de noviembre: el Paraná sigue bajando despacio en Santa Fe, con 5,62 m en el puerto a las 18 h del sábado (Prefectura), por debajo del nivel de evacuación (5,70 m) y todavía sobre la alerta; 315 personas continúan asistidas en Alto Verde y Colastiné Sur y la Municipalidad prepara un tercer centro en Colastiné Norte y cuatro bombas más para la semana próxima. Yacyretá mantiene el vertedero principal abierto con unos 27.500 m³/s de efluente e Itaipú erogó unos 9.600 m³/s según el último reporte del INA (27/11), sin datos nuevos de represas hoy. Corrientes subió a 5,73 m y Rosario sigue en 4,98 m, a centímetros de su alerta de 5,00 m; el INA no publicó pronóstico nuevo (la tabla vigente es la del 27/11) y el próximo es el martes 1/12. El INA espera un descenso gradual, con niveles altos las próximas semanas.",
  "represas": [
   {
    "nombre": "Itaipú",
@@ -181,6 +181,13 @@
  },
  "noticias": [
   {
+   "titulo": "Santa Fe suma un tercer centro de evacuación en Colastiné Norte con 315 personas asistidas",
+   "fuente": "Infobae",
+   "fecha": "2026-11-29",
+   "url": "https://www.infobae.com/sociedad/2026/11/29/sumaran-un-nuevo-centro-de-evacuacion-en-santa-fe-luego-de-que-alertaran-por-una-nueva-crecida-en-el-rio-parana/",
+   "resumen": "La ciudad prepara otro centro con unos 40 módulos mientras siguen 315 evacuados y el puerto marcó 5,62 m el sábado a las 18 h. El INA anticipa un descenso paulatino, con niveles altos las próximas semanas y probabilidad de lluvias por encima de lo normal entre diciembre y febrero."
+  },
+  {
    "titulo": "El Paraná bajó a 5,64 m en Santa Fe y terminaron 10 nuevos módulos en Alto Verde",
    "fuente": "UNO Santa Fe",
    "fecha": "2026-11-28",
@@ -214,25 +221,18 @@
    "fecha": "2026-11-27",
    "url": "https://www.rosario3.com/informaciongeneral/el-rio-parana-dio-una-tregua-en-santa-fe-capital-pero-en-rosario-se-acerca-al-nivel-de-alerta-20261127-0033.html",
    "resumen": "Una funcionaria explica que hay un leve repunte en Corrientes por las lluvias del fin de semana y que Yacyretá eroga 26.000 a 27.000 m³/s. En Santa Fe, con el anillo de defensa cerrado, la preocupación pasa por las tormentas locales."
-  },
-  {
-   "titulo": "Crecida del Paraná: cuándo llegará el aumento a Chaco y Corrientes tras la apertura de Yacyretá",
-   "fuente": "Master FM (Resistencia)",
-   "fecha": "2026-11-27",
-   "url": "https://master.com.ar/crecida-del-parana-cuando-llegara-el-aumento-del-rio-a-chaco-y-corrientes-tras-la-apertura-de-yacyreta/",
-   "resumen": "Con las 18 compuertas del vertedero abiertas, la APA anticipa que Barranqueras podría acercarse otra vez a los 6 m. El INA proyecta unos 5,9 m para el 1/12 y en Corrientes una suba que no llegaría a la alerta."
   }
  ],
  "fuentes_consultadas": [
-  "https://www.ina.gob.ar/archivos/alerta/TabProno20261127.pdf (tabla de pronósticos del INA del 27/11, fuente de la tabla por ciudad)",
+  "https://www.infobae.com/sociedad/2026/11/29/sumaran-un-nuevo-centro-de-evacuacion-en-santa-fe-luego-de-que-alertaran-por-una-nueva-crecida-en-el-rio-parana/",
+  "https://www.ina.gob.ar/archivos/alerta/TabProno20261127.pdf (tabla de pronósticos del INA del 27/11, sigue vigente; no hay tabla nueva)",
   "https://www.ina.gob.ar/alerta/",
   "https://alerta.ina.gob.ar/ina/06-INFORMES/diario/pdf/reporte_diario_2026-11-27.pdf (el del 28/11 todavía no estaba publicado)",
   "https://www.eby.gov.py/alerta-hidrologico-n08-noviembre/",
-  "https://www.rosario3.com/informaciongeneral/el-rio-parana-dio-una-tregua-en-santa-fe-capital-pero-en-rosario-se-acerca-al-nivel-de-alerta-20261127-0033.html",
-  "https://master.com.ar/crecida-del-parana-cuando-llegara-el-aumento-del-rio-a-chaco-y-corrientes-tras-la-apertura-de-yacyreta/",
   "https://www.unosantafe.com.ar/santa-fe/el-rio-parana-564-metros-santa-fe-y-terminaron-10-nuevos-modulos-alto-verde-n10294690.html",
   "https://elmonterizo.com/el-parana-bajo-pero-hay-315-evacuados-y-ya-suman-89-modulos-en-alto-verde",
   "https://www.radioeme.com/2026/11/vecinos-de-la-costa-realizaron-un-abrazo-simbolico-al-terraplen-garello-y-reclamaron-obras/",
-  "https://www.ellitoral.com/area-metropolitana/municipalidaddesantafe-rioparana-altoverde-colastinesur-puertodesantafe-prefecturanavalargentina-riosalado-techo_0_sHVmNI0NgE.html"
+  "https://www.ellitoral.com/area-metropolitana/municipalidaddesantafe-rioparana-altoverde-colastinesur-puertodesantafe-prefecturanavalargentina-riosalado-techo_0_sHVmNI0NgE.html",
+  "https://www.rosario3.com/informaciongeneral/el-rio-parana-dio-una-tregua-en-santa-fe-capital-pero-en-rosario-se-acerca-al-nivel-de-alerta-20261127-0033.html"
  ]
 }
