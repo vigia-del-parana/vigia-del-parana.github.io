@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-11-29T08:10:00-03:00",
- "resumen": "Domingo 29 de noviembre: el Paraná sigue bajando despacio en Santa Fe, con 5,62 m en el puerto a las 18 h del sábado (Prefectura), por debajo del nivel de evacuación (5,70 m) y todavía sobre la alerta; 315 personas continúan asistidas en Alto Verde y Colastiné Sur y la Municipalidad prepara un tercer centro en Colastiné Norte y cuatro bombas más para la semana próxima. Yacyretá mantiene el vertedero principal abierto con unos 27.500 m³/s de efluente e Itaipú erogó unos 9.600 m³/s según el último reporte del INA (27/11), sin datos nuevos de represas hoy. Corrientes subió a 5,73 m y Rosario sigue en 4,98 m, a centímetros de su alerta de 5,00 m; el INA no publicó pronóstico nuevo (la tabla vigente es la del 27/11) y el próximo es el martes 1/12. El INA espera un descenso gradual, con niveles altos las próximas semanas.",
+ "actualizado": "2026-11-29T19:55:00-03:00",
+ "resumen": "Domingo 29 de noviembre por la noche: el Paraná sigue bajando despacio en Santa Fe (5,62 m en el puerto el sábado a las 18 h, bajo la evacuación de 5,70 m y sobre la alerta), con 315 personas asistidas y un tercer centro en preparación en Colastiné Norte. Aguas arriba el río todavía crece en Corrientes: Itatí llegó a 6,37 m con agua sobre la costanera; Paraná (5,44 m) y La Paz (5,97 m) siguen sobre sus niveles de alerta o evacuación y Rosario está en 4,98 m, a centímetros de su alerta de 5,00 m. Hoy no se pudieron leer los partes de las represas ni una tabla nueva del INA: siguen vigentes los datos del 27/11 (Yacyretá con vertedero principal abierto) y el próximo pronóstico del INA es el martes 1/12.",
  "represas": [
   {
    "nombre": "Itaipú",
@@ -188,18 +188,18 @@
    "resumen": "La ciudad prepara otro centro con unos 40 módulos mientras siguen 315 evacuados y el puerto marcó 5,62 m el sábado a las 18 h. El INA anticipa un descenso paulatino, con niveles altos las próximas semanas y probabilidad de lluvias por encima de lo normal entre diciembre y febrero."
   },
   {
+   "titulo": "El Paraná volvió a crecer en Itatí: 6,37 m y agua sobre la costanera",
+   "fuente": "Elonce",
+   "fecha": "2026-11-29",
+   "url": "https://www.elonce.com/sociedad/el-rio-parana-volvio-a-crecer-en-itati-y-llego-a-6-37-metros-el-agua-avanzo-sobre-la-costanera.htm",
+   "resumen": "En Itatí (Corrientes) el agua cubrió la costanera y sectores bajos de un barrio. En Paraná el río bajó a 5,44 m el sábado, aún sobre el nivel de evacuación local; Defensa Civil entrerriana reporta familias autoevacuadas en Paraná, La Paz, Las Cuevas y Victoria."
+  },
+  {
    "titulo": "El Paraná bajó a 5,64 m en Santa Fe y terminaron 10 nuevos módulos en Alto Verde",
    "fuente": "UNO Santa Fe",
    "fecha": "2026-11-28",
    "url": "https://www.unosantafe.com.ar/santa-fe/el-rio-parana-564-metros-santa-fe-y-terminaron-10-nuevos-modulos-alto-verde-n10294690.html",
    "resumen": "A las 6 de la mañana el puerto marcaba 5,64 m según Prefectura. Siguen 315 personas asistidas, 285 en Alto Verde y 30 en Colastiné Sur, se suman módulos de TECHO, se prepara un tercer centro en Colastiné Norte y la semana próxima llegarán cuatro bombas más."
-  },
-  {
-   "titulo": "El Paraná bajó, pero hay 315 evacuados y ya suman 89 módulos en Alto Verde",
-   "fuente": "El Monterizo",
-   "fecha": "2026-11-28",
-   "url": "https://elmonterizo.com/el-parana-bajo-pero-hay-315-evacuados-y-ya-suman-89-modulos-en-alto-verde",
-   "resumen": "El río perdió tres centímetros respecto del día anterior y la cifra de asistidos no cambió: 191 adultos y 124 chicos. Avanza la instalación de viviendas transitorias en Alto Verde."
   },
   {
    "titulo": "Vecinos de la Costa hicieron un abrazo simbólico al terraplén Garello y reclamaron obras",
@@ -209,11 +209,11 @@
    "resumen": "Habitantes de la Costa santafesina piden que se complete el terraplén, con más de 200 metros sin terminar según ellos, y que se refuerce con geotextil. Son reclamos de los vecinos; la nota no reporta filtraciones ni daños."
   },
   {
-   "titulo": "Crecida del Paraná: Santa Fe amplió los módulos en Alto Verde y mantiene la asistencia a 315 evacuados",
-   "fuente": "El Litoral",
+   "titulo": "Advierten una nueva suba del Paraná a comienzos de diciembre en Corrientes",
+   "fuente": "Radio Amanecer",
    "fecha": "2026-11-27",
-   "url": "https://www.ellitoral.com/area-metropolitana/municipalidaddesantafe-rioparana-altoverde-colastinesur-puertodesantafe-prefecturanavalargentina-riosalado-techo_0_sHVmNI0NgE.html",
-   "resumen": "Con 5,67 m en el puerto a las 18 h, la ciudad sigue asistiendo a 315 personas y suma módulos y bombeo. El Salado en Recreo está en 2,77 m."
+   "url": "https://radioamanecer.com.ar/advierten-por-nuevas-crecidas-del-parana-diciembre-y-enero-seran-meses-de-lluvias-intensas/",
+   "resumen": "Una ingeniera anticipa que el río volvería a subir a inicios de diciembre aguas arriba, con valores cercanos a alerta y evacuación en Corrientes y Paso de la Patria, y que la onda llegaría a Reconquista unas dos semanas después. Es una estimación de la especialista, no un pronóstico oficial."
   },
   {
    "titulo": "Santa Fe respira pero Rosario se acerca a la alerta: \"dependemos de las lluvias en la cuenca\"",
@@ -225,14 +225,11 @@
  ],
  "fuentes_consultadas": [
   "https://www.infobae.com/sociedad/2026/11/29/sumaran-un-nuevo-centro-de-evacuacion-en-santa-fe-luego-de-que-alertaran-por-una-nueva-crecida-en-el-rio-parana/",
-  "https://www.ina.gob.ar/archivos/alerta/TabProno20261127.pdf (tabla de pronósticos del INA del 27/11, sigue vigente; no hay tabla nueva)",
-  "https://www.ina.gob.ar/alerta/",
-  "https://alerta.ina.gob.ar/ina/06-INFORMES/diario/pdf/reporte_diario_2026-11-27.pdf (el del 28/11 todavía no estaba publicado)",
-  "https://www.eby.gov.py/alerta-hidrologico-n08-noviembre/",
+  "https://www.elonce.com/sociedad/el-rio-parana-volvio-a-crecer-en-itati-y-llego-a-6-37-metros-el-agua-avanzo-sobre-la-costanera.htm",
   "https://www.unosantafe.com.ar/santa-fe/el-rio-parana-564-metros-santa-fe-y-terminaron-10-nuevos-modulos-alto-verde-n10294690.html",
-  "https://elmonterizo.com/el-parana-bajo-pero-hay-315-evacuados-y-ya-suman-89-modulos-en-alto-verde",
   "https://www.radioeme.com/2026/11/vecinos-de-la-costa-realizaron-un-abrazo-simbolico-al-terraplen-garello-y-reclamaron-obras/",
-  "https://www.ellitoral.com/area-metropolitana/municipalidaddesantafe-rioparana-altoverde-colastinesur-puertodesantafe-prefecturanavalargentina-riosalado-techo_0_sHVmNI0NgE.html",
-  "https://www.rosario3.com/informaciongeneral/el-rio-parana-dio-una-tregua-en-santa-fe-capital-pero-en-rosario-se-acerca-al-nivel-de-alerta-20261127-0033.html"
+  "https://radioamanecer.com.ar/advierten-por-nuevas-crecidas-del-parana-diciembre-y-enero-seran-meses-de-lluvias-intensas/",
+  "https://www.rosario3.com/informaciongeneral/el-rio-parana-dio-una-tregua-en-santa-fe-capital-pero-en-rosario-se-acerca-al-nivel-de-alerta-20261127-0033.html",
+  "https://www.ina.gob.ar/archivos/alerta/TabProno20261127.pdf (tabla del INA del 27/11; hoy no se pudo acceder a ina.gob.ar ni eby.gov.py, se conservan los datos anteriores)"
  ]
 }
