@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-11-29T19:55:00-03:00",
- "resumen": "Domingo 29 de noviembre por la noche: el Paraná sigue bajando despacio en Santa Fe (5,62 m en el puerto el sábado a las 18 h, bajo la evacuación de 5,70 m y sobre la alerta), con 315 personas asistidas y un tercer centro en preparación en Colastiné Norte. Aguas arriba el río todavía crece en Corrientes: Itatí llegó a 6,37 m con agua sobre la costanera; Paraná (5,44 m) y La Paz (5,97 m) siguen sobre sus niveles de alerta o evacuación y Rosario está en 4,98 m, a centímetros de su alerta de 5,00 m. Hoy no se pudieron leer los partes de las represas ni una tabla nueva del INA: siguen vigentes los datos del 27/11 (Yacyretá con vertedero principal abierto) y el próximo pronóstico del INA es el martes 1/12.",
+ "actualizado": "2026-11-30T08:05:00-03:00",
+ "resumen": "Lunes 30 de noviembre por la mañana: el Paraná sigue bajando despacio en Santa Fe (5,58 a 5,59 m en el puerto, bajo la evacuación de 5,70 m y sobre la alerta de 5,30 m), con 315 personas asistidas en Alto Verde y Colastiné Sur y módulos de TECHO en camino a Colastiné Norte. Aguas arriba todavía sube: Corrientes marca 6,07 m (alerta 6,50 m) y Rosario está en 4,95 m, a 5 cm de su alerta; Paraná y La Paz siguen sobre sus niveles de evacuación o alerta, mientras Reconquista se estabilizó en 5,10 m. Esta corrida no pudo leer los partes de INA, EBY e Itaipú: siguen vigentes los datos de las represas del 27/11 (Yacyretá con vertedero principal abierto) y el próximo pronóstico del INA es el martes 1/12.",
  "represas": [
   {
    "nombre": "Itaipú",
@@ -181,6 +181,34 @@
  },
  "noticias": [
   {
+   "titulo": "El Paraná volvió a bajar en Santa Fe: 5,58 m este lunes y niveles de la región",
+   "fuente": "Aire de Santa Fe",
+   "fecha": "2026-11-30",
+   "url": "https://www.airedesantafe.com.ar/santa-fe/el-rio-parana-volvio-bajar-santa-fe-cual-es-la-altura-este-lunes-30-noviembre-y-como-estan-los-niveles-la-region-n678517",
+   "resumen": "El puerto santafesino cedió un centímetro y sigue bajo la evacuación y sobre la alerta. Corrientes subió 7 cm hasta 6,07 m, Rosario quedó en 4,95 m y Reconquista en 5,10 m, ambos sin cambios."
+  },
+  {
+   "titulo": "El Paraná bajó a 5,59 m en Santa Fe y 315 personas siguen evacuadas",
+   "fuente": "Radio EME",
+   "fecha": "2026-11-30",
+   "url": "https://www.radioeme.com/2026/11/el-parana-bajo-a-559-metros-en-santa-fe-y-315-personas-siguen-evacuadas/",
+   "resumen": "Según la medición del domingo a las 18 h no hubo nuevos ingresos: 285 asistidos están en Alto Verde y 30 en Colastiné Sur. Se preparan 26 módulos de TECHO en Colastiné Norte y la ciudad suma cuatro bombas preventivas a los 35 puntos de bombeo."
+  },
+  {
+   "titulo": "Reconquista se estacionó en 5,10 m y ya quedó fuera del nivel de evacuación",
+   "fuente": "Reconquista Hoy (vía Examedia)",
+   "fecha": "2026-11-30",
+   "url": "https://www.examedia.com.ar/portada/post/88330162",
+   "resumen": "El puerto bajó 82 cm desde el pico de principios de noviembre y quedan 33 personas afectadas, con dos familias evacuadas y ocho autoevacuadas. Aguas arriba, entre Empedrado e Itatí, algunos puertos todavía crecen."
+  },
+  {
+   "titulo": "Entre Ríos: familias autoevacuadas y aisladas en Paraná, Las Cuevas y Victoria",
+   "fuente": "Examedia (Defensa Civil de Entre Ríos)",
+   "fecha": "2026-11-29",
+   "url": "https://www.examedia.com.ar/portada/post/88329738",
+   "resumen": "Defensa Civil entrerriana informa unas 50 familias autoevacuadas y 74 personas aisladas en Paraná, además de 32 autoevacuados en Victoria. Paraná marca 5,41 m, La Paz 5,95 m y Diamante 5,70 m, todos sobre sus alertas."
+  },
+  {
    "titulo": "Santa Fe suma un tercer centro de evacuación en Colastiné Norte con 315 personas asistidas",
    "fuente": "Infobae",
    "fecha": "2026-11-29",
@@ -193,43 +221,15 @@
    "fecha": "2026-11-29",
    "url": "https://www.elonce.com/sociedad/el-rio-parana-volvio-a-crecer-en-itati-y-llego-a-6-37-metros-el-agua-avanzo-sobre-la-costanera.htm",
    "resumen": "En Itatí (Corrientes) el agua cubrió la costanera y sectores bajos de un barrio. En Paraná el río bajó a 5,44 m el sábado, aún sobre el nivel de evacuación local; Defensa Civil entrerriana reporta familias autoevacuadas en Paraná, La Paz, Las Cuevas y Victoria."
-  },
-  {
-   "titulo": "El Paraná bajó a 5,64 m en Santa Fe y terminaron 10 nuevos módulos en Alto Verde",
-   "fuente": "UNO Santa Fe",
-   "fecha": "2026-11-28",
-   "url": "https://www.unosantafe.com.ar/santa-fe/el-rio-parana-564-metros-santa-fe-y-terminaron-10-nuevos-modulos-alto-verde-n10294690.html",
-   "resumen": "A las 6 de la mañana el puerto marcaba 5,64 m según Prefectura. Siguen 315 personas asistidas, 285 en Alto Verde y 30 en Colastiné Sur, se suman módulos de TECHO, se prepara un tercer centro en Colastiné Norte y la semana próxima llegarán cuatro bombas más."
-  },
-  {
-   "titulo": "Vecinos de la Costa hicieron un abrazo simbólico al terraplén Garello y reclamaron obras",
-   "fuente": "Radio EME",
-   "fecha": "2026-11-28",
-   "url": "https://www.radioeme.com/2026/11/vecinos-de-la-costa-realizaron-un-abrazo-simbolico-al-terraplen-garello-y-reclamaron-obras/",
-   "resumen": "Habitantes de la Costa santafesina piden que se complete el terraplén, con más de 200 metros sin terminar según ellos, y que se refuerce con geotextil. Son reclamos de los vecinos; la nota no reporta filtraciones ni daños."
-  },
-  {
-   "titulo": "Advierten una nueva suba del Paraná a comienzos de diciembre en Corrientes",
-   "fuente": "Radio Amanecer",
-   "fecha": "2026-11-27",
-   "url": "https://radioamanecer.com.ar/advierten-por-nuevas-crecidas-del-parana-diciembre-y-enero-seran-meses-de-lluvias-intensas/",
-   "resumen": "Una ingeniera anticipa que el río volvería a subir a inicios de diciembre aguas arriba, con valores cercanos a alerta y evacuación en Corrientes y Paso de la Patria, y que la onda llegaría a Reconquista unas dos semanas después. Es una estimación de la especialista, no un pronóstico oficial."
-  },
-  {
-   "titulo": "Santa Fe respira pero Rosario se acerca a la alerta: \"dependemos de las lluvias en la cuenca\"",
-   "fuente": "Rosario3",
-   "fecha": "2026-11-27",
-   "url": "https://www.rosario3.com/informaciongeneral/el-rio-parana-dio-una-tregua-en-santa-fe-capital-pero-en-rosario-se-acerca-al-nivel-de-alerta-20261127-0033.html",
-   "resumen": "Una funcionaria explica que hay un leve repunte en Corrientes por las lluvias del fin de semana y que Yacyretá eroga 26.000 a 27.000 m³/s. En Santa Fe, con el anillo de defensa cerrado, la preocupación pasa por las tormentas locales."
   }
  ],
  "fuentes_consultadas": [
+  "https://www.airedesantafe.com.ar/santa-fe/el-rio-parana-volvio-bajar-santa-fe-cual-es-la-altura-este-lunes-30-noviembre-y-como-estan-los-niveles-la-region-n678517",
+  "https://www.radioeme.com/2026/11/el-parana-bajo-a-559-metros-en-santa-fe-y-315-personas-siguen-evacuadas/",
+  "https://www.examedia.com.ar/portada/post/88330162",
+  "https://www.examedia.com.ar/portada/post/88329738",
   "https://www.infobae.com/sociedad/2026/11/29/sumaran-un-nuevo-centro-de-evacuacion-en-santa-fe-luego-de-que-alertaran-por-una-nueva-crecida-en-el-rio-parana/",
   "https://www.elonce.com/sociedad/el-rio-parana-volvio-a-crecer-en-itati-y-llego-a-6-37-metros-el-agua-avanzo-sobre-la-costanera.htm",
-  "https://www.unosantafe.com.ar/santa-fe/el-rio-parana-564-metros-santa-fe-y-terminaron-10-nuevos-modulos-alto-verde-n10294690.html",
-  "https://www.radioeme.com/2026/11/vecinos-de-la-costa-realizaron-un-abrazo-simbolico-al-terraplen-garello-y-reclamaron-obras/",
-  "https://radioamanecer.com.ar/advierten-por-nuevas-crecidas-del-parana-diciembre-y-enero-seran-meses-de-lluvias-intensas/",
-  "https://www.rosario3.com/informaciongeneral/el-rio-parana-dio-una-tregua-en-santa-fe-capital-pero-en-rosario-se-acerca-al-nivel-de-alerta-20261127-0033.html",
-  "https://www.ina.gob.ar/archivos/alerta/TabProno20261127.pdf (tabla del INA del 27/11; hoy no se pudo acceder a ina.gob.ar ni eby.gov.py, se conservan los datos anteriores)"
+  "Sin acceso en esta corrida a ina.gob.ar, alerta.ina.gob.ar, eby.gov.py ni itaipu.gov.py (permiso de lectura no concedido): se conservan los datos de represas y la tabla del INA del 27/11 (https://www.ina.gob.ar/archivos/alerta/TabProno20261127.pdf)."
  ]
 }
