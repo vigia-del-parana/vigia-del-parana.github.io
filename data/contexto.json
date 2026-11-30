@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-11-30T08:05:00-03:00",
- "resumen": "Lunes 30 de noviembre por la mañana: el Paraná sigue bajando despacio en Santa Fe (5,58 a 5,59 m en el puerto, bajo la evacuación de 5,70 m y sobre la alerta de 5,30 m), con 315 personas asistidas en Alto Verde y Colastiné Sur y módulos de TECHO en camino a Colastiné Norte. Aguas arriba todavía sube: Corrientes marca 6,07 m (alerta 6,50 m) y Rosario está en 4,95 m, a 5 cm de su alerta; Paraná y La Paz siguen sobre sus niveles de evacuación o alerta, mientras Reconquista se estabilizó en 5,10 m. Esta corrida no pudo leer los partes de INA, EBY e Itaipú: siguen vigentes los datos de las represas del 27/11 (Yacyretá con vertedero principal abierto) y el próximo pronóstico del INA es el martes 1/12.",
+ "actualizado": "2026-11-30T19:55:00-03:00",
+ "resumen": "Lunes 30 de noviembre por la noche: el Paraná sigue bajando despacio en Santa Fe (5,58 m en el puerto, 4 cm menos que hace 24 h; bajo la evacuación de 5,70 m y sobre la alerta de 5,30 m), con 315 personas asistidas en Alto Verde y Colastiné Sur. Aguas arriba todavía sube: Corrientes marca 6,07 m (alerta 6,50 m), mientras Paraná (5,37 m) y La Paz (5,92 m) bajan lento y siguen sobre sus niveles de evacuación o alerta, y Rosario está en 4,95 m, a 5 cm de su alerta. Esta corrida no pudo leer los partes del INA, la EBY ni Itaipú: siguen vigentes los datos de represas del 27/11 (Yacyretá con vertedero principal abierto) y el próximo pronóstico del INA es el martes 1/12.",
  "represas": [
   {
    "nombre": "Itaipú",
@@ -230,6 +230,6 @@
   "https://www.examedia.com.ar/portada/post/88329738",
   "https://www.infobae.com/sociedad/2026/11/29/sumaran-un-nuevo-centro-de-evacuacion-en-santa-fe-luego-de-que-alertaran-por-una-nueva-crecida-en-el-rio-parana/",
   "https://www.elonce.com/sociedad/el-rio-parana-volvio-a-crecer-en-itati-y-llego-a-6-37-metros-el-agua-avanzo-sobre-la-costanera.htm",
-  "Sin acceso en esta corrida a ina.gob.ar, alerta.ina.gob.ar, eby.gov.py ni itaipu.gov.py (permiso de lectura no concedido): se conservan los datos de represas y la tabla del INA del 27/11 (https://www.ina.gob.ar/archivos/alerta/TabProno20261127.pdf)."
+  "Sin acceso en esta corrida (19:45) a ina.gob.ar, alerta.ina.gob.ar, eby.gov.py ni itaipu.gov.py (lectura de páginas no autorizada): se conservan los datos de represas, la tabla del INA del 27/11 (https://www.ina.gob.ar/archivos/alerta/TabProno20261127.pdf) y las noticias de la corrida de la mañana; las alturas salen de data/alturas.json (18:25)."
  ]
 }
