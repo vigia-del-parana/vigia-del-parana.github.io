@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-11-30T19:55:00-03:00",
- "resumen": "Lunes 30 de noviembre por la noche: el Paraná sigue bajando despacio en Santa Fe (5,58 m en el puerto, 4 cm menos que hace 24 h; bajo la evacuación de 5,70 m y sobre la alerta de 5,30 m), con 315 personas asistidas en Alto Verde y Colastiné Sur. Aguas arriba todavía sube: Corrientes marca 6,07 m (alerta 6,50 m), mientras Paraná (5,37 m) y La Paz (5,92 m) bajan lento y siguen sobre sus niveles de evacuación o alerta, y Rosario está en 4,95 m, a 5 cm de su alerta. Esta corrida no pudo leer los partes del INA, la EBY ni Itaipú: siguen vigentes los datos de represas del 27/11 (Yacyretá con vertedero principal abierto) y el próximo pronóstico del INA es el martes 1/12.",
+ "actualizado": "2026-12-01T08:10:00-03:00",
+ "resumen": "Martes 1 de diciembre: el Paraná sigue bajando despacio en Santa Fe (5,58 m en el puerto el 30/11, 4 cm menos que 24 h antes; bajo la evacuación de 5,70 m y sobre la alerta de 5,30 m), con 315 personas asistidas en Alto Verde y Colastiné Sur y 35 de 54 puntos de bombeo en funcionamiento. En Entre Ríos Paraná (5,37 m) y La Paz (5,92 m) siguen estacionarios sobre sus niveles de evacuación o alerta, y Defensa Civil provincial emitió un aviso amarillo por tormentas para esta tarde en Diamante, La Paz, Paraná, Nogoyá y Villaguay. Yacyretá mantiene el vertedero principal abierto según los últimos datos disponibles (27/11); hoy toca el pronóstico del INA, que todavía no pudimos leer, así que rigen los valores del viernes 27/11.",
  "represas": [
   {
    "nombre": "Itaipú",
@@ -181,18 +181,25 @@
  },
  "noticias": [
   {
-   "titulo": "El Paraná volvió a bajar en Santa Fe: 5,58 m este lunes y niveles de la región",
-   "fuente": "Aire de Santa Fe",
+   "titulo": "El río Paraná marcó 5,55 metros en Santa Fe y se mantiene la atención a 315 personas evacuadas",
+   "fuente": "El Litoral",
    "fecha": "2026-11-30",
-   "url": "https://www.airedesantafe.com.ar/santa-fe/el-rio-parana-volvio-bajar-santa-fe-cual-es-la-altura-este-lunes-30-noviembre-y-como-estan-los-niveles-la-region-n678517",
-   "resumen": "El puerto santafesino cedió un centímetro y sigue bajo la evacuación y sobre la alerta. Corrientes subió 7 cm hasta 6,07 m, Rosario quedó en 4,95 m y Reconquista en 5,10 m, ambos sin cambios."
+   "url": "https://www.ellitoral.com/area-metropolitana/rioparana-santafe-evacuados-altoverde-municipalidaddesantafe-colastinesur-crecida-bombeo_0_zCHSkjXFlb.html",
+   "resumen": "La medición de las 18 h dejó el puerto en 5,55 m y el Salado en 2,69 m en Recreo, sin nuevos ingresos a los centros de asistencia. Se sumaron cuatro bombas en la estación Alvear y de los 54 puntos del sistema de protección hay 35 operando."
   },
   {
-   "titulo": "El Paraná bajó a 5,59 m en Santa Fe y 315 personas siguen evacuadas",
-   "fuente": "Radio EME",
+   "titulo": "Alerta por tormentas en cinco departamentos de Entre Ríos",
+   "fuente": "Examedia (Defensa Civil de Entre Ríos)",
    "fecha": "2026-11-30",
-   "url": "https://www.radioeme.com/2026/11/el-parana-bajo-a-559-metros-en-santa-fe-y-315-personas-siguen-evacuadas/",
-   "resumen": "Según la medición del domingo a las 18 h no hubo nuevos ingresos: 285 asistidos están en Alto Verde y 30 en Colastiné Sur. Se preparan 26 módulos de TECHO en Colastiné Norte y la ciudad suma cuatro bombas preventivas a los 35 puntos de bombeo."
+   "url": "https://www.examedia.com.ar/portada/post/88331643",
+   "resumen": "Defensa Civil entrerriana emitió un aviso amarillo para la tarde del martes 1/12, con ráfagas de hasta 90 km/h y entre 20 y 60 mm en Diamante, La Paz, Nogoyá, Paraná y Villaguay. Paraná sigue en 5,37 m, estacionaria y sobre la evacuación, con 50 familias autoevacuadas y 74 personas aisladas."
+  },
+  {
+   "titulo": "La Municipalidad mantiene la asistencia a 315 evacuados y refuerza las defensas",
+   "fuente": "Agencia Fe",
+   "fecha": "2026-11-30",
+   "url": "https://www.agenciafe.com/nota/404580-La-Municipalidad-mantiene-la-asistencia-a-315-evacuados-y-refuerza-las-defensas",
+   "resumen": "Sin ingresos nuevos el domingo, 285 personas siguen en Alto Verde y 30 en Colastiné Sur, donde ya hay 89 módulos instalados en Alto Verde. La ciudad prevé sumar cuatro bombas más la semana próxima, con apoyo de Cruz Roja, Gendarmería y bomberos voluntarios."
   },
   {
    "titulo": "Reconquista se estacionó en 5,10 m y ya quedó fuera del nivel de evacuación",
@@ -214,22 +221,15 @@
    "fecha": "2026-11-29",
    "url": "https://www.infobae.com/sociedad/2026/11/29/sumaran-un-nuevo-centro-de-evacuacion-en-santa-fe-luego-de-que-alertaran-por-una-nueva-crecida-en-el-rio-parana/",
    "resumen": "La ciudad prepara otro centro con unos 40 módulos mientras siguen 315 evacuados y el puerto marcó 5,62 m el sábado a las 18 h. El INA anticipa un descenso paulatino, con niveles altos las próximas semanas y probabilidad de lluvias por encima de lo normal entre diciembre y febrero."
-  },
-  {
-   "titulo": "El Paraná volvió a crecer en Itatí: 6,37 m y agua sobre la costanera",
-   "fuente": "Elonce",
-   "fecha": "2026-11-29",
-   "url": "https://www.elonce.com/sociedad/el-rio-parana-volvio-a-crecer-en-itati-y-llego-a-6-37-metros-el-agua-avanzo-sobre-la-costanera.htm",
-   "resumen": "En Itatí (Corrientes) el agua cubrió la costanera y sectores bajos de un barrio. En Paraná el río bajó a 5,44 m el sábado, aún sobre el nivel de evacuación local; Defensa Civil entrerriana reporta familias autoevacuadas en Paraná, La Paz, Las Cuevas y Victoria."
   }
  ],
  "fuentes_consultadas": [
-  "https://www.airedesantafe.com.ar/santa-fe/el-rio-parana-volvio-bajar-santa-fe-cual-es-la-altura-este-lunes-30-noviembre-y-como-estan-los-niveles-la-region-n678517",
-  "https://www.radioeme.com/2026/11/el-parana-bajo-a-559-metros-en-santa-fe-y-315-personas-siguen-evacuadas/",
+  "https://www.ellitoral.com/area-metropolitana/rioparana-santafe-evacuados-altoverde-municipalidaddesantafe-colastinesur-crecida-bombeo_0_zCHSkjXFlb.html",
+  "https://www.examedia.com.ar/portada/post/88331643",
+  "https://www.agenciafe.com/nota/404580-La-Municipalidad-mantiene-la-asistencia-a-315-evacuados-y-refuerza-las-defensas",
   "https://www.examedia.com.ar/portada/post/88330162",
   "https://www.examedia.com.ar/portada/post/88329738",
   "https://www.infobae.com/sociedad/2026/11/29/sumaran-un-nuevo-centro-de-evacuacion-en-santa-fe-luego-de-que-alertaran-por-una-nueva-crecida-en-el-rio-parana/",
-  "https://www.elonce.com/sociedad/el-rio-parana-volvio-a-crecer-en-itati-y-llego-a-6-37-metros-el-agua-avanzo-sobre-la-costanera.htm",
-  "Sin acceso en esta corrida (19:45) a ina.gob.ar, alerta.ina.gob.ar, eby.gov.py ni itaipu.gov.py (lectura de páginas no autorizada): se conservan los datos de represas, la tabla del INA del 27/11 (https://www.ina.gob.ar/archivos/alerta/TabProno20261127.pdf) y las noticias de la corrida de la mañana; las alturas salen de data/alturas.json (18:25)."
+  "Sin acceso en esta corrida (08:10) a ina.gob.ar, alerta.ina.gob.ar, eby.gov.py ni itaipu.gov.py (permiso de lectura no otorgado): se conservan los datos de represas y la tabla del INA del 27/11 (https://www.ina.gob.ar/archivos/alerta/TabProno20261127.pdf); las alturas salen de data/alturas.json (30/11 18:25)."
  ]
 }
