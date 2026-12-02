@@ -1,27 +1,27 @@
 {
- "actualizado": "2026-12-02T07:57:20-03:00",
- "resumen": "Miércoles 2 de diciembre: el Paraná sigue bajando despacio en Santa Fe (5,48 m en el puerto a las 6 h, bajo la evacuación de 5,70 m y sobre la alerta de 5,30 m), con 315 personas asistidas en Alto Verde y Colastiné Sur y 35 de 54 puntos de bombeo operando. El INA publicó el martes un pronóstico nuevo: para Santa Fe, 5,56 m el 8/12 y 5,60 m el 15/12, y advierte que con lluvias moderadas a fuertes en el tramo medio podría haber repuntes cerca de la evacuación; Goya, La Paz y Reconquista pueden seguir subiendo, y Paraná sigue sobre su nivel de evacuación. Yacyretá mantiene una erogación alta (26.100 m³/s, sobre la alerta) e Itaipú oscila en aguas medias altas.",
+ "actualizado": "2026-12-02T20:05:00-03:00",
+ "resumen": "Miércoles 2 de diciembre: el Paraná baja despacio en Santa Fe (5,47 m en el puerto, 1 cm menos que en la última medición; sobre la alerta de 5,30 m y bajo la evacuación de 5,70 m) y hay 315 personas asistidas en los centros municipales. Más arriba el río todavía sube: Chaco marcó 6,16 m (+9 cm en 24 h) con 1.695 evacuados y autoevacuados, y el INA prevé que Corrientes-Barranqueras siga en ascenso por el aporte del río Paraguay. Paraná y Hernandarias siguen sobre su nivel de evacuación; Rosario (4,94 m) está unos centímetros bajo la alerta. Yacyretá mantiene una erogación de 25.800 m³/s, sobre su nivel de alerta, e Itaipú descarga 17.700 m³/s; el INA advierte posibles repuntes a 5-15 días que podrían acercar a Santa Fe a la evacuación si siguen las lluvias.",
  "represas": [
   {
    "nombre": "Itaipú",
-   "estado": "Caudal en baja, en aguas medias altas (sin dato de vertedero)",
+   "estado": "Descarga en aguas medias altas (sin dato numérico de vertedero)",
    "valor": "≈ 17.700",
    "unidad": "m³/s",
-   "valorNota": "Caudal de Itaipú según el reporte diario del INA del 30/11, 1.006 m³/s menos que el registro anterior. No es el caudal del vertedero: no se encontró un parte numérico del vertedero.",
-   "detalle": "El INA espera que la descarga siga oscilando en aguas medias altas, por encima de lo normal para la época. Este valor reemplaza el de 9.600 m³/s cargado antes, que correspondía a otra lectura del reporte del 27/11.",
-   "fecha": "2026-11-30",
-   "fuente": "INA, reporte diario del 30/11",
+   "valorNota": "Caudal de Itaipú en el reporte diario del INA del 2/12. No es el caudal del vertedero: no se encontró un parte numérico del vertedero.",
+   "detalle": "El INA señala que la erogación tuvo un pico en aguas altas por el mayor caudal vertido en los días previos, y espera que siga al menos oscilando en aguas medias altas, por encima de lo normal para la época.",
+   "fecha": "2026-12-02",
+   "fuente": "INA, reporte diario del 2/12",
    "url": "https://alerta.ina.gob.ar/a5/diario/reporte_diario"
   },
   {
    "nombre": "Yacyretá",
    "estado": "Erogación alta sobre la alerta (vertedero principal abierto al 27/11)",
-   "valor": "≈ 26.100",
+   "valor": "≈ 25.800",
    "unidad": "m³/s",
-   "valorNota": "Erogación de Yacyretá en el reporte diario del INA del 30/11 (afluencia 26.500 m³/s, ambas sobre la alerta de 25.000 m³/s).",
-   "detalle": "En los próximos cuatro días el INA espera que la afluencia baje u oscile, estabilizándose en el límite de aguas medias altas/altas, y que después se mantenga o vuelva a subir. El último parte de la EBY sobre el vertedero es del 27/11.",
-   "fecha": "2026-11-30",
-   "fuente": "INA, reporte diario del 30/11 y EBY, Alerta Hidrológico N°08/noviembre",
+   "valorNota": "Erogación de Yacyretá en el reporte diario del INA del 2/12 (afluencia 24.500 m³/s; la alerta es de 25.000 m³/s).",
+   "detalle": "El INA proyecta que en los próximos 4 días la erogación baje hacia el límite entre aguas medias altas y altas, con posibles nuevos aumentos si las lluvias se sostienen. El último parte de la EBY sobre el vertedero es del 27/11.",
+   "fecha": "2026-12-02",
+   "fuente": "INA, reporte diario del 2/12 y EBY, Alerta Hidrológico N°08/noviembre",
    "url": "https://www.eby.gov.py/alerta-hidrologico-n08-noviembre/"
   }
  ],
@@ -56,7 +56,7 @@
      "max": 6.2
     }
    ],
-   "nota": "Tabla del INA del viernes 27/11 (tendencia al 8/12). Pendiente la actualización de esta estación en la tabla del martes 1/12, que no se encontró publicada. Barranqueras superó su alerta (6,00 m) el 30/11 según el texto del INA."
+   "nota": "Tabla del INA del viernes 27/11 (tendencia al 8/12). Pendiente la actualización del viernes 4/12. Barranqueras superó su alerta (6,00 m) el 30/11 según el texto del INA."
   },
   "23": {
    "emitido": "2026-12-01",
@@ -88,7 +88,7 @@
      "max": 5.5
     }
    ],
-   "nota": "Tabla del INA del viernes 27/11 (tendencia al 8/12). Pendiente la actualización de esta estación en la tabla del martes 1/12, que no se encontró publicada. El INA ve probable una aproximación a la evacuación (5,30 m) en 5 a 15 días."
+   "nota": "Tabla del INA del viernes 27/11 (tendencia al 8/12). Pendiente la actualización del viernes 4/12. El INA ve probable una aproximación a la evacuación (5,30 m) en 5 a 15 días."
   },
   "26": {
    "emitido": "2026-12-01",
@@ -169,57 +169,57 @@
  },
  "noticias": [
   {
+   "titulo": "El Paraná sigue bajando en Santa Fe y llegó a los 5,47 metros",
+   "fuente": "Uno Santa Fe",
+   "fecha": "2026-12-02",
+   "url": "https://www.unosantafe.com.ar/santa-fe/el-parana-sigue-bajando-santa-fe-y-llego-los-547-metros-n10295455.html",
+   "resumen": "El puerto bajó un centímetro y el Salado marcó 2,58 m en Recreo. Se mantienen 315 personas alojadas, terminó el relevamiento de 50 familias en la Vuelta del Paraguayo y empezó la obra de módulos de TECHO en Colastiné Norte."
+  },
+  {
+   "titulo": "Situación hídrica en Santa Fe: el Paraná baja en Helvecia y Rosario, mientras Calchines suma 130 asistidos",
+   "fuente": "El Litoral (vía Examedia)",
+   "fecha": "2026-12-02",
+   "url": "https://www.examedia.com.ar/portada/post/88349833",
+   "resumen": "El Centro de Monitoreo provincial registró 5,93 m en Helvecia (-5 cm) y 4,94 m en Rosario, bajo la alerta. En Santa Rosa de Calchines hay 16 evacuados y 114 autoevacuados."
+  },
+  {
+   "titulo": "El Paraná subió a 6,16 metros y 1.695 personas continúan evacuadas en Chaco",
+   "fuente": "Diario La Voz del Chaco",
+   "fecha": "2026-12-02",
+   "url": "https://www.diariolavozdelchaco.com/2026/12/02/crecida-del-parana-emergencia-hidrica-en-chaco-altura-del-rio-evacuados/",
+   "resumen": "El río creció nueve centímetros en 24 horas. Barranqueras, Basail, Colonia Benítez, Isla del Cerrito y Puerto Vilelas siguen en alerta naranja y hay 136 personas en centros provinciales."
+  },
+  {
+   "titulo": "Rige un alerta amarilla en 13 departamentos y hay evacuados en zonas ribereñas",
+   "fuente": "APFDigital (Defensa Civil de Entre Ríos)",
+   "fecha": "2026-12-02",
+   "url": "https://www.apfdigital.com.ar/noticias/2026/12/02/481550-rige-un-alerta-amarilla-en-13-departamentos-y-hay-evacuados-en-zonas-riberenas",
+   "resumen": "Defensa Civil entrerriana informa más de cien familias evacuadas y autoevacuadas en la costa, con Paraná en 5,30 m, Diamante en 5,63 m y Hernandarias en 6,09 m, todos sobre evacuación, y Victoria en 5,50 m y creciendo."
+  },
+  {
    "titulo": "El Paraná sigue bajando en Santa Fe y no hubo nuevos ingresos a los centros",
    "fuente": "LT9",
    "fecha": "2026-12-02",
    "url": "https://www.lt9.com.ar/el-rio-parana-sigue-en-descenso-y-no-hubo-nuevos-ingresos-a-los-centros-de-asistencia/",
-   "resumen": "A las 6 de la mañana el puerto marcó 5,48 m y el Salado 2,66 m en Recreo. Siguen 315 personas asistidas, las lluvias del martes activaron el protocolo base y hay 35 de 54 puntos de protección hídrica en operación."
+   "resumen": "A las 6 de la mañana el puerto marcó 5,48 m y el Salado 2,66 m en Recreo. Las lluvias del martes activaron el protocolo base y hay 35 de 54 puntos de protección hídrica en operación."
   },
   {
    "titulo": "Qué altura podría alcanzar el Paraná en Santa Fe durante diciembre",
    "fuente": "Aire de Santa Fe (vía Examedia)",
    "fecha": "2026-12-02",
    "url": "https://www.examedia.com.ar/portada/post/88345352",
-   "resumen": "El INA proyecta 5,56 m para el 8/12 y 5,60 m para el 15/12, con la evacuación en 5,70 m. Advierte que entre los 7 y 14 días podría haber un repunte si siguen las lluvias en el tramo medio, y que Reconquista podría acercarse a su evacuación."
-  },
-  {
-   "titulo": "Santa Fe mantiene la asistencia a 315 evacuados y refuerza el monitoreo por lluvias",
-   "fuente": "Mirador Provincial",
-   "fecha": "2026-12-01",
-   "url": "https://www.miradorprovincial.com/2026/12/01/santa-fe-mantiene-la-asistencia-a-315-evacuados-y-refuerza-el-monitoreo-por-lluvias/",
-   "resumen": "Con 5,52 m en el puerto al cierre del martes, la Municipalidad activó el protocolo base por lluvias, revisó bombas y grupos electrógenos y limpió el reservorio de El Bañado. Se prevén módulos de TECHO en Colastiné Norte."
-  },
-  {
-   "titulo": "El Paraná acumula una semana de bajante en Santa Fe: 5,52 metros y 315 personas asistidas",
-   "fuente": "Uno Santa Fe",
-   "fecha": "2026-12-01",
-   "url": "https://www.unosantafe.com.ar/santa-fe/el-parana-acumula-una-semana-bajante-santa-fe-descendio-552-metros-y-se-mantiene-la-asistencia-315-personas-evacuadas-n10295222.html",
-   "resumen": "El puerto marcó 5,52 m al mediodía, 3 cm menos que el lunes, y el Salado 2,59 m en Recreo. Siguen 285 asistidos en Alto Verde y 30 en Colastiné Sur, hay cuatro bombas nuevas en la estación Alvear y se avanza con 36 módulos en Colastiné Norte."
-  },
-  {
-   "titulo": "Alerta por tormentas en cinco departamentos de Entre Ríos",
-   "fuente": "Examedia (Defensa Civil de Entre Ríos)",
-   "fecha": "2026-11-30",
-   "url": "https://www.examedia.com.ar/portada/post/88331643",
-   "resumen": "Defensa Civil entrerriana emitió un aviso amarillo para la tarde del martes 1/12, con ráfagas de hasta 90 km/h y entre 20 y 60 mm en Diamante, La Paz, Nogoyá, Paraná y Villaguay. Paraná sigue en 5,37 m, estacionaria y sobre la evacuación, con 50 familias autoevacuadas y 74 personas aisladas."
-  },
-  {
-   "titulo": "Reconquista se estacionó en 5,10 m y ya quedó fuera del nivel de evacuación",
-   "fuente": "Reconquista Hoy (vía Examedia)",
-   "fecha": "2026-11-30",
-   "url": "https://www.examedia.com.ar/portada/post/88330162",
-   "resumen": "El puerto bajó 82 cm desde el pico de principios de noviembre y quedan 33 personas afectadas, con dos familias evacuadas y ocho autoevacuadas. Aguas arriba, entre Empedrado e Itatí, algunos puertos todavía crecen."
+   "resumen": "El INA proyecta 5,56 m para el 8/12 y 5,60 m para el 15/12, con la evacuación en 5,70 m, y advierte que podría haber un repunte entre los 7 y 14 días si siguen las lluvias en el tramo medio."
   }
  ],
  "fuentes_consultadas": [
-  "https://news.agrofy.com.ar/altura-de-los-rios/rio-parana (tabla INA emitida el 1/12, fuente de los pronósticos por puerto; Santa Fe coincide con Examedia/Aire de Santa Fe)",
-  "https://alerta.ina.gob.ar/a5/diario/reporte_diario (reporte diario INA 30/11: represas)",
-  "https://www.examedia.com.ar/portada/post/88345352",
+  "https://www.ina.gob.ar/archivos/alerta/TabProno20261201.pdf (tabla INA emitida el 1/12; sin cambios, próxima actualización el 4/12)",
+  "https://alerta.ina.gob.ar/a5/diario/pdf/reporte_diario_2026-12-02.pdf (represas y perspectivas)",
+  "https://www.ina.gob.ar/alerta/",
+  "https://www.unosantafe.com.ar/santa-fe/el-parana-sigue-bajando-santa-fe-y-llego-los-547-metros-n10295455.html",
+  "https://www.examedia.com.ar/portada/post/88349833",
+  "https://www.diariolavozdelchaco.com/2026/12/02/crecida-del-parana-emergencia-hidrica-en-chaco-altura-del-rio-evacuados/",
+  "https://www.apfdigital.com.ar/noticias/2026/12/02/481550-rige-un-alerta-amarilla-en-13-departamentos-y-hay-evacuados-en-zonas-riberenas",
   "https://www.lt9.com.ar/el-rio-parana-sigue-en-descenso-y-no-hubo-nuevos-ingresos-a-los-centros-de-asistencia/",
-  "https://www.miradorprovincial.com/2026/12/01/santa-fe-mantiene-la-asistencia-a-315-evacuados-y-refuerza-el-monitoreo-por-lluvias/",
-  "https://www.unosantafe.com.ar/santa-fe/el-parana-acumula-una-semana-bajante-santa-fe-descendio-552-metros-y-se-mantiene-la-asistencia-315-personas-evacuadas-n10295222.html",
-  "https://www.examedia.com.ar/portada/post/88331643",
-  "https://www.examedia.com.ar/portada/post/88330162",
-  "Sin acceso a ina.gob.ar/alerta ni a eby.gov.py en esta corrida: Reconquista y Barranqueras conservan el pronóstico del 27/11."
+  "https://www.examedia.com.ar/portada/post/88345352"
  ]
 }
