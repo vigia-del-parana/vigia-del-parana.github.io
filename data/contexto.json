@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-03T19:58:00-03:00",
- "resumen": "Jueves 3 de diciembre: el Paraná sigue bajando despacio en Santa Fe (5,43 m en el puerto a las 6, unos 4 cm menos que doce horas antes; sobre la alerta de 5,30 m y bajo la evacuación de 5,70 m) y hay 315 personas asistidas en los centros municipales. Más arriba el río todavía sube: el INA ve a Corrientes en 6,34 m y ascenso (podría llegar a la alerta de 6,50 m en 4 a 5 días) y a Barranqueras en 6,24 m, sobre su alerta; Paraná (5,24-5,25 m), Diamante, Hernandarias y Victoria siguen sobre su nivel de evacuación y Rosario (4,90 m) queda unos centímetros bajo la alerta. Las represas aflojaron: Yacyretá erogó unos 24.000 m³/s (ya bajo su alerta de 25.000) e Itaipú 15.900 m³/s, pero las lluvias previstas en el norte de la cuenca y en el Paraguay sostendrían el río alto en la primera quincena de diciembre; el INA publica nueva tabla de pronósticos el viernes 4/12.",
+ "actualizado": "2026-12-04T08:59:00-03:00",
+ "resumen": "Viernes 4 de diciembre: el Paraná sigue en baja lenta en Santa Fe (5,43 m en el puerto a las 12 del jueves, sobre la alerta de 5,30 m y bajo la evacuación de 5,70 m) y la Municipalidad asiste a 318 personas en los centros de Alto Verde y Colastiné Sur, con 35 de 54 puntos de la defensa hídrica activos por las lluvias. Más arriba el río todavía sube: Corrientes y Barranqueras se acercan a su alerta y evacuación en 4 a 5 días según el INA, y Paraná, Diamante, Hernandarias y Victoria siguen sobre su nivel de evacuación. Yacyretá bajó su erogación y la EBY prevé un afluente de 21.000 a 22.000 m³/s; el INA todavía no publicó la tabla de pronósticos de este viernes, así que las proyecciones siguen siendo las del 1/12 y las lluvias previstas podrían sostener el río alto en la primera quincena de diciembre.",
  "represas": [
   {
    "nombre": "Itaipú",
@@ -169,11 +169,11 @@
  },
  "noticias": [
   {
-   "titulo": "El Paraná sigue bajando en Santa Fe: 5,43 metros y más centros de asistencia",
-   "fuente": "Uno Santa Fe",
-   "fecha": "2026-12-03",
-   "url": "https://www.unosantafe.com.ar/santa-fe/el-rio-parana-sigue-bajando-santa-fe-esta-543-metros-y-amplian-los-centros-asistencia-n10295513.html",
-   "resumen": "El puerto marcó 5,43 m a las 6 y el Salado 2,58 m en Recreo. Siguen 315 personas alojadas, 285 en Alto Verde y 30 en Colastiné Sur, mientras avanzan módulos habitacionales en Colastiné Norte y se asiste a 50 familias de la Vuelta del Paraguayo."
+   "titulo": "Ya son 318 las personas alojadas en centros de asistencia de Santa Fe",
+   "fuente": "Sin Mordaza (vía Examedia)",
+   "fecha": "2026-12-04",
+   "url": "https://www.examedia.com.ar/portada/post/88360007",
+   "resumen": "La Municipalidad informó 318 alojados, 281 en Alto Verde y 37 en Colastiné Sur, con el Paraná en 5,43 m en el puerto. Siguen los módulos habitacionales en Colastiné Norte y el monitoreo del nivel del río."
   },
   {
    "titulo": "Crecida en Entre Ríos: Paraná, Diamante, Hernandarias y Victoria siguen en nivel de evacuación",
@@ -222,6 +222,8 @@
   "https://www.examedia.com.ar/portada/post/88354460",
   "https://www.reconquistahoy.com/94186-el-rio-parana-se-mantiene-este-jueves-en-513-metros-en-puerto-reconquista",
   "https://www.examedia.com.ar/portada/post/88356221",
-  "https://www.diariolavozdelchaco.com/2026/12/02/crecida-del-parana-emergencia-hidrica-en-chaco-altura-del-rio-evacuados/"
+  "https://www.diariolavozdelchaco.com/2026/12/02/crecida-del-parana-emergencia-hidrica-en-chaco-altura-del-rio-evacuados/",
+  "https://www.ina.gob.ar/archivos/alerta/TabProno20261201.pdf (tabla INA vigente, del 1/12; sin tabla nueva al 4/12)",
+  "https://www.examedia.com.ar/portada/post/88360007"
  ]
 }
