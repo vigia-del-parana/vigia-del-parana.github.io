@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-04T19:57:00-03:00",
- "resumen": "Viernes 4 de diciembre: el INA publicó su tabla nueva y proyecta que el río siga alto en el tramo medio hasta mediados de mes. Corrientes (6,36 m) se acerca a su alerta de 6,50 m y Barranqueras (6,26 m), Goya, Reconquista y La Paz ya la superan, mientras Paraná (5,22 m) sigue sobre su evacuación de 5,00 m. Itaipú (≈15.900 m³/s) y Yacyretá (≈22.200 m³/s) descargan por debajo de sus alertas, pero el INA no descarta repuntes en 5 a 15 días por las lluvias previstas. En Santa Fe el puerto bajó a 5,39 m (sobre la alerta de 5,30 m y bajo la evacuación de 5,70 m), con 318 personas asistidas y un pronóstico del INA de 5,35 m para el 8/12.",
+ "actualizado": "2026-12-04T20:11:00-03:00",
+ "resumen": "Viernes 4 de diciembre: el INA publicó su tabla nueva y proyecta que el río siga alto en el tramo medio hasta mediados de mes. Corrientes (6,36 m) se acerca a su alerta de 6,50 m y Barranqueras (6,26 m), Goya, Reconquista y La Paz ya la superan, mientras Paraná (5,22 m) sigue sobre su evacuación de 5,00 m. Itaipú (≈15.900 m³/s) y Yacyretá (≈22.200 m³/s) descargan por debajo de sus alertas, pero el INA no descarta repuntes en 5 a 15 días por las lluvias previstas. En Santa Fe el puerto bajó a 5,39 m a las 18 (a menos de 10 cm de salir de la alerta de 5,30 m y bajo la evacuación de 5,70 m), con 318 personas asistidas y un pronóstico del INA de 5,35 m para el 8/12.",
  "represas": [
   {
    "nombre": "Itaipú",
@@ -182,10 +182,10 @@
  "noticias": [
   {
    "titulo": "El Paraná bajó a 5,39 metros en Santa Fe y avanza el tercer centro de asistencia",
-   "fuente": "Uno Santa Fe",
+   "fuente": "Uno Santa Fe / El Litoral",
    "fecha": "2026-12-04",
    "url": "https://www.unosantafe.com.ar/santa-fe/el-parana-539-metros-mientras-construyen-seis-modulos-el-tercer-centro-asistencia-colastine-norte-n10295923.html",
-   "resumen": "Según el Informe de Crecida Nº 28, el río y el Salado siguen bajando. Hay 318 personas alojadas en Alto Verde y Colastiné Sur y se instalaron seis módulos en Colastiné Norte."
+   "resumen": "Prefectura midió 5,39 m a las 18 y el río, ya a menos de 10 cm de salir de alerta, sigue bajando junto con el Salado (2,45 m en Recreo). Hay 318 personas alojadas, se colocan bombas de desagote y se levantan módulos en Colastiné Norte."
   },
   {
    "titulo": "El INA publicó el pronóstico del 4/12: Reconquista, La Paz y Paraná quedan sobre evacuación a 7 a 14 días",
@@ -231,6 +231,7 @@
   "https://www.diariolavozdelchaco.com/2026/12/04/el-parana-subio-a-625-metros-y-permanecen-1-695-evacuados-en-chaco/",
   "https://www.elonce.com/parana/el-rio-bajo-a-5-21-metros-y-dejo-al-descubierto-parte-de-la-playa.htm",
   "https://www.examedia.com.ar/portada/post/88354460",
-  "https://www.reconquistahoy.com/94186-el-rio-parana-se-mantiene-este-jueves-en-513-metros-en-puerto-reconquista"
+  "https://www.reconquistahoy.com/94186-el-rio-parana-se-mantiene-este-jueves-en-513-metros-en-puerto-reconquista",
+  "https://www.ellitoral.com/area-metropolitana/rioparana-municipalidaddesantafe-altoverde-emergenciahidrica-bombeo-colastinesur-techo-puertodesantafe-prefecturanavalargentina_0_mXF19QNJVu.html"
  ]
 }
