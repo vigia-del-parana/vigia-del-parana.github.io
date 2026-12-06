@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-06T07:56:07-03:00",
- "resumen": "Domingo 6 de diciembre: en esta corrida no se pudieron abrir las fuentes oficiales, así que el parte de represas y la tabla del INA siguen siendo los del 4/12. Yacyretá (≈22.200 m³/s) mantenía cerrado el vertedero principal y vertía por Aña Cuá, e Itaipú descargaba por debajo de su alerta, con posible repunte hacia mediados de mes. En Santa Fe el puerto marcó 5,38 m el sábado 5 (4 cm menos que el viernes), todavía sobre la alerta de 5,30 m y bajo la evacuación de 5,70 m; el INA proyecta unos 5,35-5,38 m hasta el 15/12, con un techo posible de 5,80 m. Corrientes (6,36 m), Barranqueras, Goya, Reconquista y La Paz siguen sobre su alerta, y Paraná (5,19 m), Diamante y Victoria sobre el nivel de evacuación.",
+ "actualizado": "2026-12-06T19:56:15-03:00",
+ "resumen": "Domingo 6 de diciembre: en esta corrida no se pudieron abrir las páginas del INA, la EBY ni las notas, así que el parte de represas, la tabla del INA y las noticias siguen siendo los del 4 y 5/12. Según las escalas de hoy, el puerto de Santa Fe marcó 5,34 m (4 cm menos que ayer), todavía sobre la alerta de 5,30 m y bajo la evacuación de 5,70 m; Paraná bajó a 5,16 m y Corrientes a 6,30 m, mientras Rosario se mantiene en 4,94 m, bajo su alerta. Yacyretá mantenía cerrado el vertedero principal y vertía por Aña Cuá, y el INA proyecta para Santa Fe unos 5,35-5,38 m hasta el 15/12, con un techo posible de 5,80 m; la próxima tabla se espera el miércoles 9/12.",
  "represas": [
   {
    "nombre": "Itaipú",
@@ -224,6 +224,7 @@
   }
  ],
  "fuentes_consultadas": [
+  "data/alturas.json (escalas INA/Prefectura, 6/12 18:51; sin acceso a las páginas oficiales en esta corrida)",
   "https://www.ina.gob.ar/archivos/alerta/TabProno20261204.pdf (tabla INA emitida el 4/12; fuente de los pronósticos, sin tabla nueva hoy)",
   "https://www.eby.gov.py/cota-82-90-msnm-resumen-ejecutivo-n-6162-04-12-2026/",
   "https://www.eby.gov.py/alerta-hidrologico-n01-diciembre/",
