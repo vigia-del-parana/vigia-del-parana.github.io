@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-08T19:58:00-03:00",
-  "resumen": "Martes 8 de diciembre: en Santa Fe el Paraná marcó 5,27 m al mediodía (Prefectura), 1 cm menos que antes y ya bajo la alerta de 5,30 m, con 329 personas todavía alojadas en Alto Verde y Colastiné Sur. Aguas arriba la situación es más tensa: Yacyretá anticipa un repunte gradual desde el 9/12, con afluente de 22.000 a 24.000 m³/s, e Itaipú descarga cerca de 15.900 m³/s (dato del 4/12). Paraná (5,10 m), Diamante y Victoria siguen sobre su nivel de evacuación y Barranqueras, Goya, Reconquista y La Paz sobre alerta; el INA publica pronóstico nuevo el 9/12, y hasta entonces su tabla del 4/12 marca para Santa Fe unos 5,38 m al 15/12, con techo posible de 5,80 m.",
+  "actualizado": "2026-12-09T08:05:00-03:00",
+  "resumen": "Miércoles 9 de diciembre: en Santa Fe el Paraná marcó 5,27 m el martes (Prefectura/INA), 4 cm menos que el lunes y por debajo de la alerta de 5,30 m, con 329 personas todavía alojadas en Alto Verde y Colastiné Sur. Aguas arriba Yacyretá anticipa un repunte gradual con afluente de 22.000 a 24.000 m³/s e Itaipú descarga cerca de 15.900 m³/s (dato del 4/12); Paraná (5,10 m) y Victoria (5,35 m) siguen sobre su nivel de evacuación, y Barranqueras, Goya, Reconquista y La Paz sobre alerta. El INA (Borús) advierte que el río seguirá alto en diciembre, enero y febrero y que podría haber un nuevo ascenso hacia el 20/12, menor que el de octubre; la tabla nueva del INA de este martes todavía no estaba publicada al momento de esta corrida y rige la del 4/12.",
   "represas": [
     {
       "nombre": "Itaipú",
@@ -19,7 +19,7 @@
       "valor": "≈ 22.200",
       "unidad": "m³/s",
       "valorNota": "Caudal afluente de Yacyretá previsto para el lunes 7/12 según el último informe de la EBY (6/12); para los días siguientes la entidad proyecta entre 22.000 y 24.000 m³/s. Alerta del INA: 25.000 m³/s.",
-      "detalle": "La EBY anticipa un aumento gradual de los niveles desde el miércoles 9/12, por ahora sobre todo cerca de la represa (Ituzaingó y Ayolas). El último parte numérico del vertedero (4/12) mostraba el principal cerrado y unos 8.600 m³/s por Aña Cuá.",
+      "detalle": "La EBY anticipa un aumento gradual de los niveles desde el miércoles 9/12, por ahora sobre todo cerca de la represa: el 8/12 Ituzaingó marcaba 2,42 m (alerta 3,50 m) y Ayolas entre 4,1 y 4,2 m, pegado a su alerta de 4,20 m. El último parte numérico del vertedero (4/12) mostraba el principal cerrado y unos 8.600 m³/s por Aña Cuá.",
       "fecha": "2026-12-06",
       "fuente": "EBY, informe del 6/12 (vía El Litoral de Corrientes y Examedia)",
       "url": "https://www.ellitoral.com.ar/sociedad/2026-12-8-16-34-0-yacyreta-advirtio-por-el-ascenso-de-los-caudales-del-rio-parana-que-alcanzaran-hasta-24-000-m-s"
@@ -43,7 +43,7 @@
           "max": 6.9
         }
       ],
-      "nota": "Tabla del INA del viernes 4/12 (tendencias al 8 y 15/12); central con rango mínimo-máximo. Corrientes marcó 6,36 m el 4/12: el central queda bajo la alerta el 8/12 y la supera el 15/12 (6,53 m); el máximo roza la evacuación de 7,00 m. El INA anunció que actualiza sus pronósticos el 9/12; hasta entonces rige esta tabla."
+      "nota": "Tabla del INA del viernes 4/12 (tendencias al 8 y 15/12); central con rango mínimo-máximo. Corrientes marcó 6,36 m el 4/12: el central queda bajo la alerta el 8/12 y la supera el 15/12 (6,53 m); el máximo roza la evacuación de 7,00 m. La actualización del INA del martes 9/12 no estaba publicada al momento de esta corrida; hasta entonces rige esta tabla."
     },
     "20": {
       "emitido": "2026-12-04",
@@ -62,7 +62,7 @@
           "max": 6.9
         }
       ],
-      "nota": "Tabla del INA del viernes 4/12 (tendencias al 8 y 15/12); central con rango mínimo-máximo. Barranqueras marcó 6,26 m el 4/12: ya está sobre la alerta de 6,00 m; el central 6,15 m el 8/12 y 6,44 m el 15/12 queda cerca de la evacuación de 6,50 m, que el máximo supera. El INA anunció que actualiza sus pronósticos el 9/12; hasta entonces rige esta tabla."
+      "nota": "Tabla del INA del viernes 4/12 (tendencias al 8 y 15/12); central con rango mínimo-máximo. Barranqueras marcó 6,26 m el 4/12: ya está sobre la alerta de 6,00 m; el central 6,15 m el 8/12 y 6,44 m el 15/12 queda cerca de la evacuación de 6,50 m, que el máximo supera. La actualización del INA del martes 9/12 no estaba publicada al momento de esta corrida; hasta entonces rige esta tabla."
     },
     "23": {
       "emitido": "2026-12-04",
@@ -81,7 +81,7 @@
           "max": 6.0
         }
       ],
-      "nota": "Tabla del INA del viernes 4/12 (tendencias al 8 y 15/12); central con rango mínimo-máximo. Goya marcó 5,45 m el 4/12: sobre la alerta de 5,20 m; el central queda entre alerta y evacuación (5,70 m) y el máximo la supera. El INA anunció que actualiza sus pronósticos el 9/12; hasta entonces rige esta tabla."
+      "nota": "Tabla del INA del viernes 4/12 (tendencias al 8 y 15/12); central con rango mínimo-máximo. Goya marcó 5,45 m el 4/12: sobre la alerta de 5,20 m; el central queda entre alerta y evacuación (5,70 m) y el máximo la supera. La actualización del INA del martes 9/12 no estaba publicada al momento de esta corrida; hasta entonces rige esta tabla."
     },
     "24": {
       "emitido": "2026-12-04",
@@ -100,7 +100,7 @@
           "max": 5.9
         }
       ],
-      "nota": "Tabla del INA del viernes 4/12 (tendencias al 8 y 15/12); central con rango mínimo-máximo. Reconquista marcó 5,15 m el 4/12: alerta 5,10 m y evacuación 5,30 m: el central 8/12 ya está bajo evacuación por poco y el del 15/12 (5,44 m) la supera. El INA anunció que actualiza sus pronósticos el 9/12; hasta entonces rige esta tabla."
+      "nota": "Tabla del INA del viernes 4/12 (tendencias al 8 y 15/12); central con rango mínimo-máximo. Reconquista marcó 5,15 m el 4/12: alerta 5,10 m y evacuación 5,30 m: el central 8/12 ya está bajo evacuación por poco y el del 15/12 (5,44 m) la supera. La actualización del INA del martes 9/12 no estaba publicada al momento de esta corrida; hasta entonces rige esta tabla."
     },
     "26": {
       "emitido": "2026-12-04",
@@ -119,7 +119,7 @@
           "max": 6.5
         }
       ],
-      "nota": "Tabla del INA del viernes 4/12 (tendencias al 8 y 15/12); central con rango mínimo-máximo. La Paz marcó 5,87 m el 4/12: alerta 5,80 m y evacuación 6,15 m: el central del 15/12 (6,17 m) llega a la evacuación. El INA anunció que actualiza sus pronósticos el 9/12; hasta entonces rige esta tabla."
+      "nota": "Tabla del INA del viernes 4/12 (tendencias al 8 y 15/12); central con rango mínimo-máximo. La Paz marcó 5,87 m el 4/12: alerta 5,80 m y evacuación 6,15 m: el central del 15/12 (6,17 m) llega a la evacuación. La actualización del INA del martes 9/12 no estaba publicada al momento de esta corrida; hasta entonces rige esta tabla."
     },
     "29": {
       "emitido": "2026-12-04",
@@ -138,7 +138,7 @@
           "max": 5.6
         }
       ],
-      "nota": "Tabla del INA del viernes 4/12 (tendencias al 8 y 15/12); central con rango mínimo-máximo. Paraná marcó 5,22 m el 4/12: alerta 4,70 m y evacuación 5,00 m: todo el rango queda en o sobre la evacuación. El INA anunció que actualiza sus pronósticos el 9/12; hasta entonces rige esta tabla."
+      "nota": "Tabla del INA del viernes 4/12 (tendencias al 8 y 15/12); central con rango mínimo-máximo. Paraná marcó 5,22 m el 4/12: alerta 4,70 m y evacuación 5,00 m: todo el rango queda en o sobre la evacuación. La actualización del INA del martes 9/12 no estaba publicada al momento de esta corrida; hasta entonces rige esta tabla."
     },
     "30": {
       "emitido": "2026-12-04",
@@ -157,7 +157,7 @@
           "max": 5.8
         }
       ],
-      "nota": "Tabla del INA del viernes 4/12 (tendencias al 8 y 15/12); central con rango mínimo-máximo. Santa Fe marcó 5,42 m el 4/12: alerta 5,30 m y evacuación 5,70 m: el central queda apenas sobre la alerta; el máximo (5,80 m) supera la evacuación. El INA anunció que actualiza sus pronósticos el 9/12; hasta entonces rige esta tabla."
+      "nota": "Tabla del INA del viernes 4/12 (tendencias al 8 y 15/12); central con rango mínimo-máximo. Santa Fe marcó 5,42 m el 4/12: alerta 5,30 m y evacuación 5,70 m: el central queda apenas sobre la alerta; el máximo (5,80 m) supera la evacuación. La actualización del INA del martes 9/12 no estaba publicada al momento de esta corrida; hasta entonces rige esta tabla."
     },
     "34": {
       "emitido": "2026-12-04",
@@ -176,10 +176,17 @@
           "max": 5.1
         }
       ],
-      "nota": "Tabla del INA del viernes 4/12 (tendencias al 8 y 15/12); central con rango mínimo-máximo. Rosario marcó 4,92 m el 4/12: alerta 5,00 m: el central queda justo bajo la alerta y el máximo (5,10 m) la supera. El INA anunció que actualiza sus pronósticos el 9/12; hasta entonces rige esta tabla."
+      "nota": "Tabla del INA del viernes 4/12 (tendencias al 8 y 15/12); central con rango mínimo-máximo. Rosario marcó 4,92 m el 4/12: alerta 5,00 m: el central queda justo bajo la alerta y el máximo (5,10 m) la supera. La actualización del INA del martes 9/12 no estaba publicada al momento de esta corrida; hasta entonces rige esta tabla."
     }
   },
   "noticias": [
+    {
+      "titulo": "Especialistas del INA anticipan que el Paraná seguirá alto durante todo el verano",
+      "fuente": "Infobae",
+      "fecha": "2026-12-09",
+      "url": "https://www.infobae.com/sociedad/2026/12/09/especialistas-aseguran-que-el-rio-parana-seguira-alto-en-entre-rios-durante-el-verano/",
+      "resumen": "Juan Borús, del INA, prevé niveles por encima de lo habitual en diciembre, enero y febrero y un posible ascenso acotado hacia el 20/12. Paraná está 10 cm sobre la evacuación y Victoria, 42 cm."
+    },
     {
       "titulo": "Yacyretá advierte por el ascenso de los caudales del Paraná, que llegarían hasta 24.000 m³/s",
       "fuente": "El Litoral (Corrientes)",
@@ -214,13 +221,6 @@
       "fecha": "2026-12-08",
       "url": "https://www.reconquistahoy.com/94356-puerto-reconquista-sigue-bajo-monitoreo-con-el-parana-en-524-metros-este-martes-8",
       "resumen": "La lectura de mediodía repite la del lunes. No hubo nuevas familias evacuadas y siguen asistidas 10 familias, 33 personas."
-    },
-    {
-      "titulo": "El río bajó del nivel de alerta en Santa Fe, pero 318 personas siguen en centros de asistencia",
-      "fuente": "El Litoral",
-      "fecha": "2026-12-07",
-      "url": "https://www.ellitoral.com/area-metropolitana/rioparana-santafe-niveldealerta-emergenciahidrica_0_QPlRR0MVzl.html",
-      "resumen": "El descenso es de pocos centímetros por día. La ciudad mantiene la asistencia y las tareas de defensa."
     }
   ],
   "fuentes_consultadas": [
@@ -246,6 +246,8 @@
     "https://www.examedia.com.ar/portada/post/88386199",
     "https://www.infobae.com/sociedad/2026/12/08/el-nino-vuelven-los-escenarios-de-creciente-en-el-parana-y-sus-afluentes/",
     "https://www.reconquistahoy.com/94356-puerto-reconquista-sigue-bajo-monitoreo-con-el-parana-en-524-metros-este-martes-8",
-    "https://www.unosantafe.com.ar/santa-fe/el-parana-527-metros-santa-fe-y-329-personas-continuan-alojadas-centros-asistencia-n10296423.html"
+    "https://www.unosantafe.com.ar/santa-fe/el-parana-527-metros-santa-fe-y-329-personas-continuan-alojadas-centros-asistencia-n10296423.html",
+    "https://www.infobae.com/sociedad/2026/12/09/especialistas-aseguran-que-el-rio-parana-seguira-alto-en-entre-rios-durante-el-verano/",
+    "https://www.examedia.com.ar/portada/post/88386691 (Ituzaingó y Ayolas, 8/12; INA sin tabla nueva al 9/12 por la mañana)"
   ]
 }
