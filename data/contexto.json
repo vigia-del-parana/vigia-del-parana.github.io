@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-09T08:05:00-03:00",
-  "resumen": "Miércoles 9 de diciembre: en Santa Fe el Paraná marcó 5,27 m el martes (Prefectura/INA), 4 cm menos que el lunes y por debajo de la alerta de 5,30 m, con 329 personas todavía alojadas en Alto Verde y Colastiné Sur. Aguas arriba Yacyretá anticipa un repunte gradual con afluente de 22.000 a 24.000 m³/s e Itaipú descarga cerca de 15.900 m³/s (dato del 4/12); Paraná (5,10 m) y Victoria (5,35 m) siguen sobre su nivel de evacuación, y Barranqueras, Goya, Reconquista y La Paz sobre alerta. El INA (Borús) advierte que el río seguirá alto en diciembre, enero y febrero y que podría haber un nuevo ascenso hacia el 20/12, menor que el de octubre; la tabla nueva del INA de este martes todavía no estaba publicada al momento de esta corrida y rige la del 4/12.",
+  "actualizado": "2026-12-09T19:55:00-03:00",
+  "resumen": "Miércoles 9 de diciembre: en Santa Fe el Paraná marcó 5,26 m (Prefectura), estacionario y a 4 cm de la alerta de 5,30 m, con 332 personas alojadas en Alto Verde y Colastiné Sur y 35 de 54 puntos de defensa operando con 80 bombas. Aguas arriba Yacyretá anticipa un repunte gradual (afluente de 22.000 a 24.000 m³/s) e Itaipú descarga cerca de 15.900 m³/s (dato del 4/12); Paraná (5,10 m) y Victoria (5,30 m) siguen sobre su nivel de evacuación, y Corrientes, Barranqueras, Goya, Reconquista y La Paz sobre alerta. El INA (Borús) advierte que el río seguirá alto en diciembre, enero y febrero y que podría haber un nuevo ascenso hacia el 20/12; la tabla nueva del INA de este martes no se encontró publicada y sigue rigiendo la del 4/12.",
   "represas": [
     {
       "nombre": "Itaipú",
@@ -181,6 +181,20 @@
   },
   "noticias": [
     {
+      "titulo": "Santa Fe: el Paraná sigue estacionario a 4 cm de la alerta y hay 332 personas alojadas",
+      "fuente": "UNO Santa Fe",
+      "fecha": "2026-12-09",
+      "url": "https://www.unosantafe.com.ar/santa-fe/el-parana-se-mantiene-debajo-del-nivel-alerta-santa-fe-y-hay-332-personas-alojadas-centros-asistencia-n10296683.html",
+      "resumen": "El puerto marcó 5,26 m sin cambios. Hay 294 personas en Alto Verde y 38 en Colastiné Sur; la Municipalidad mantiene 35 de 54 puntos de defensa activos con 80 bombas y sigue techando módulos en Colastiné Norte."
+    },
+    {
+      "titulo": "Crecida en Santa Fe: 332 evacuados y el río estacionario en 5,26 metros (informe N° 33)",
+      "fuente": "El Litoral",
+      "fecha": "2026-12-09",
+      "url": "https://www.ellitoral.com/area-metropolitana/rioparana-santafe-altoverde-colastinesur-puertodesantafe-emergenciahidrica-evacuados-riosalado-recreo_0_bQuGCMn3og.html",
+      "resumen": "El informe de las 18 confirma el nivel sin variación y suma que el Salado marca 2,39 m en Recreo, 2 cm menos. Llegarán materiales para 26 módulos habitacionales esta semana."
+    },
+    {
       "titulo": "Especialistas del INA anticipan que el Paraná seguirá alto durante todo el verano",
       "fuente": "Infobae",
       "fecha": "2026-12-09",
@@ -202,25 +216,11 @@
       "resumen": "Según Prefectura el Paraná sube en el tramo alto, mientras el tramo medio está estable pero con Paraná, Diamante, Victoria y San Javier sobre la cota de evacuación. Se esperan lluvias en el Alto Paraná, el Iguazú y el Paraguay."
     },
     {
-      "titulo": "El Paraná bajó a 5,27 metros en Santa Fe y 329 personas siguen en centros de asistencia",
-      "fuente": "UNO Santa Fe",
-      "fecha": "2026-12-08",
-      "url": "https://www.unosantafe.com.ar/santa-fe/el-parana-527-metros-santa-fe-y-329-personas-continuan-alojadas-centros-asistencia-n10296423.html",
-      "resumen": "El puerto marcó 5,27 m al mediodía, 1 cm menos. Hay 292 alojados en Alto Verde y 37 en Colastiné Sur, y 35 de los 54 puntos de defensa están operando con 80 bombas."
-    },
-    {
       "titulo": "Yacyretá anticipó una nueva creciente del Paraná: las alturas en los puertos entrerrianos",
       "fuente": "Examedia",
       "fecha": "2026-12-08",
       "url": "https://www.examedia.com.ar/portada/post/88386199",
       "resumen": "El informe del 6/12 prevé un aumento gradual desde el miércoles. Hoy Paraná marca 5,10 m, Diamante 5,49 m y La Paz 5,90 m, todos cerca o sobre sus niveles de alerta o evacuación."
-    },
-    {
-      "titulo": "Puerto Reconquista sigue bajo monitoreo con el Paraná en 5,24 metros",
-      "fuente": "ReconquistaHOY",
-      "fecha": "2026-12-08",
-      "url": "https://www.reconquistahoy.com/94356-puerto-reconquista-sigue-bajo-monitoreo-con-el-parana-en-524-metros-este-martes-8",
-      "resumen": "La lectura de mediodía repite la del lunes. No hubo nuevas familias evacuadas y siguen asistidas 10 familias, 33 personas."
     }
   ],
   "fuentes_consultadas": [
@@ -248,6 +248,9 @@
     "https://www.reconquistahoy.com/94356-puerto-reconquista-sigue-bajo-monitoreo-con-el-parana-en-524-metros-este-martes-8",
     "https://www.unosantafe.com.ar/santa-fe/el-parana-527-metros-santa-fe-y-329-personas-continuan-alojadas-centros-asistencia-n10296423.html",
     "https://www.infobae.com/sociedad/2026/12/09/especialistas-aseguran-que-el-rio-parana-seguira-alto-en-entre-rios-durante-el-verano/",
-    "https://www.examedia.com.ar/portada/post/88386691 (Ituzaingó y Ayolas, 8/12; INA sin tabla nueva al 9/12 por la mañana)"
+    "https://www.examedia.com.ar/portada/post/88386691 (Ituzaingó y Ayolas, 8/12; INA sin tabla nueva al 9/12 por la mañana)",
+    "https://alerta.ina.gob.ar/a5/diario/reporte_diario (último reporte 4/12; sin tabla INA nueva el 9/12 a las 20 h)",
+    "https://www.unosantafe.com.ar/santa-fe/el-parana-se-mantiene-debajo-del-nivel-alerta-santa-fe-y-hay-332-personas-alojadas-centros-asistencia-n10296683.html",
+    "https://www.ellitoral.com/area-metropolitana/rioparana-santafe-altoverde-colastinesur-puertodesantafe-emergenciahidrica-evacuados-riosalado-recreo_0_bQuGCMn3og.html"
   ]
 }
