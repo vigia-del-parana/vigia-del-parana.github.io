@@ -1,17 +1,17 @@
 {
-  "actualizado": "2026-12-12T07:53:00-03:00",
-  "resumen": "Sábado 12 de diciembre: Itaipú abrió dos canaletas del vertedero según los medios misioneros del 11/12 (la central espera una afluencia récord de unos 26.000 m³/s y lluvias de más de 100 mm el martes en Brasil), y Yacyretá recibe unos 24.300 m³/s con 25.000 a 30.000 previstos los próximos días. El río sube sobre todo aguas arriba: Corrientes (6,07 m) podría rozar 7,90 m hacia el 22/12 según el INA, mientras Paraná y Victoria siguen sobre el nivel de evacuación y Goya, La Paz y Reconquista sobre alerta. En Santa Fe el puerto marcó 5,21 m el 11/12 (2 cm menos que el día anterior y 9 cm bajo la alerta de 5,30 m), con 330 personas alojadas; el INA aún no renovó su tabla (toca el martes 15/12) y la última prevé 5,34 m el 16/12 y 5,63 m el 23/12.",
+  "actualizado": "2026-12-12T19:52:00-03:00",
+  "resumen": "Sábado 12 de diciembre: Itaipú mantiene abiertas dos canaletas del vertedero y advierte una afluencia que podría pasar los 26.000 m³/s (pico en la Triple Frontera previsto hacia el 16/12, con lluvias fuertes el martes en Brasil), y Yacyretá recibe unos 24.300 m³/s con 25.000 a 30.000 esperados. El río sube sobre todo aguas arriba: Corrientes (6,07 m el 11/12) podría rozar 7,90 m hacia el 22/12 según el INA, Paraná y Victoria siguen sobre el nivel de evacuación y Goya, La Paz y Reconquista sobre alerta. En Santa Fe el puerto marcó 5,19 m al mediodía de hoy (1 cm más que a las 0 h, tras semanas de baja; 11 cm bajo la alerta de 5,30 m), con 330 personas alojadas y defensas reforzadas; el INA prevé 5,34 m el 16/12 y 5,63 m el 23/12 y renueva su tabla el martes 15/12.",
   "represas": [
     {
       "nombre": "Itaipú",
       "estado": "Vertedero abierto (dos canaletas)",
-      "valor": "≈ 17.000",
+      "valor": "≈ 21.000",
       "unidad": "m³/s",
-      "valorNota": "Erogación de Itaipú en el reporte diario del INA del 10/12 (alerta 20.000 m³/s), anterior a la apertura. No se encontró el caudal que sale por el vertedero; la central espera una afluencia récord de unos 26.000 m³/s.",
-      "detalle": "Según Misiones Online (reproducida por Examedia el 11/12), Itaipú abrió dos canaletas del vertedero ante una afluencia récord prevista y lluvias de más de 100 mm el martes en Brasil; La Clave informó que usará el embalse para laminar el pico. No pude leer un parte oficial de Itaipú, así que cifras y hora exacta de apertura quedan sin confirmar.",
-      "fecha": "2026-12-11",
-      "fuente": "Misiones Online vía Examedia (11/12)",
-      "url": "https://www.examedia.com.ar/portada/post/88408686"
+      "valorNota": "Entrada de agua al embalse que se estabilizaría desde hoy, promedio diario, según La Clave (11/12) con datos de la Comisión Especial de Crecidas. Itaipú advierte que la afluencia podría superar 26.000 m³/s. No se encontró el caudal que sale por el vertedero.",
+      "detalle": "Itaipú mantiene abiertas dos canaletas, aumentará las descargas de forma gradual y concentrada durante el día, y usará el embalse para retener agua unos días. La Voz de Cataratas (12/12) prevé un pico de 117 m en el Puente de la Amistad hacia el miércoles 16/12, tras lluvias de más de 100 mm el martes. No pude leer un parte oficial de Itaipú.",
+      "fecha": "2026-12-12",
+      "fuente": "La Voz de Cataratas (12/12)",
+      "url": "https://lavozdecataratas.com/2026/12/12/itaipu-advierte-sobre-una-nueva-crecida-del-rio-parana-que-podria-alcanzar-los-117-metros-en-la-triple-frontera/"
     },
     {
       "nombre": "Yacyretá",
@@ -88,7 +88,7 @@
           "max": 5.9
         }
       ],
-      "nota": "Tabla del INA del viernes 4/12 (tendencias al 8 y 15/12); central con rango mínimo-máximo. Reconquista marcó 5,15 m el 4/12: alerta 5,10 m y evacuación 5,30 m: el central 8/12 ya está bajo evacuación por poco y el del 15/12 (5,44 m) la supera. Pendiente la actualización del martes 15/12 (el INA indica en su tabla del 11/12 que renueva los pronósticos a 7 y 14 días ese día). Rige la tabla del 4/12 hasta que haya dato nuevo."
+      "nota": "Tabla del INA del viernes 4/12 (tendencias al 8 y 15/12); central con rango mínimo-máximo. Reconquista marcó 5,15 m el 4/12: alerta 5,10 m y evacuación 5,30 m: el central 8/12 ya está bajo evacuación por poco y el del 15/12 (5,44 m) la supera. Pendiente la actualización del martes 15/12 (el INA indica en su tabla del 11/12 que renueva los pronósticos a 7 y 14 días ese día). Rige la tabla del 4/12 hasta que haya dato nuevo. ReconquistaHOY (12/12) cita al INA con un río cerca de 6 m hacia Navidad, sin tabla de valores."
     },
     "26": {
       "emitido": "2026-12-04",
@@ -133,7 +133,7 @@
           "max": 5.9
         }
       ],
-      "nota": "Tabla del INA con tendencias al 16 y 23/12 (informe hidrológico del 9/12) según la prensa; la tabla oficial del INA no estuvo accesible en esta corrida. Santa Fe marcó 5,21 m el 11/12: alerta 5,30 m y evacuación 5,70 m. El central del 16/12 queda apenas sobre la alerta y el del 23/12 a 7 cm de la evacuación; el máximo (5,90 m) la supera. El INA ve estabilización en 5 a 7 días y ascenso gradual hacia fin de mes por el Paraguay y Yacyretá. Pendiente la actualización del martes 15/12 (el INA indica en su tabla del 11/12 que renueva los pronósticos a 7 y 14 días ese día)."
+      "nota": "Tabla del INA con tendencias al 16 y 23/12 (informe hidrológico del 9/12) según la prensa; la tabla oficial del INA no estuvo accesible en esta corrida. Santa Fe marcó 5,19 m el 12/12 (mediodía): alerta 5,30 m y evacuación 5,70 m. El central del 16/12 queda apenas sobre la alerta y el del 23/12 a 7 cm de la evacuación; el máximo (5,90 m) la supera. El INA ve estabilización en 5 a 7 días y ascenso gradual hacia fin de mes por el Paraguay y Yacyretá. Pendiente la actualización del martes 15/12 (el INA indica en su tabla del 11/12 que renueva los pronósticos a 7 y 14 días ese día)."
     },
     "34": {
       "emitido": "2026-12-04",
@@ -158,42 +158,43 @@
       "resumen": "El río se estacionó en 6,09 m y el máximo probable sería 7,90 m el 22/12, casi un metro sobre la evacuación; Yacyretá recibe unos 24.300 m³/s y esperan 25.000 a 30.000."
     },
     {
-      "titulo": "Itaipú abrió dos canaletas del vertedero y alerta por una nueva crecida del Paraná",
-      "fuente": "Examedia (con Misiones Online)",
-      "fecha": "2026-12-11",
-      "url": "https://www.examedia.com.ar/portada/post/88408686",
-      "resumen": "La central prevé una afluencia récord cercana a 26.000 m³/s, inédita en casi 30 años, y lluvias de más de 100 mm el martes en Brasil; la nota no precisa caudal vertido ni hora de apertura."
+      "titulo": "Itaipú advierte una nueva crecida que podría llevar el Paraná a 117 m en la Triple Frontera",
+      "fuente": "La Voz de Cataratas",
+      "fecha": "2026-12-12",
+      "url": "https://lavozdecataratas.com/2026/12/12/itaipu-advierte-sobre-una-nueva-crecida-del-rio-parana-que-podria-alcanzar-los-117-metros-en-la-triple-frontera/",
+      "resumen": "La represa espera una afluencia que no se veía hace casi 30 años, subirá las descargas de a poco y retendrá agua en el embalse; el pico se prevé hacia el 16/12 tras lluvias intensas el martes."
     },
     {
-      "titulo": "Santa Fe: el Paraná bajó a 5,20 m, refuerzan defensas y ya hay 13 módulos en Colastiné Norte",
-      "fuente": "UNO Santa Fe",
-      "fecha": "2026-12-11",
-      "url": "https://www.unosantafe.com.ar/santa-fe/el-rio-parana-520-metros-santa-fe-pero-la-municipalidad-refuerza-defensas-y-ya-completo-13-modulos-colastine-norte-n10297136.html",
-      "resumen": "Quedan 330 personas alojadas (292 en Alto Verde y 38 en Colastiné Sur), hay 35 de 54 puntos de bombeo activos y se trabaja con bolseo y extracción de agua por filtraciones en La Vuelta del Paraguayo."
+      "titulo": "El INA anticipa que el Paraná volverá a superar la alerta en Santa Fe antes de Navidad",
+      "fuente": "AgenciaFe vía Examedia",
+      "fecha": "2026-12-12",
+      "url": "https://www.examedia.com.ar/portada/post/88411827",
+      "resumen": "Con el informe del 9/12, el pronóstico central para el puerto es 5,34 m el 16/12 y 5,63 m el 23/12, con un máximo de 5,90 m que superaría el nivel de evacuación de 5,70 m."
     },
     {
-      "titulo": "Reconquista: el Paraná en 5,22 m y 70 autoevacuados en General Obligado",
-      "fuente": "Examedia (Centro de Monitoreo de Santa Fe)",
-      "fecha": "2026-12-11",
-      "url": "https://www.examedia.com.ar/portada/post/88410245",
-      "resumen": "El parte del viernes 11/12 registra 16 evacuados y 70 autoevacuados en el departamento, con el río 8 cm bajo la referencia de evacuación de Reconquista."
+      "titulo": "Santa Fe: 330 evacuados, 13 módulos nuevos y defensas preventivas con el río en 5,18 m",
+      "fuente": "Examedia",
+      "fecha": "2026-12-12",
+      "url": "https://www.examedia.com.ar/portada/post/88412057",
+      "resumen": "La ciudad tiene 35 de 54 puntos de bombeo activos, hizo bolseo en Colastiné Sur y sigue con el camino de acceso en la Vuelta del Paraguayo, obra que advierten provisoria si el río llega a 5,40-5,50 m."
     },
     {
-      "titulo": "Chaco puso seis localidades en alerta naranja por el río Paraguay y el Paraná sube hacia Corrientes",
-      "fuente": "Infobae",
-      "fecha": "2026-12-11",
-      "url": "https://www.infobae.com/politica/2026/12/11/el-nino-chaco-puso-a-seis-localidades-en-alerta-naranja-por-la-creciente-del-rio-paraguay-y-el-parana-aumenta-su-cauce-en-corrientes/",
-      "resumen": "Isla del Cerrito ya pasó su cota de alerta, Formosa y Puerto Pilcomayo siguen en ascenso y el Paraná crece entre Libertad y la capital correntina; Salto Grande baja su embalse ante las lluvias."
+      "titulo": "Reconquista: el río está en 5,20 m, hay 10 familias afectadas y se esperan nuevos repuntes",
+      "fuente": "ReconquistaHOY",
+      "fecha": "2026-12-12",
+      "url": "https://www.reconquistahoy.com/94508-con-520-m-se-estaciono-el-nivel-del-rio-en-puerto-reconquista-y-se-viene-un-importante-repunte-situacion-de-las-familias-afectadas",
+      "resumen": "Dos familias están evacuadas y ocho se autoevacuaron; el municipio refuerza defensas y la EPE dejó sin servicio algunos suministros por seguridad. Hacia Navidad el río rondaría los 6 m."
     },
     {
-      "titulo": "Costa entrerriana: más de 60 familias evacuadas o autoevacuadas, con Paraná y Victoria sobre la evacuación",
-      "fuente": "APF Digital",
-      "fecha": "2026-12-11",
-      "url": "https://www.apfdigital.com.ar/noticias/2026/12/11/482547-crecida-del-rio-mas-de-60-familias-siguen-evacuadas-o-autoevacuadas-en-la-costa-del-parana",
-      "resumen": "El río marca 5,06 m en Paraná, 5,32 m en Victoria, 5,90 m en La Paz y 5,44 m en Diamante; en Bajada Grande y Las Cuevas hay familias asistidas o aisladas."
+      "titulo": "San Nicolás: el Paraná subió 8 cm en medio día y llegó a 3,82 m",
+      "fuente": "Opinando San Nicolás",
+      "fecha": "2026-12-12",
+      "url": "https://www.opinandosannicolas.ar/2026/12/altura-rio-parana-san-nicolas-12-diciembre-2026/",
+      "resumen": "La medición del mediodía marcó el ascenso desde 3,74 m; hace falta ver las próximas lecturas para saber si la suba continúa."
     }
   ],
   "fuentes_consultadas": [
+    "https://www.examedia.com.ar/portada/post/88411827 (tabla INA del 9/12 reproducida el 12/12; no hubo tabla nueva)",
     "https://alerta.ina.gob.ar/a5/diario/reporte_diario (reporte del 10/12: Itaipú 17.000, Yacyretá 22.500/24.900 m³/s; sin tabla numérica de pronóstico; el del 11/12 aún no estaba)",
     "No hubo tabla nueva del INA: la tabla del 11/12 no trae valores y renueva el martes 15/12; rigen los pronósticos de la prensa del 9/12 y la tabla del 4/12",
     "https://www.diarioepoca.com/1397505-el-rio-parana-podria-rozar-los-8-metros-en-una-semana-en-capital",
@@ -206,6 +207,12 @@
     "https://www.eby.gov.py/cota-82-97-msnm-resumen-ejecutivo-n-6167-09-12-2026/ (último Resumen Ejecutivo hallado)",
     "https://www.infobae.com/politica/2026/12/11/el-nino-chaco-puso-a-seis-localidades-en-alerta-naranja-por-la-creciente-del-rio-paraguay-y-el-parana-aumenta-su-cauce-en-corrientes/",
     "https://www.apfdigital.com.ar/noticias/2026/12/11/482547-crecida-del-rio-mas-de-60-familias-siguen-evacuadas-o-autoevacuadas-en-la-costa-del-parana",
-    "data/alturas.json (escalas INA/Prefectura al 11/12)"
+    "data/alturas.json (escalas INA/Prefectura al 11/12)",
+    "https://lavozdecataratas.com/2026/12/12/itaipu-advierte-sobre-una-nueva-crecida-del-rio-parana-que-podria-alcanzar-los-117-metros-en-la-triple-frontera/",
+    "https://www.examedia.com.ar/portada/post/88412057",
+    "https://www.cfin.com.ar/ciudad/rio-parana-subio-santa-fe-519-metros/",
+    "https://reconquista.gob.ar/reconquista-preparada-ante-el-fenomeno-de-el-nino-reporte-hidrologico-no-49/",
+    "https://www.reconquistahoy.com/94508-con-520-m-se-estaciono-el-nivel-del-rio-en-puerto-reconquista-y-se-viene-un-importante-repunte-situacion-de-las-familias-afectadas",
+    "https://www.opinandosannicolas.ar/2026/12/altura-rio-parana-san-nicolas-12-diciembre-2026/"
   ]
 }
