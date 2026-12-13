@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-12T19:52:00-03:00",
-  "resumen": "Sábado 12 de diciembre: Itaipú mantiene abiertas dos canaletas del vertedero y advierte una afluencia que podría pasar los 26.000 m³/s (pico en la Triple Frontera previsto hacia el 16/12, con lluvias fuertes el martes en Brasil), y Yacyretá recibe unos 24.300 m³/s con 25.000 a 30.000 esperados. El río sube sobre todo aguas arriba: Corrientes (6,07 m el 11/12) podría rozar 7,90 m hacia el 22/12 según el INA, Paraná y Victoria siguen sobre el nivel de evacuación y Goya, La Paz y Reconquista sobre alerta. En Santa Fe el puerto marcó 5,19 m al mediodía de hoy (1 cm más que a las 0 h, tras semanas de baja; 11 cm bajo la alerta de 5,30 m), con 330 personas alojadas y defensas reforzadas; el INA prevé 5,34 m el 16/12 y 5,63 m el 23/12 y renueva su tabla el martes 15/12.",
+  "actualizado": "2026-12-13T08:05:00-03:00",
+  "resumen": "Domingo 13 de diciembre: el INA no publicó tabla nueva (la del 11/12 no trae valores y renueva los pronósticos a 7 y 14 días el martes 15/12), así que rigen las proyecciones de la semana pasada. Itaipú mantiene abiertas dos canaletas y espera una afluencia que podría superar los 26.000 m³/s con pico hacia el 16/12, y Yacyretá recibe unos 24.300 m³/s con 25.000 a 30.000 esperados; el río sube sobre todo aguas arriba: Corrientes (6,12 m) podría pasar la evacuación hacia el 22/12 y Paraná y Victoria siguen sobre ese nivel, mientras Goya, La Paz y Reconquista están en alerta y Chaco y Formosa suman alertas por el Paraguay. En Santa Fe el puerto marcó 5,18 m el sábado (12 cm bajo la alerta de 5,30 m, con 330 personas alojadas) y el INA prevé 5,34 m el 16/12 y 5,63 m el 23/12, con un máximo de 5,90 m que superaría la evacuación.",
   "represas": [
     {
       "nombre": "Itaipú",
@@ -151,6 +151,13 @@
   },
   "noticias": [
     {
+      "titulo": "Chaco pasa a alerta naranja en seis localidades y el Paraná sigue subiendo en Corrientes",
+      "fuente": "NewsDigitales",
+      "fecha": "2026-12-12",
+      "url": "https://www.newsdigitales.com/politica/352356-crecida-de-los-rios-que-localidades-estan-en-alerta-y-donde-ya-hay-evacuaciones/",
+      "resumen": "Según Prefectura, San Javier, Paraná y Victoria están en etapa de evacuación y otros ocho puertos en alerta; el SMN avisa por tormentas y la onda del Paraguay avanza por Formosa."
+    },
+    {
       "titulo": "El INA ve al Paraná rozando los 8 metros en Corrientes dentro de una semana",
       "fuente": "Diario Época",
       "fecha": "2026-12-12",
@@ -184,35 +191,20 @@
       "fecha": "2026-12-12",
       "url": "https://www.reconquistahoy.com/94508-con-520-m-se-estaciono-el-nivel-del-rio-en-puerto-reconquista-y-se-viene-un-importante-repunte-situacion-de-las-familias-afectadas",
       "resumen": "Dos familias están evacuadas y ocho se autoevacuaron; el municipio refuerza defensas y la EPE dejó sin servicio algunos suministros por seguridad. Hacia Navidad el río rondaría los 6 m."
-    },
-    {
-      "titulo": "San Nicolás: el Paraná subió 8 cm en medio día y llegó a 3,82 m",
-      "fuente": "Opinando San Nicolás",
-      "fecha": "2026-12-12",
-      "url": "https://www.opinandosannicolas.ar/2026/12/altura-rio-parana-san-nicolas-12-diciembre-2026/",
-      "resumen": "La medición del mediodía marcó el ascenso desde 3,74 m; hace falta ver las próximas lecturas para saber si la suba continúa."
     }
   ],
   "fuentes_consultadas": [
-    "https://www.examedia.com.ar/portada/post/88411827 (tabla INA del 9/12 reproducida el 12/12; no hubo tabla nueva)",
-    "https://alerta.ina.gob.ar/a5/diario/reporte_diario (reporte del 10/12: Itaipú 17.000, Yacyretá 22.500/24.900 m³/s; sin tabla numérica de pronóstico; el del 11/12 aún no estaba)",
-    "No hubo tabla nueva del INA: la tabla del 11/12 no trae valores y renueva el martes 15/12; rigen los pronósticos de la prensa del 9/12 y la tabla del 4/12",
-    "https://www.diarioepoca.com/1397505-el-rio-parana-podria-rozar-los-8-metros-en-una-semana-en-capital",
-    "https://www.nortecorrientes.com/207563-itati-y-paso-de-la-patria-seran-las-mas-afectadas-por-otro-repunte-del-rio-parana-antes-de-navidad",
-    "https://www.examedia.com.ar/portada/post/88408686",
-    "https://www.laclave.com.py/2026/12/11/itaipu-utilizara-su-embalse-para-contener-nueva-inundacion-en-las-zonas-bajas/",
-    "https://www.unosantafe.com.ar/santa-fe/el-rio-parana-520-metros-santa-fe-pero-la-municipalidad-refuerza-defensas-y-ya-completo-13-modulos-colastine-norte-n10297136.html",
-    "https://www.examedia.com.ar/portada/post/88410245",
-    "https://www.perfil.com/clima/crecida-del-rio-parana-el-mapa-de-las-inundaciones-y-las-localidades-bajo-alerta-hoy-a50-agKbH3u0AMwQ",
-    "https://www.eby.gov.py/cota-82-97-msnm-resumen-ejecutivo-n-6167-09-12-2026/ (último Resumen Ejecutivo hallado)",
-    "https://www.infobae.com/politica/2026/12/11/el-nino-chaco-puso-a-seis-localidades-en-alerta-naranja-por-la-creciente-del-rio-paraguay-y-el-parana-aumenta-su-cauce-en-corrientes/",
-    "https://www.apfdigital.com.ar/noticias/2026/12/11/482547-crecida-del-rio-mas-de-60-familias-siguen-evacuadas-o-autoevacuadas-en-la-costa-del-parana",
-    "data/alturas.json (escalas INA/Prefectura al 11/12)",
+    "https://www.ina.gov.ar/archivos/alerta/TabProno20261211.pdf (tabla INA del 11/12 sin valores: renueva pronósticos a 7 y 14 días el 15/12)",
+    "https://www.ina.gov.ar/alerta/ (índice: pronóstico del 11/12, informe semanal del 9/12; sin tabla nueva)",
+    "https://alerta.ina.gob.ar/a5/diario/reporte_diario (reporte del 11/12: Corrientes 6,07, Yacyretá afluente 22.500 / efluente 24.900 m³/s)",
+    "https://www.agenciafe.com/nota/404981-El-INA-pronostico-un-nuevo-repunte-del-rio-Parana-y-proyecto-que-volvera-a-superar-el-nivel-de-alerta-en-Santa-Fe-antes-de-Navidad (tabla INA del 9/12: Santa Fe 5,34 y 5,63 m)",
+    "https://www.canal26.com/general/2026/12/10/yacyreta-el-caudal-del-rio-parana-se-mantiene-por-encima-del-promedio-historico-este-diciembre/",
+    "https://santafe.mitelefe.com/santa-fe/despues-de-varios-dias-en-descenso-volvio-a-crecer-el-rio-en-el-puerto-de-santa-fe-pid2574487",
+    "https://www.newsdigitales.com/politica/352356-crecida-de-los-rios-que-localidades-estan-en-alerta-y-donde-ya-hay-evacuaciones/",
     "https://lavozdecataratas.com/2026/12/12/itaipu-advierte-sobre-una-nueva-crecida-del-rio-parana-que-podria-alcanzar-los-117-metros-en-la-triple-frontera/",
+    "https://www.diarioepoca.com/1397505-el-rio-parana-podria-rozar-los-8-metros-en-una-semana-en-capital",
     "https://www.examedia.com.ar/portada/post/88412057",
-    "https://www.cfin.com.ar/ciudad/rio-parana-subio-santa-fe-519-metros/",
-    "https://reconquista.gob.ar/reconquista-preparada-ante-el-fenomeno-de-el-nino-reporte-hidrologico-no-49/",
     "https://www.reconquistahoy.com/94508-con-520-m-se-estaciono-el-nivel-del-rio-en-puerto-reconquista-y-se-viene-un-importante-repunte-situacion-de-las-familias-afectadas",
-    "https://www.opinandosannicolas.ar/2026/12/altura-rio-parana-san-nicolas-12-diciembre-2026/"
+    "data/alturas.json (escalas INA/Prefectura al 12/12)"
   ]
 }
