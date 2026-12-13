@@ -140,6 +140,12 @@ function projectStationRaw(estId){
   }
   return out.length?out:null;
 }
+var VIGIA_CORTO=4;   // días de Proyección Vigía que se muestran cuando no coincide con el INA
+// texto en criollo de por qué el INA y la Proyección Vigía pueden no coincidir
+function porQueDifiere(dv){
+  var sube=dv.ina.central>dv.vigia.central;
+  return "Esta vez el INA espera que el río "+(sube?"suba más":"baje más")+" de lo que calcula esta app ("+fmt(dv.ina.central)+" m contra "+fmt(dv.vigia.central)+" m para el "+dateLabel(dv.ina.fecha)+"). El INA tiene en cuenta cosas que nuestro cálculo no ve: lluvias pronosticadas, maniobras de las represas y agua que todavía viene en camino desde lejos.";
+}
 // ¿El pronóstico del INA cae fuera de la banda de la Proyección Vigía? Devuelve el punto más alejado.
 function divergenciaINA(proj, fcFuture){
   if(!proj||!fcFuture||!fcFuture.length) return null;
@@ -289,6 +295,10 @@ function render(){
   var today=todayStr();
   var fcFuture=(fc&&fc.puntos?fc.puntos:[]).filter(function(p){return p.fecha>=today;});
   PROJ_MEMO={}; var proj=e.marea?null:projectStation(z.estacion);
+  // si el INA queda fuera de la banda, la Proyección Vigía se recorta a sus primeros días (ahí es más confiable)
+  // y se muestra apagada: así nadie se queda con una línea que contradice al pronóstico oficial
+  var dv=divergenciaINA(proj,fcFuture);
+  if(dv) proj=proj.slice(0,VIGIA_CORTO);
   if(e.marea) sl=0;   // Delta inferior y Río de la Plata: la altura sigue a la marea y al viento, no a una tendencia
   var projPeak=proj?proj.reduce(function(m,p){return Math.max(m,p.central);},-Infinity):-Infinity;
   var peak=Math.max(proj?projPeak:h+Math.max(sl,0)*HORIZONTE, fcFuture.reduce(function(m,p){return Math.max(m,p.central);},-Infinity));
@@ -303,7 +313,13 @@ function render(){
   var mg=$("margen");
   if(next){ var faltan=Math.round((next[1]-h)*100); mg.className="margen "+(lvlNow===0?"ok":lvlNow===1?"":"alarm"); mg.textContent="Faltan "+faltan+" cm para "+next[0].charAt(0).toUpperCase()+next[0].slice(1)+" en tu zona ("+fmt(next[1])+" m)"; }
   else { mg.className="margen crit"; mg.textContent="Superó el umbral de salida de tu zona ("+fmt(t.s)+" m)"; }
-  if(next && proj){
+  if(next && proj && dv){
+    var ritmoD=sl>0.003?"Sube unos "+Math.round(sl*100)+" cm por día. ":sl<-0.003?"Baja unos "+Math.abs(Math.round(sl*100))+" cm por día. ":"Está estable. ";
+    var iHit=null, iMax=null; fcFuture.forEach(function(p){ if(!iHit && p.central>=next[1]) iHit=p; if(!iMax && p.max!=null && p.max>=next[1]) iMax=p; });
+    if(iHit) lines.push(ritmoD+"Según el pronóstico del INA, llegaría al umbral de "+next[0]+" ("+fmt(next[1])+" m) alrededor del "+dateLabel(iHit.fecha)+".");
+    else if(iMax) lines.push(ritmoD+"El valor central del INA no llega al umbral de "+next[0]+" ("+fmt(next[1])+" m), pero su escenario alto lo alcanza hacia el "+dateLabel(iMax.fecha)+".");
+    else lines.push(ritmoD+"El pronóstico del INA no llega al umbral de "+next[0]+" ("+fmt(next[1])+" m).");
+  } else if(next && proj){
     var hit=null; proj.forEach(function(p){ if(!hit && p.central>=next[1]) hit=p; });
     var hitMax=null; proj.forEach(function(p){ if(!hitMax && p.max!=null && p.max>=next[1]) hitMax=p; });
     var ritmo=sl>0.003?"Sube unos "+Math.round(sl*100)+" cm por día. ":sl<-0.003?"Baja unos "+Math.abs(Math.round(sl*100))+" cm por día. ":"Está estable. ";
@@ -318,16 +334,17 @@ function render(){
     else { lines.push("Está estable. El próximo umbral es "+next[0]+" ("+fmt(next[1])+" m), "+Math.round((next[1]-h)*100)+" cm más arriba."); }
   } else lines.push("El río superó el umbral de salida de tu zona ("+fmt(t.s)+" m).");
   if(proj){ var M=D.modelo.estaciones[String(z.estacion)], pl=proj[proj.length-1], pk=proj.reduce(function(m,p){return p.central>m.central?p:m;},proj[0]);
-    lines.push("Proyección Vigía a "+proj.length+" días (según cómo viene el río en "+entradasTxt(M,z.estacion)+"): "+fmt(pk.central)+" m hacia el "+dateLabel(pk.fecha)+(pk.max!=null?" (entre "+fmt(pk.min)+" y "+fmt(pk.max)+")":"")+"."); }
-  var dv=divergenciaINA(proj,fcFuture);
-  if(dv) lines.push("Ojo: esta vez la Proyección Vigía y el pronóstico del INA no coinciden ("+fmt(dv.vigia.central)+" m contra "+fmt(dv.ina.central)+" m para el "+dateLabel(dv.ina.fecha)+"). Cuando difieren, seguí el del INA: usa modelos hidrológicos completos y el pronóstico de lluvias, que esta app no tiene.");
+    if(!dv) lines.push("Proyección Vigía a "+proj.length+" días (según cómo viene el río en "+entradasTxt(M,z.estacion)+"): "+fmt(pk.central)+" m hacia el "+dateLabel(pk.fecha)+(pk.max!=null?" (entre "+fmt(pk.min)+" y "+fmt(pk.max)+")":"")+"."); }
+  if(dv) lines.push(porQueDifiere(dv)+" Por eso esta semana la Proyección Vigía se muestra apagada y solo "+VIGIA_CORTO+" días: guiate por el INA.");
   lines.push("Niveles oficiales en "+e.nombre+": alerta "+fmt(e.alerta)+" m · evacuación "+fmt(e.evac)+" m.");
   if(fcFuture.length){ var fp=fcFuture[fcFuture.length-1]; lines.push("Pronóstico del INA para el "+dateLabel(fp.fecha)+": "+fmt(fp.central)+" m"+(fp.max!=null?" (hasta "+fmt(fp.max)+" m)":"")+"."); }
   var box=$("lines"); box.textContent=""; lines.forEach(function(s){ var p=document.createElement("p"); p.textContent=s; box.appendChild(p); });
   var best=null,bc=-Infinity;
-  upstreamOf(e,8).forEach(function(up){ var us=serieOf(up.id); if(us&&us.length>7){ var c=us[us.length-1][1]-valueDaysAgo(us,7); if(c>bc){ bc=c; best=up; } } });
+  // aguas abajo de la confluencia también cuenta el río Paraguay: sus crecidas llegan a todo el Paraná medio e inferior
+  var cand=upstreamOf(e,8); if(e.rio==="Paraná" && e.orden>11) D.est.forEach(function(x){ if(x.rio==="Paraguay" && cand.indexOf(x)<0) cand.push(x); });
+  cand.forEach(function(up){ var us=serieOf(up.id); if(us&&us.length>7){ var c=us[us.length-1][1]-valueDaysAgo(us,7); if(c>bc){ bc=c; best=up; } } });
   if(best && !e.marea){ var sig=document.createElement("p"); sig.className="signal"+(bc>=0.3?"":" calm");
-    sig.textContent = bc>=0.3 ? "Aguas arriba viene agua: "+best.nombre+" subió "+Math.round(bc*100)+" cm en 7 días. Ese pulso llega a tu ciudad días después." : "Aguas arriba sin cambios grandes: el puerto que más varió fue "+best.nombre+", "+cm(bc)+" en 7 días."; box.appendChild(sig); }
+    sig.textContent = bc>=0.3 ? "Aguas arriba viene agua: "+best.nombre+(best.rio!==e.rio?" (río "+best.rio+")":"")+" subió "+Math.round(bc*100)+" cm en 7 días. Ese pulso llega a tu ciudad días después." : "Aguas arriba sin cambios grandes: el puerto que más varió fue "+best.nombre+(best.rio!==e.rio?" (río "+best.rio+")":"")+", "+cm(bc)+" en 7 días."; box.appendChild(sig); }
   drawGauge(h,t,e); drawChart(serie,fc,t,e.marea?null:sl,proj,dv);
   renderTodo(lvlNow,z); renderUp(e); renderDams(); renderFc(z.estacion,e); renderNews(); renderAportes(z,e,h,last[0]);
 }
@@ -460,10 +477,11 @@ function drawChart(serie,fc,t,sl,proj,dv){
   if(proj){
     var band="M"+x(last[0])+","+y(last[1]); proj.forEach(function(p){ band+=" L"+x(p.fecha)+","+y(p.max!=null?p.max:p.central); });
     for(var q=proj.length-1;q>=0;q--){ band+=" L"+x(proj[q].fecha)+","+y(proj[q].min!=null?proj[q].min:proj[q].central); } band+=" Z";
-    svg.appendChild(svgEl("path",{d:band,fill:"var(--water)",opacity:.12}));
+    var pc=dv?"var(--muted)":"var(--water)";
+    svg.appendChild(svgEl("path",{d:band,fill:pc,opacity:dv?.08:.12}));
     var pl="M"+x(last[0])+","+y(last[1]); proj.forEach(function(p){ pl+=" L"+x(p.fecha)+","+y(p.central); });
-    svg.appendChild(svgEl("path",{d:pl,fill:"none",stroke:"var(--water)","stroke-width":2,"stroke-dasharray":"4 3"}));
-    var pe=proj[proj.length-1]; svg.appendChild(svgEl("text",{x:x(pe.fecha),y:y(pe.central)-9,"text-anchor":"end","font-size":11.5,fill:"var(--water)","font-weight":600},fmt(pe.central)));
+    svg.appendChild(svgEl("path",{d:pl,fill:"none",stroke:pc,"stroke-width":dv?1.5:2,"stroke-dasharray":"4 3",opacity:dv?.7:1}));
+    var pe=proj[proj.length-1]; if(!dv) svg.appendChild(svgEl("text",{x:x(pe.fecha),y:y(pe.central)-9,"text-anchor":"end","font-size":11.5,fill:"var(--water)","font-weight":600},fmt(pe.central)));
   } else if(sl!=null){
     svg.appendChild(svgEl("path",{d:"M"+x(last[0])+","+y(last[1])+" L"+x(isoD(endD))+","+y(Math.max(lo,Math.min(hi,trendEnd))),fill:"none",stroke:"var(--muted)","stroke-width":1.5,"stroke-dasharray":"2 4"}));
   }
@@ -476,8 +494,8 @@ function drawChart(serie,fc,t,sl,proj,dv){
   svg.appendChild(svgEl("circle",{cx:x(last[0]),cy:y(last[1]),r:5,fill:"var(--water)"}));
   svg.appendChild(svgEl("text",{x:x(last[0])-8,y:y(last[1])-9,"text-anchor":"end","font-size":12,fill:"var(--ink)","font-weight":600},fmt(last[1])+" m"));
   var c=$("chart"); c.textContent=""; c.appendChild(svg);
-  $("legend").innerHTML='<span><i style="background:var(--water)"></i>Medido</span>'+(fpts.length?'<span><i style="background:var(--silt)"></i>Pronóstico INA (central y rango)</span>':'')+(proj?'<span><i style="background:var(--water);opacity:.6"></i>Proyección Vigía y banda de error <a href="#como-proyecta" class="ast" title="Cómo se calcula">*</a></span>':sl==null?'':'<span><i style="background:var(--muted)"></i>Tendencia '+HORIZONTE+' días (estimación propia)</span>');
-  if(proj){ var M=D.modelo.estaciones[String(state.loc.estacion)]; $("chartNote").textContent="La proyección Vigía mira cuánto subió o bajó el río en las últimas dos semanas en "+entradasTxt(M,state.loc.estacion)+" y, con lo que pasó en los últimos "+(D.modelo.anios||3)+" años, estima cómo sigue en este puerto. La banda es el error real del método al probarlo contra el pasado"+(proj[0].sube?", medido en días en que el río venía subiendo como ahora":"")+"."+(dv?" Esta vez el pronóstico del INA queda fuera de esa banda: vale el del INA.":" Cuando el INA publica pronóstico, vale el INA."); }
+  $("legend").innerHTML='<span><i style="background:var(--water)"></i>Medido</span>'+(fpts.length?'<span><i style="background:var(--silt)"></i>Pronóstico INA (central y rango)</span>':'')+(proj?(dv?'<span><i style="background:var(--muted);opacity:.6"></i>Proyección Vigía (solo '+VIGIA_CORTO+' días: no coincide con el INA) <a':'<span><i style="background:var(--water);opacity:.6"></i>Proyección Vigía y banda de error <a')+' href="#como-proyecta" class="ast" title="Cómo se calcula">*</a></span>':sl==null?'':'<span><i style="background:var(--muted)"></i>Tendencia '+HORIZONTE+' días (estimación propia)</span>');
+  if(proj){ var M=D.modelo.estaciones[String(state.loc.estacion)]; $("chartNote").textContent="La proyección Vigía mira cuánto subió o bajó el río en las últimas dos semanas en "+entradasTxt(M,state.loc.estacion)+" y, con lo que pasó en los últimos "+(D.modelo.anios||3)+" años, estima cómo sigue en este puerto. La banda es el error real del método al probarlo contra el pasado"+(proj[0].sube?", medido en días en que el río venía subiendo como ahora":"")+"."+(dv?" "+porQueDifiere(dv)+" Por eso acá la mostramos apagada y solo "+VIGIA_CORTO+" días: guiate por el INA.":" Cuando el INA publica pronóstico, vale el INA."); }
   else if(sl==null){ $("chartNote").textContent="En el Delta inferior y el Río de la Plata cada punto es la altura más alta registrada ese día. Acá manda la marea y el viento (sudestada), así que no se dibuja tendencia: para lo que viene, seguí los avisos del INA y del Servicio de Hidrografía Naval."; }
   else { $("chartNote").textContent="La tendencia prolonga el ritmo de la última semana; sirve para orientarse, no reemplaza al pronóstico del INA."; }
 }
