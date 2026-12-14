@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-13T19:57:00-03:00",
-  "resumen": "Domingo 13 de diciembre por la noche: el INA todavía no publicó tabla nueva (renueva los pronósticos a 7 y 14 días el martes 15/12), así que rigen las proyecciones de la semana pasada. Itaipú mantiene dos compuertas del vertedero abiertas y espera una afluencia récord de unos 26.000 m³/s con lluvias fuertes el martes en Brasil, y Yacyretá recibe unos 24.300 m³/s con 25.000 a 30.000 esperados; el río sube sobre todo aguas arriba: Corrientes (6,12 m) podría pasar la evacuación hacia el 22/12, Paraná (5,07 m) y Victoria (5,20 m) siguen sobre ese nivel, y Barranqueras, Goya, La Paz y Reconquista están en alerta. En Santa Fe el puerto marcó 5,22 m este domingo a la tarde: subió 3 cm en 12 horas y cortó casi tres semanas de bajante, pero sigue 8 cm bajo la alerta de 5,30 m y hay 330 personas alojadas; el INA prevé 5,34 m el 16/12 y 5,63 m el 23/12, con un máximo de 5,90 m que superaría la evacuación, y rige un aviso naranja del SMN por tormentas.",
+  "actualizado": "2026-12-14T07:52:00-03:00",
+  "resumen": "Lunes 14 de diciembre: el INA todavía no publicó tabla nueva (renueva los pronósticos a 7 y 14 días mañana martes 15/12), así que rigen las proyecciones vigentes. Yacyretá recibe unos 27.700 m³/s y la EBY anticipa entre 28.000 y 32.000 m³/s en los próximos días, mientras Itaipú mantiene dos compuertas del vertedero abiertas y espera una afluencia récord de unos 26.000 m³/s tras lluvias fuertes el martes en Brasil; el río sube sobre todo aguas arriba: Corrientes (6,19 m el 13/12) podría rozar los 7,90 m el 22/12, sobre su evacuación de 7,00 m, y Barranqueras, Goya, La Paz y Reconquista están en alerta o cerca, con Paraná (5,09 m) y Victoria sobre su nivel de evacuación. En Santa Fe el puerto marcó 5,19 m el 13/12, apenas 11 cm bajo la alerta de 5,30 m, con 330 personas alojadas; el INA prevé 5,34 m el 16/12 y 5,63 m el 23/12, con un máximo de 5,90 m que superaría la evacuación de 5,70 m.",
   "represas": [
     {
       "nombre": "Itaipú",
@@ -8,7 +8,7 @@
       "valor": "≈ 21.000",
       "unidad": "m³/s",
       "valorNota": "Entrada de agua al embalse que se estabilizaría desde hoy, promedio diario, según La Clave (11/12) con datos de la Comisión Especial de Crecidas. Itaipú advierte que la afluencia podría superar 26.000 m³/s. No se encontró el caudal que sale por el vertedero.",
-      "detalle": "Itaipú mantiene abiertas dos compuertas del vertedero y prevé una afluencia récord de casi 30 años (unos 26.000 m³/s), con lluvias de más de 100 mm el martes sobre una cuenca saturada y una cota de hasta 117 m en la Triple Frontera. No pude leer un parte oficial de Itaipú.",
+      "detalle": "Itaipú mantiene abiertas dos compuertas del vertedero y prevé una afluencia récord de casi 30 años (unos 26.000 m³/s), con lluvias de más de 100 mm el martes sobre una cuenca saturada y una cota de hasta 117 m en la Triple Frontera. El INA estima una descarga de entre 16.800 y 26.200 m³/s. No pude leer un parte oficial de Itaipú de hoy.",
       "fecha": "2026-12-13",
       "fuente": "Noticias de la Calle (13/12)",
       "url": "https://www.noticiasdelacalle.com.ar/noticias/2026/12/13/213232-itaipu-alerto-por-una-crecida-del-rio-parana-ante-el-ingreso-de-un-caudal-record-en-casi-30-anos"
@@ -16,13 +16,13 @@
     {
       "nombre": "Yacyretá",
       "estado": "Vertedero principal y Aña Cuá abiertos; afluente alto y en alza",
-      "valor": "≈ 24.300",
+      "valor": "≈ 27.700",
       "unidad": "m³/s",
-      "valorNota": "Caudal afluente a Yacyretá del día según el boletín de la EBY citado por Diario Época el 12/12 (alerta del INA: 25.000; evacuación: 30.000). El INA midió 24.900 m³/s de erogación el 10/12.",
-      "detalle": "La EBY proyecta entre 25.000 y 30.000 m³/s de afluente los próximos días, con vertedero principal y Aña Cuá abiertos según el último Resumen Ejecutivo disponible (N° 6167 del 9/12). Ayolas ya superó el nivel de inundabilidad el 11/12 (ABC Color).",
-      "fecha": "2026-12-12",
-      "fuente": "Diario Época citando a la EBY (12/12)",
-      "url": "https://www.diarioepoca.com/1397505-el-rio-parana-podria-rozar-los-8-metros-en-una-semana-en-capital"
+      "valorNota": "Caudal afluente estimado a Yacyretá el domingo 13/12 según el Alerta Hidrológico N° 5 de la EBY, con tendencia ascendente (alerta del INA: 25.000; evacuación: 30.000). La EBY anticipa 28.000 a 32.000 m³/s en los próximos días.",
+      "detalle": "Si se confirma el ingreso de hasta 32.000 m³/s sería el mayor del año, por encima de los 30.200 m³/s del 31/10. Aguas abajo, Ayolas marca 5,08 m y se proyectan 5,50 m para el miércoles; se preparan nuevas evacuaciones. No encontré el caudal que sale por el vertedero.",
+      "fecha": "2026-12-13",
+      "fuente": "Elonce y El Monterizo citando a la EBY (14/12)",
+      "url": "https://www.elonce.com/sociedad/crecida-del-rio-parana-en-navidad-preven-caudales-record.htm"
     }
   ],
   "pronosticos": {
@@ -43,7 +43,7 @@
           "max": null
         }
       ],
-      "nota": "Tabla del INA con tendencias al 16 y 23/12 (informe del 9/12) según la prensa; la tabla oficial no estuvo accesible. Corrientes marcó 6,07 m el 11/12 (alerta 6,50 m, evacuación 7,00 m). Diario Época (12/12) cita un máximo probable del INA de 7,90 m el 22/12 y Norte Corrientes (11/12) 7,70 m el 23/12, ambos sobre la evacuación; no figura el rango mínimo-máximo oficial. Pendiente la actualización del martes 15/12."
+      "nota": "Tabla del INA con tendencias al 16 y 23/12 (informe del 9/12) según la prensa; la tabla oficial no estuvo accesible. Corrientes marcó 6,19 m el 13/12 (6,09 m según Elonce) (alerta 6,50 m, evacuación 7,00 m). Diario Época (12/12) cita un máximo probable del INA de 7,90 m el 22/12 y Norte Corrientes (11/12) 7,70 m el 23/12, ambos sobre la evacuación; no figura el rango mínimo-máximo oficial. Pendiente la actualización del martes 15/12."
     },
     "20": {
       "emitido": "2026-12-04",
@@ -99,9 +99,15 @@
           "min": 5.9,
           "central": 6.17,
           "max": 6.5
+        },
+        {
+          "fecha": "2026-12-22",
+          "min": null,
+          "central": 6.33,
+          "max": null
         }
       ],
-      "nota": "Tabla del INA del viernes 4/12 (tendencias al 8 y 15/12); central con rango mínimo-máximo. La Paz marcó 5,87 m el 4/12: alerta 5,80 m y evacuación 6,15 m: el central del 15/12 (6,17 m) llega a la evacuación. Pendiente la actualización del martes 15/12 (el INA indica en su tabla del 11/12 que renueva los pronósticos a 7 y 14 días ese día). Rige la tabla del 4/12 hasta que haya dato nuevo."
+      "nota": "Tabla del INA del viernes 4/12 (tendencias al 8 y 15/12); central con rango mínimo-máximo. La Paz marcó 5,87 m el 4/12: alerta 5,80 m y evacuación 6,15 m: el central del 15/12 (6,17 m) llega a la evacuación. Elonce (14/12) cita la proyección del INA de 6,33 m para el 22/12 (central, sin rango). La Paz marcó 5,97 m (alerta 5,80 m, evacuación 6,15 m). Pendiente la actualización del martes 15/12."
     },
     "29": {
       "emitido": "2026-12-04",
@@ -112,9 +118,15 @@
           "min": 5.0,
           "central": 5.24,
           "max": 5.6
+        },
+        {
+          "fecha": "2026-12-22",
+          "min": null,
+          "central": 5.36,
+          "max": null
         }
       ],
-      "nota": "Tabla del INA del viernes 4/12 (tendencias al 8 y 15/12); central con rango mínimo-máximo. Paraná marcó 5,22 m el 4/12: alerta 4,70 m y evacuación 5,00 m: todo el rango queda en o sobre la evacuación. Pendiente la actualización del martes 15/12 (el INA indica en su tabla del 11/12 que renueva los pronósticos a 7 y 14 días ese día). Rige la tabla del 4/12 hasta que haya dato nuevo."
+      "nota": "Tabla del INA del viernes 4/12 (tendencias al 8 y 15/12); central con rango mínimo-máximo. Paraná marcó 5,22 m el 4/12: alerta 4,70 m y evacuación 5,00 m: todo el rango queda en o sobre la evacuación. Elonce (14/12) cita la proyección del INA de 5,36 m para el 22/12 (central, sin rango). Paraná marcó 5,09 m el 14/12 (alerta 4,70 m, evacuación 5,00 m). Pendiente la actualización del martes 15/12."
     },
     "30": {
       "emitido": "2026-12-09",
@@ -151,18 +163,32 @@
   },
   "noticias": [
     {
+      "titulo": "Yacyretá anticipa hasta 32.000 m³/s y el INA ve a Corrientes en 7,90 m el 22/12",
+      "fuente": "Elonce",
+      "fecha": "2026-12-14",
+      "url": "https://www.elonce.com/sociedad/crecida-del-rio-parana-en-navidad-preven-caudales-record.htm",
+      "resumen": "El ingreso a la represa rondaría los 27.700 m³/s y subiría a entre 28.000 y 32.000. El escenario máximo para Corrientes supera la evacuación, y Paraná y La Paz seguirían subiendo hacia el 22/12."
+    },
+    {
+      "titulo": "Ayolas se prepara para nuevas evacuaciones por la crecida",
+      "fuente": "1000 Noticias (Paraguay)",
+      "fecha": "2026-12-14",
+      "url": "https://1000noticias.com.py/2026/12/14/ayolas-se-prepara-para-nuevas-evacuaciones-ante-la-crecida-del-rio-parana/",
+      "resumen": "El río está en 5,08 m frente a Ayolas y se esperan 5,50 m el miércoles. Cerca del 80 % de las familias que volvieron a sus casas tras el pico anterior tendría que ser trasladada otra vez."
+    },
+    {
+      "titulo": "Boletín del INA: más lluvias del 15 al 21/12 y una onda de crecida similar o mayor a la de octubre",
+      "fuente": "Examedia (con Diario Norte)",
+      "fecha": "2026-12-14",
+      "url": "https://www.examedia.com.ar/portada/post/88419982",
+      "resumen": "Corrientes, Goya y La Paz podrían llegar a los umbrales de evacuación. Itaipú descargaría entre 16.800 y 26.200 m³/s y Yacyretá entre 23.000 y 28.000."
+    },
+    {
       "titulo": "Santa Fe: el Paraná subió 3 cm en 12 horas y se frenó la bajante de casi tres semanas",
       "fuente": "UNO Santa Fe",
       "fecha": "2026-12-13",
       "url": "https://www.unosantafe.com.ar/santa-fe/el-rio-parana-subio-tres-centimetros-12-horas-santa-fe-y-el-ina-proyecta-un-nuevo-repunte-antes-navidad-n10297365.html",
       "resumen": "El puerto marcó 5,22 m, todavía bajo la alerta de 5,30 m, y el INA proyecta 5,34 m el 16/12 y 5,63 m el 23/12. Siguen 330 personas en los centros de Alto Verde y Colastiné Sur."
-    },
-    {
-      "titulo": "Victoria y Paraná superan la cota de evacuación y otras nueve localidades siguen en alerta",
-      "fuente": "ChacoDíaPorDía",
-      "fecha": "2026-12-13",
-      "url": "https://chacodiapordia.com/crecida-del-rio-parana-dos-localidades-evacuadas-y-otras-nueve-bajo-alerta-este-domingo/",
-      "resumen": "Victoria (5,20 m) y Paraná (5,07 m) están sobre su nivel de evacuación; Barranqueras, La Paz, Goya, Diamante, Reconquista, Esquina, San Lorenzo, Hernandarias y Villa Constitución figuran en alerta."
     },
     {
       "titulo": "Entre Ríos: alerta amarilla por tormentas y familias autoevacuadas en Paraná, Victoria y La Paz",
@@ -177,35 +203,19 @@
       "fecha": "2026-12-13",
       "url": "https://www.diarionorte.com/338244-el-parana-vuelve-a-crecer-supera-el-nivel-de-alerta-y-hay-1695-evacuados",
       "resumen": "El río llegó a 6,05 m a las 4 de la madrugada, 5 cm sobre la alerta y a 45 cm de la evacuación. El último relevamiento oficial cuenta 1.695 personas en 592 hogares, 164 de ellas en tres centros provinciales."
-    },
-    {
-      "titulo": "Itaipú anticipa una afluencia récord en casi 30 años y mantiene dos compuertas abiertas",
-      "fuente": "Noticias de la Calle",
-      "fecha": "2026-12-13",
-      "url": "https://www.noticiasdelacalle.com.ar/noticias/2026/12/13/213232-itaipu-alerto-por-una-crecida-del-rio-parana-ante-el-ingreso-de-un-caudal-record-en-casi-30-anos",
-      "resumen": "La represa espera unos 26.000 m³/s de entrada y lluvias de más de 100 mm el martes en Brasil, lo que podría elevar la cota del río a 117 m en la zona de la Triple Frontera."
-    },
-    {
-      "titulo": "Aviso naranja por tormentas fuertes en la ciudad de Santa Fe",
-      "fuente": "El Litoral",
-      "fecha": "2026-12-13",
-      "url": "https://www.ellitoral.com/area-metropolitana/santafe-alertanaranja-tormentasfuertes-smn-precipitaciones-inestabilidad-pronosticoextendido-serviciometeorologiconacional-lluvias_0_yKWjeS4OAa.html",
-      "resumen": "El SMN anunció tormentas fuertes para el domingo, con probabilidad alta de lluvia durante el día y mejoría hacia la noche. Es un factor a seguir porque el municipio ya tuvo anegamientos tras el temporal del sábado."
     }
   ],
   "fuentes_consultadas": [
-    "https://www.ina.gob.ar/alerta/ (índice: pronóstico del 11/12, informe hidrométrico del 13/12, semanal del 9/12; sin tabla nueva)",
-    "https://www.ina.gob.ar/archivos/alerta/TabProno20261211.pdf (tabla INA del 11/12 sin valores: renueva pronósticos a 7 y 14 días el 15/12)",
-    "https://www.ina.gob.ar/archivos/alerta/Cuadro_2026dic13.pdf (informe hidrométrico del 13/12; tabla sin texto extraíble)",
-    "https://alerta.ina.gob.ar/a5/diario/reporte_diario (reporte del 11/12: Yacyretá afluente 24.300 / efluente 25.400 m³/s; no accesible en esta corrida)",
-    "https://www.unosantafe.com.ar/santa-fe/el-rio-parana-subio-tres-centimetros-12-horas-santa-fe-y-el-ina-proyecta-un-nuevo-repunte-antes-navidad-n10297365.html (Santa Fe 5,22 m e INA 16 y 23/12)",
-    "https://elmonterizo.com/el-parana-dejo-de-bajar-y-ya-hay-una-fecha-marcada-en-rojo-antes-de-navidad",
-    "https://chacodiapordia.com/crecida-del-rio-parana-dos-localidades-evacuadas-y-otras-nueve-bajo-alerta-este-domingo/",
+    "https://www.elonce.com/sociedad/crecida-del-rio-parana-en-navidad-preven-caudales-record.htm (14/12: Yacyretá, INA Paraná/La Paz/Corrientes 22/12)",
+    "https://elmonterizo.com/el-parana-sube-de-cara-a-navidad-yacyreta-preve-un-caudal-record-de-32000-metros-cubicos (14/12: Alerta Hidrológico EBY N° 5)",
+    "https://1000noticias.com.py/2026/12/14/ayolas-se-prepara-para-nuevas-evacuaciones-ante-la-crecida-del-rio-parana/",
+    "https://www.examedia.com.ar/portada/post/88419982 (INA Boletín N° 15 del 10/12)",
+    "https://www.examedia.com.ar/portada/post/88408686 (Itaipú, 11/12)",
     "https://www.diarionorte.com/338244-el-parana-vuelve-a-crecer-supera-el-nivel-de-alerta-y-hay-1695-evacuados",
+    "https://santafe.mitelefe.com/noticias/el-rio-parana-sigue-en-baja-en-santa-fe-y-el-municipio-sostiene-la-asistencia-pid2574516 (Santa Fe 5,19 m, 13/12)",
+    "https://www.unosantafe.com.ar/santa-fe/el-rio-parana-subio-tres-centimetros-12-horas-santa-fe-y-el-ina-proyecta-un-nuevo-repunte-antes-navidad-n10297365.html",
     "https://prensamercosur.org/2026/12/13/argentina-alerta-amarilla-en-doce-departamentos-de-entre-rios-por-tormentas-fuertes-y-niveles-de-rio-en-aumento/",
-    "https://www.noticiasdelacalle.com.ar/noticias/2026/12/13/213232-itaipu-alerto-por-una-crecida-del-rio-parana-ante-el-ingreso-de-un-caudal-record-en-casi-30-anos",
-    "https://www.ellitoral.com/area-metropolitana/santafe-alertanaranja-tormentasfuertes-smn-precipitaciones-inestabilidad-pronosticoextendido-serviciometeorologiconacional-lluvias_0_yKWjeS4OAa.html",
-    "https://www.lt10.com.ar/noticia/516298--el-rio-parana-sigue-bajando-y-la-municipalidad-mantiene-la-asistencia",
-    "data/alturas.json (escalas INA/Prefectura al 12/12)"
+    "https://www.ina.gob.ar/alerta/ (no accesible en esta corrida; sin tabla nueva del INA, renueva el 15/12)",
+    "data/alturas.json (escalas INA/Prefectura al 13/12)"
   ]
 }
