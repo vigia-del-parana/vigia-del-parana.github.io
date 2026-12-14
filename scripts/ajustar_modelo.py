@@ -20,6 +20,10 @@ tiempo: el error de cada bloque se mide con un modelo ajustado sin ese bloque. E
 fuera de muestra es la banda de la app (err), y err_sube es el mismo error medido solo en
 días en que el puerto venía subiendo más de SUBE_7D m por semana.
 
+Desde diciembre de 2026 se usa la historia desde 2010 (antes, 3 años) y el río Paraguay es candidato para
+todos los puertos del Paraná aguas abajo de la confluencia: con 3 años el modelo no veía las crecidas del
+Paraguay y proyectaba bajas cuando el INA anunciaba subas.
+
 Fuente: API pública del INA (alerta.ina.gob.ar).
 Con VIGIA_CACHE=archivo.json se guardan/leen las series para recalibrar sin volver a bajarlas.
 """
@@ -28,7 +32,7 @@ import numpy as np
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://alerta.ina.gob.ar/a5/getObservaciones"
-ANIOS = 3
+INICIO = dt.date(2010, 1, 1)   # historia usada: desde 2010 entran crecidas grandes del Paraguay (2014, 2015-16, 2019)
 H = 15             # horizonte en días
 VENTANA = 8        # hasta cuántas posiciones aguas arriba se buscan entradas (Santa Fe llega a Corrientes)
 MAX_ENTRADAS = 4
@@ -82,15 +86,20 @@ def cargar_series(est):
         c = json.load(open(cache, encoding="utf-8"))
         print("series leídas de", cache, "hasta", c["d1"], file=sys.stderr)
         return {int(k): v for k, v in c["series"].items()}, c["d1"]
-    d0, d1 = hoy - dt.timedelta(days=365 * ANIOS), hoy
+    d0, d1 = INICIO, hoy
     series = {}
     for e in est:
-        try:
-            series[e["id"]] = daily(fetch(e["serie_id"], d0.isoformat(), (d1 + dt.timedelta(days=1)).isoformat()), d0, d1)
-            print("ok", e["nombre"], sum(v is not None for v in series[e["id"]]), "días", file=sys.stderr)
-        except Exception as ex:
-            print("fallo", e["nombre"], ex, file=sys.stderr)
-        time.sleep(0.4)
+        s, ok = {}, True
+        for y in range(d0.year, d1.year + 1, 4):   # de a 4 años, para no pedirle al INA una serie enorme de una vez
+            a, b = max(d0, dt.date(y, 1, 1)), min(dt.date(y + 4, 1, 1), d1 + dt.timedelta(days=1))
+            try:
+                s.update(fetch(e["serie_id"], a.isoformat(), b.isoformat()))
+            except Exception as ex:
+                print("fallo", e["nombre"], y, ex, file=sys.stderr); ok = False
+            time.sleep(0.3)
+        if s:
+            series[e["id"]] = daily(s, d0, d1)
+            print("ok" if ok else "parcial", e["nombre"], sum(v is not None for v in series[e["id"]]), "días", file=sys.stderr)
     if cache:
         json.dump({"d0": d0.isoformat(), "d1": d1.isoformat(), "series": {str(k): v for k, v in series.items()}}, open(cache, "w", encoding="utf-8"))
     return series, d1.isoformat()
@@ -161,6 +170,9 @@ def main():
         if did not in series:
             continue
         cands = [u["id"] for u in est if u["id"] in series and u["orden"] <= e["orden"] and e["orden"] - u["orden"] <= VENTANA]
+        # aguas abajo de la confluencia, el río Paraguay siempre es candidato: sus crecidas llegan a todo el Paraná medio e inferior
+        if e.get("rio") == "Paraná" and e["orden"] > 11:
+            cands += [u["id"] for u in est if u["id"] in series and u.get("rio") == "Paraguay" and u["id"] not in cands]
         pool = [(s, a, b) for s in cands for a, b in VENTANAS]
         elegidas, mejor, val = [], None, None
         while len(elegidas) < MAX_ENTRADAS:
@@ -190,7 +202,7 @@ def main():
         else:
             modelo[str(did)] = {"persistencia": pers}
             print(f'{e["nombre"]:24s} sin modelo mejor que persistencia', file=sys.stderr)
-    doc = {"ajustado": dt.date.today().isoformat(), "datos_hasta": hasta, "anios": ANIOS, "horizonte": H,
+    doc = {"ajustado": dt.date.today().isoformat(), "datos_hasta": hasta, "anios": round((dt.date.fromisoformat(hasta) - INICIO).days / 365.25), "desde": INICIO.isoformat(), "horizonte": H,
            "metodo": "directo", "sube_7d": SUBE_7D,
            "nota": "Proyección Vigía, método directo por horizonte: para cada puerto, el cambio de altura a k días (k=1..15) es la suma de w[k-1][i] por el cambio medido en cada entrada i: h_id(t-desde) - h_id(t-hasta), en días, siendo t el último dato del puerto. 'err' es el error RMSE fuera de muestra (validación cruzada por bloques de tiempo) y 'err_sube' el mismo error en días en que el puerto venía subiendo más de sube_7d m por semana. 'persistencia': error de suponer que el río no cambia, como referencia.",
            "estaciones": modelo}

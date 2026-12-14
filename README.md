@@ -32,7 +32,7 @@ App comunitaria, gratuita y sin fines de lucro para seguir la crecida de los rí
 - `data/alturas.json`: un GitHub Action (`.github/workflows/alturas.yml`) descarga las alturas del INA cada hora; solo publica cuando hay datos nuevos.
 - `data/contexto.json`: resumen del día, represas, pronósticos y noticias. Lo actualiza una tarea programada que revisa las fuentes y publica al repositorio dos veces por día (07:45 y 19:45, hora Argentina).
 - `data/estaciones.json`: catálogo de estaciones (fijo).
-- `data/modelo.json`: parámetros de la Proyección Vigía. Un GitHub Action (`.github/workflows/modelo.yml`) los recalibra cada lunes con los últimos tres años de datos del INA.
+- `data/modelo.json`: parámetros de la Proyección Vigía. Un GitHub Action (`.github/workflows/modelo.yml`) los recalibra cada lunes con los datos del INA desde 2010; aguas abajo de la confluencia, el río Paraguay siempre es candidato como entrada.
 - `data/zonas.geojson`: zonas finas de las ciudades de la cuenca. **Los polígonos son aproximados**; se ajustan en [geojson.io](https://geojson.io) con conocimiento local. Las zonas armadas con registros públicos (municipios, INA, prensa) están marcadas como estimadas hasta que vecinos las validen.
 
 ## Cómo se calcula el estado
