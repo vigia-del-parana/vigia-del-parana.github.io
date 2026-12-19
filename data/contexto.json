@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-19T07:57:38-03:00",
-  "resumen": "Sábado 19 de diciembre: el Paraná sigue en ascenso en Corrientes, que alcanzó 7,67 m (evacuación: 7,00 m), mientras Itaipú sostiene el vertido por su vertedero y Yacyretá eroga unos 25.400 m³/s por sus dos brazos, con ingreso de 37.100 m³/s según la EBY. Corrientes, Itatí, Paso de la Patria, Barranqueras y Paraná están sobre su cota de evacuación, y Goya, La Paz, Reconquista y Diamante siguen cerca de ella; en Chaco hay 1.761 evacuados y diez localidades en alerta roja. En Santa Fe el puerto marcó 5,24 m el viernes (+3 cm), a 6 cm de la alerta de 5,30 m, con 330 personas asistidas; el INA no publicó un pronóstico nuevo desde el 18/12 (vuelve a actualizar el martes 22) y ve a Santa Fe en torno de 5,28 m el 22/12 y 5,66 m el 29/12.",
+  "actualizado": "2026-12-19T19:57:17-03:00",
+  "resumen": "Sábado 19 de diciembre: el Paraná sigue en ascenso en el Chaco y Corrientes (7,80 m en el puerto, evacuación: 7,00 m; Itatí 8,80 m), con 1.552 evacuados y autoevacuados en la provincia. Itaipú mantiene el vertido y Yacyretá eroga unos 25.400 m³/s por sus dos brazos según la EBY del 18/12 (todavía sin parte nuevo); Barranqueras, Paraná y Corrientes están sobre su cota de evacuación, y Goya, La Paz y Reconquista siguen pegados a ella. En Santa Fe el puerto marcó 5,27 m (+3 cm), a 3 cm de la alerta de 5,30 m, con 330 asistidos; el INA no publicó pronóstico nuevo desde el 18/12 (próxima actualización el martes 22) y ve 5,28 m el 22/12 y 5,66 m el 29/12.",
   "represas": [
     {
       "nombre": "Itaipú",
@@ -43,7 +43,7 @@
           "max": 8.7
         }
       ],
-      "nota": "Tabla oficial del INA del 18/12 (tendencias en valores medios diarios al 22 y 29/12); central con rango mínimo-máximo. Lectura del 18/12: Corrientes 7,51 m (alerta 6,50 m, evacuación 7,00 m). El INA actualiza los pronósticos a 7 y 14 días el 22/12."
+      "nota": "Tabla oficial del INA del 18/12 (tendencias en valores medios diarios al 22 y 29/12); central con rango mínimo-máximo. Lectura del 19/12: Corrientes 7,80 m (alerta 6,50 m, evacuación 7,00 m). El INA actualiza los pronósticos a 7 y 14 días el 22/12."
     },
     "20": {
       "emitido": "2026-12-18",
@@ -62,7 +62,7 @@
           "max": 8.7
         }
       ],
-      "nota": "Tabla oficial del INA del 18/12 (tendencias en valores medios diarios al 22 y 29/12); central con rango mínimo-máximo. Lectura del 18/12: Barranqueras 7,31 m (alerta 6,00 m, evacuación 6,50 m). El INA actualiza los pronósticos a 7 y 14 días el 22/12."
+      "nota": "Tabla oficial del INA del 18/12 (tendencias en valores medios diarios al 22 y 29/12); central con rango mínimo-máximo. Lectura del 19/12: Barranqueras 7,58 m (alerta 6,00 m, evacuación 6,50 m). El INA actualiza los pronósticos a 7 y 14 días el 22/12."
     },
     "23": {
       "emitido": "2026-12-18",
@@ -81,7 +81,7 @@
           "max": 6.65
         }
       ],
-      "nota": "Tabla oficial del INA del 18/12 (tendencias en valores medios diarios al 22 y 29/12); central con rango mínimo-máximo. Lectura del 18/12: Goya 5,48 m (alerta 5,20 m, evacuación 5,70 m). El INA actualiza los pronósticos a 7 y 14 días el 22/12."
+      "nota": "Tabla oficial del INA del 18/12 (tendencias en valores medios diarios al 22 y 29/12); central con rango mínimo-máximo. Lectura del 19/12: Goya 5,62 m (alerta 5,20 m, evacuación 5,70 m). El INA actualiza los pronósticos a 7 y 14 días el 22/12."
     },
     "24": {
       "emitido": "2026-12-18",
@@ -100,7 +100,7 @@
           "max": 6.35
         }
       ],
-      "nota": "Tabla oficial del INA del 18/12 (tendencias en valores medios diarios al 22 y 29/12); central con rango mínimo-máximo. Lectura del 18/12: Reconquista 5,25 m (alerta 5,10 m, evacuación 5,30 m). El INA actualiza los pronósticos a 7 y 14 días el 22/12."
+      "nota": "Tabla oficial del INA del 18/12 (tendencias en valores medios diarios al 22 y 29/12); central con rango mínimo-máximo. Lectura del 19/12: Reconquista 5,29 m (alerta 5,10 m, evacuación 5,30 m). El INA actualiza los pronósticos a 7 y 14 días el 22/12."
     },
     "26": {
       "emitido": "2026-12-18",
@@ -119,7 +119,7 @@
           "max": 6.8
         }
       ],
-      "nota": "Tabla oficial del INA del 18/12 (tendencias en valores medios diarios al 22 y 29/12); central con rango mínimo-máximo. Lectura del 18/12: La Paz 6,01 m (alerta 5,80 m, evacuación 6,15 m). El INA actualiza los pronósticos a 7 y 14 días el 22/12."
+      "nota": "Tabla oficial del INA del 18/12 (tendencias en valores medios diarios al 22 y 29/12); central con rango mínimo-máximo. Lectura del 19/12: La Paz 6,03 m (alerta 5,80 m, evacuación 6,15 m). El INA actualiza los pronósticos a 7 y 14 días el 22/12."
     },
     "29": {
       "emitido": "2026-12-18",
@@ -138,7 +138,7 @@
           "max": 5.8
         }
       ],
-      "nota": "Tabla oficial del INA del 18/12 (tendencias en valores medios diarios al 22 y 29/12); central con rango mínimo-máximo. Lectura del 18/12: Paraná 5,13 m (alerta 4,70 m, evacuación 5,00 m). El INA actualiza los pronósticos a 7 y 14 días el 22/12."
+      "nota": "Tabla oficial del INA del 18/12 (tendencias en valores medios diarios al 22 y 29/12); central con rango mínimo-máximo. Lectura del 19/12: Paraná 5,15 m (alerta 4,70 m, evacuación 5,00 m). El INA actualiza los pronósticos a 7 y 14 días el 22/12."
     },
     "30": {
       "emitido": "2026-12-18",
@@ -157,7 +157,7 @@
           "max": 5.9
         }
       ],
-      "nota": "Tabla oficial del INA del 18/12 (tendencias en valores medios diarios al 22 y 29/12); central con rango mínimo-máximo. Lectura del 18/12: Santa Fe 5,24 m (alerta 5,30 m, evacuación 5,70 m). El INA actualiza los pronósticos a 7 y 14 días el 22/12."
+      "nota": "Tabla oficial del INA del 18/12 (tendencias en valores medios diarios al 22 y 29/12); central con rango mínimo-máximo. Lectura del 19/12: Santa Fe 5,27 m (alerta 5,30 m, evacuación 5,70 m). El INA actualiza los pronósticos a 7 y 14 días el 22/12."
     },
     "34": {
       "emitido": "2026-12-18",
@@ -176,23 +176,37 @@
           "max": 5.4
         }
       ],
-      "nota": "Tabla oficial del INA del 18/12 (tendencias en valores medios diarios al 22 y 29/12); central con rango mínimo-máximo. Lectura del 18/12: Rosario 4,86 m (alerta 5,00 m, evacuación 5,30 m). El INA actualiza los pronósticos a 7 y 14 días el 22/12."
+      "nota": "Tabla oficial del INA del 18/12 (tendencias en valores medios diarios al 22 y 29/12); central con rango mínimo-máximo. Lectura del 19/12: Rosario 4,87 m (alerta 5,00 m, evacuación 5,30 m). El INA actualiza los pronósticos a 7 y 14 días el 22/12."
     }
   },
   "noticias": [
     {
-      "titulo": "Corrientes bajo alerta roja: el Paraná llega a 7,67 m y agrava la situación",
-      "fuente": "Diario Época",
+      "titulo": "El Paraná no da tregua: 1.552 evacuados y autoevacuados en Corrientes",
+      "fuente": "El Litoral (Corrientes)",
       "fecha": "2026-12-19",
-      "url": "https://www.diarioepoca.com/1398025-corrientes-bajo-alerta-roja-el-parana-desborda-y-agrava-el-drama",
-      "resumen": "El puerto correntino sigue subiendo sobre su cota de evacuación; Itatí marca 8,65 m y Paso de la Patria 8,09 m. El SMN mantiene la alerta roja por tormentas y anuncia más lluvia para el fin de semana."
+      "url": "https://www.ellitoral.com.ar/sociedad/2026-12-19-15-56-0-el-rio-parana-no-da-tregua-hay-1-552-evacuadas-por-la-crecida-en-corrientes",
+      "resumen": "La capital correntina está en 7,83 m, Itatí en 8,80 m y Paso de la Patria en 8,35 m, todos por encima de su cota de evacuación. En Paso de la Patria hay calles cortadas y viviendas anegadas."
     },
     {
-      "titulo": "El Paraná podría acercarse a los ocho metros hacia fin de año en el Chaco",
-      "fuente": "Diario La Voz del Chaco",
+      "titulo": "Santa Fe: el Paraná quedó a 3 cm del nivel de alerta y seguiría subiendo",
+      "fuente": "Uno Santa Fe",
       "fecha": "2026-12-19",
-      "url": "https://www.diariolavozdelchaco.com/2026/12/19/el-parana-podria-acercarse-a-los-ocho-metros-hacia-fin-de-ano/",
-      "resumen": "En Barranqueras el río está en 7,26 m. La provincia contabiliza 1.761 evacuados y diez localidades en alerta roja, con Puerto Vilelas entre las más comprometidas."
+      "url": "https://www.unosantafe.com.ar/santa-fe/el-rio-parana-quedo-tres-centimetros-del-nivel-alerta-santa-fe-y-anticipan-que-seguira-subiendo-n10298469.html",
+      "resumen": "El puerto marcó 5,27 m, con 330 personas en los centros de Alto Verde y Colastiné Sur sin cambios. El INA proyecta 5,28 m para el 22/12 y 5,66 m para el 29/12."
+    },
+    {
+      "titulo": "La crecida seguirá en ascenso en Chaco y Corrientes en las próximas semanas",
+      "fuente": "DataChaco",
+      "fecha": "2026-12-19",
+      "url": "https://www.datachaco.com/656097-la-crecida-seguira-en-ascenso-en-chaco-y-corrientes-que-se-espera-para-las-proximas-semanas",
+      "resumen": "Barranqueras registró 7,53 m según el reporte provincial y el INA anticipa que el río podría igualar los niveles de octubre en unos 15 días. Hubo lluvias de hasta 84 mm en el interior chaqueño."
+    },
+    {
+      "titulo": "Itatí, cerca de los 9 metros por la crecida del Paraná",
+      "fuente": "Diario El Libertador (Corrientes)",
+      "fecha": "2026-12-19",
+      "url": "https://www.diarioellibertador.com.ar/itati-cerca-de-los-9-metros-crecida-parana/",
+      "resumen": "El río marcó 8,80 m, 1,30 m sobre la cota de evacuación local, y se espera que supere los 9 m. Hay familias evacuadas y aisladas, asistidas con apoyo del Ejército."
     },
     {
       "titulo": "Advierten por posibles restricciones en pasos fronterizos del Litoral",
@@ -202,25 +216,11 @@
       "resumen": "El Gobierno recomienda consultar el estado de cada cruce antes de viajar. En Misiones siguen cerrados diez pasos fluviales, sobre todo con Paraguay, y Formosa está bajo vigilancia."
     },
     {
-      "titulo": "Santa Fe: el Paraná marca 5,24 m y se mantienen 330 evacuados",
-      "fuente": "El Litoral (Santa Fe)",
-      "fecha": "2026-12-18",
-      "url": "https://www.ellitoral.com/area-metropolitana/rioparana-santafe-altoverde-evacuados-riosalado-prefecturanavalargentina-centrosdeasistenciaintegral-niveldealerta_0_LJYDe5qvOq.html",
-      "resumen": "El puerto quedó con leve tendencia en alza y por debajo de la alerta; 292 personas siguen en Alto Verde y 38 en Colastiné Sur. El Salado subió 29 cm en 24 horas en Recreo, hasta 2,74 m."
-    },
-    {
       "titulo": "Río Paraná sigue subiendo y podría superar la cota 120 en Ciudad del Este",
       "fuente": "ABC Color",
       "fecha": "2026-12-18",
       "url": "https://www.abc.com.py/este/2026/12/18/rio-parana-sigue-subiendo-y-podria-superar-la-cota-120-en-ciudad-del-este/",
       "resumen": "Itaipú libera agua de forma gradual para evitar inundaciones nocturnas. Hay unas 45 familias evacuadas y se prevén cerca de 150 en el pico de la crecida."
-    },
-    {
-      "titulo": "El Paraná volvió a subir en Rosario y anticipan lluvias que sostendrían la crecida",
-      "fuente": "Rosario3",
-      "fecha": "2026-12-18",
-      "url": "https://www.rosario3.com/informaciongeneral/el-parana-volvio-a-subir-en-rosario-y-anticipan-lluvias-que-podrian-sostener-la-crecida-en-los-proximos-dias-20261218-0070.html",
-      "resumen": "El puerto marca 4,87 m, a 14 cm de la alerta. El INA anticipa una tendencia ascendente gradual en 10 a 15 días, con probabilidad de acercarse o superar la alerta."
     }
   ],
   "fuentes_consultadas": [
@@ -229,13 +229,14 @@
     "https://www.eby.gov.py/cota-82-34-msnm-resumen-ejecutivo-n-6176-18-12-2026/ (EBY 18/12)",
     "https://www.abc.com.py/este/2026/12/18/rio-parana-sigue-subiendo-y-podria-superar-la-cota-120-en-ciudad-del-este/ (18/12)",
     "https://www.itaipu.gov.py/noticias/energia/itaipu-aumenta-la-descarga-por-las-compuertas-del-vertedero-para-regular-nivel-del-embalse-ante-intensas-lluvias (16/12)",
-    "https://www.diarioepoca.com/1398025-corrientes-bajo-alerta-roja-el-parana-desborda-y-agrava-el-drama (19/12)",
-    "https://www.diariolavozdelchaco.com/2026/12/19/el-parana-podria-acercarse-a-los-ocho-metros-hacia-fin-de-ano/ (19/12)",
     "https://radiopacu.com.ar/2026/12/19/el-gobierno-advirtio-por-posibles-restricciones-en-los-pasos-fronterizos-del-litoral-por-las-lluvias-y-crecidas/ (19/12)",
-    "https://www.ellitoral.com/area-metropolitana/rioparana-santafe-altoverde-evacuados-riosalado-prefecturanavalargentina-centrosdeasistenciaintegral-niveldealerta_0_LJYDe5qvOq.html (18/12)",
     "https://www.ellitoral.com.ar/sociedad/2026-12-18-20-44-0-corrientes-alerta-roja-por-tormentas-el-parana-supera-la-evacuacion-y-el-uruguay-crece (18/12)",
     "https://www.rosario3.com/informaciongeneral/el-parana-volvio-a-subir-en-rosario-y-anticipan-lluvias-que-podrian-sostener-la-crecida-en-los-proximos-dias-20261218-0070.html (18/12)",
     "https://www.examedia.com.ar/portada/post/88451594 (Defensa Civil Entre Ríos, 17/12)",
-    "data/alturas.json (escalas INA/Prefectura al 18/12)"
+    "data/alturas.json (escalas INA/Prefectura al 18/12)",
+    "https://www.unosantafe.com.ar/santa-fe/el-rio-parana-quedo-tres-centimetros-del-nivel-alerta-santa-fe-y-anticipan-que-seguira-subiendo-n10298469.html (19/12)",
+    "https://www.ellitoral.com.ar/sociedad/2026-12-19-15-56-0-el-rio-parana-no-da-tregua-hay-1-552-evacuadas-por-la-crecida-en-corrientes (19/12)",
+    "https://www.datachaco.com/656097-la-crecida-seguira-en-ascenso-en-chaco-y-corrientes-que-se-espera-para-las-proximas-semanas (19/12)",
+    "https://www.diarioellibertador.com.ar/itati-cerca-de-los-9-metros-crecida-parana/ (19/12)"
   ]
 }
