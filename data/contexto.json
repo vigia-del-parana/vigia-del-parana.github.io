@@ -1,17 +1,17 @@
 {
-  "actualizado": "2026-12-19T19:57:17-03:00",
-  "resumen": "Sábado 19 de diciembre: el Paraná sigue en ascenso en el Chaco y Corrientes (7,80 m en el puerto, evacuación: 7,00 m; Itatí 8,80 m), con 1.552 evacuados y autoevacuados en la provincia. Itaipú mantiene el vertido y Yacyretá eroga unos 25.400 m³/s por sus dos brazos según la EBY del 18/12 (todavía sin parte nuevo); Barranqueras, Paraná y Corrientes están sobre su cota de evacuación, y Goya, La Paz y Reconquista siguen pegados a ella. En Santa Fe el puerto marcó 5,27 m (+3 cm), a 3 cm de la alerta de 5,30 m, con 330 asistidos; el INA no publicó pronóstico nuevo desde el 18/12 (próxima actualización el martes 22) y ve 5,28 m el 22/12 y 5,66 m el 29/12.",
+  "actualizado": "2026-12-20T07:57:49-03:00",
+  "resumen": "Domingo 20 de diciembre: el Paraná sigue subiendo en Corrientes y el Chaco (Paso de la Patria cerca de 8,40 m, con pedido de autoevacuación; el INA ve 8,2 a 8,4 m en el puerto de Corrientes hacia el 22-29/12). Itaipú sigue vertiendo y Yacyretá erogaba unos 25.400 m³/s según la EBY del 18/12, sin parte nuevo; Barranqueras, Paraná y Corrientes están sobre su cota de evacuación y Goya, La Paz y Reconquista, pegados a ella. En Santa Fe el puerto marcó 5,28 m el sábado a las 18, a 2 cm de la alerta de 5,30 m (que Prefectura pasaría a medir cada 2 horas), con 330 asistidos en Alto Verde y Colastiné Sur; el INA ve entre 5,1 y 5,7 m el 22/12 y entre 5,3 y 5,9 m el 29/12, con la próxima actualización el martes 22.",
   "represas": [
     {
       "nombre": "Itaipú",
       "estado": "Vertedero abierto; descarga en aumento (≈ 17.000 m³/s)",
       "valor": "≈ 17.000",
       "unidad": "m³/s",
-      "valorNota": "Caudal por el vertedero previsto para el 16/12 (RDN, BAE Negocios); el 18/12 no se encontró una cifra nueva, solo que la descarga sigue en aumento. BAE Negocios cita además unos 22.600 m³/s de descarga total el 16/12 y un ingreso al embalse que podría superar los 31.000 m³/s.",
-      "detalle": "Itaipú sigue subiendo la descarga de a poco, concentrando los aumentos de día para evitar crecidas nocturnas en Ciudad del Este. El boletín hidrológico proyectaba un máximo de 120,39 m en el Puente de la Amistad; hay unas 45 familias evacuadas y se esperan cerca de 150 en el pico, sobre todo en los barrios San Rafael, San Agustín y Remansito.",
-      "fecha": "2026-12-18",
-      "fuente": "ABC Color 18/12; Noticias de la Calle 18/12; Itaipú Binacional 16/12",
-      "url": "https://www.abc.com.py/este/2026/12/18/rio-parana-sigue-subiendo-y-podria-superar-la-cota-120-en-ciudad-del-este/"
+      "valorNota": "Caudal por el vertedero previsto para el 16/12 (RDN, BAE Negocios); desde entonces no se encontró una cifra nueva, solo que la descarga sigue en aumento y que el nivel en Ciudad del Este se estabiliza cerca de 120,3 m.",
+      "detalle": "Itaipú sigue aumentando la descarga de a poco. El río en el Puente de la Amistad marcó 119,88 m el 18/12 y el boletín proyectaba 120,27 m el 19/12 y 120,29 m el 20/12, o sea una suba que se va frenando. En Ciudad del Este hay unas 37 familias en refugios de San Rafael y más de 50 en San Agustín, y en Presidente Franco otras 17 por el desborde de un arroyo.",
+      "fecha": "2026-12-19",
+      "fuente": "ABC Color 19/12 (boletín de Itaipú del 18/12); Itaipú Binacional 16/12",
+      "url": "https://www.abc.com.py/este/2026/12/19/asistencia-de-itaipu-llega-a-ciudad-del-este-pero-no-alcanza-a-los-evacuados-de-presidente-franco/"
     },
     {
       "nombre": "Yacyretá",
@@ -181,6 +181,20 @@
   },
   "noticias": [
     {
+      "titulo": "Pidieron autoevacuaciones en Paso de la Patria ante una suba fuerte del Paraná para Navidad",
+      "fuente": "Infobae",
+      "fecha": "2026-12-20",
+      "url": "https://www.infobae.com/sociedad/2026/12/20/advirtieron-por-una-fuerte-suba-del-rio-parana-para-navidad-y-pidieron-autoevacuaciones-en-paso-de-la-patria/",
+      "resumen": "El río está en torno a 8,4 m y se espera cerca de 8,6 m para Navidad. Prefectura asistió a 20 familias aisladas y el intendente pidió salir antes de que llegue el agua, porque no puede garantizar que las defensas aguanten."
+    },
+    {
+      "titulo": "El Paraná volvió a subir en Santa Fe y quedó al borde del nivel de alerta",
+      "fuente": "Uno Santa Fe",
+      "fecha": "2026-12-19",
+      "url": "https://www.unosantafe.com.ar/santa-fe/la-altura-del-parana-volvio-subir-y-quedo-al-borde-del-nivel-alerta-n10298575.html",
+      "resumen": "A las 18 el puerto marcaba 5,28 m, 2 cm por debajo de la alerta. Hay 330 personas en los centros de Alto Verde y Colastiné Sur, y el municipio mantiene el sistema de bombeo y la limpieza de desagües."
+    },
+    {
       "titulo": "El Paraná no da tregua: 1.552 evacuados y autoevacuados en Corrientes",
       "fuente": "El Litoral (Corrientes)",
       "fecha": "2026-12-19",
@@ -188,11 +202,11 @@
       "resumen": "La capital correntina está en 7,83 m, Itatí en 8,80 m y Paso de la Patria en 8,35 m, todos por encima de su cota de evacuación. En Paso de la Patria hay calles cortadas y viviendas anegadas."
     },
     {
-      "titulo": "Santa Fe: el Paraná quedó a 3 cm del nivel de alerta y seguiría subiendo",
-      "fuente": "Uno Santa Fe",
+      "titulo": "Evacuados en Ciudad del Este y Presidente Franco por la crecida",
+      "fuente": "ABC Color",
       "fecha": "2026-12-19",
-      "url": "https://www.unosantafe.com.ar/santa-fe/el-rio-parana-quedo-tres-centimetros-del-nivel-alerta-santa-fe-y-anticipan-que-seguira-subiendo-n10298469.html",
-      "resumen": "El puerto marcó 5,27 m, con 330 personas en los centros de Alto Verde y Colastiné Sur sin cambios. El INA proyecta 5,28 m para el 22/12 y 5,66 m para el 29/12."
+      "url": "https://www.abc.com.py/este/2026/12/19/asistencia-de-itaipu-llega-a-ciudad-del-este-pero-no-alcanza-a-los-evacuados-de-presidente-franco/",
+      "resumen": "Decenas de familias siguen en refugios de los barrios San Rafael y San Agustín, y otras 17 de Presidente Franco salieron por el desborde de un arroyo. El río en el Puente de la Amistad rondaría los 120,3 m."
     },
     {
       "titulo": "La crecida seguirá en ascenso en Chaco y Corrientes en las próximas semanas",
@@ -202,41 +216,25 @@
       "resumen": "Barranqueras registró 7,53 m según el reporte provincial y el INA anticipa que el río podría igualar los niveles de octubre en unos 15 días. Hubo lluvias de hasta 84 mm en el interior chaqueño."
     },
     {
-      "titulo": "Itatí, cerca de los 9 metros por la crecida del Paraná",
-      "fuente": "Diario El Libertador (Corrientes)",
-      "fecha": "2026-12-19",
-      "url": "https://www.diarioellibertador.com.ar/itati-cerca-de-los-9-metros-crecida-parana/",
-      "resumen": "El río marcó 8,80 m, 1,30 m sobre la cota de evacuación local, y se espera que supere los 9 m. Hay familias evacuadas y aisladas, asistidas con apoyo del Ejército."
-    },
-    {
       "titulo": "Advierten por posibles restricciones en pasos fronterizos del Litoral",
       "fuente": "Radio Pacu (comunicado del Ministerio de Seguridad Nacional)",
       "fecha": "2026-12-19",
       "url": "https://radiopacu.com.ar/2026/12/19/el-gobierno-advirtio-por-posibles-restricciones-en-los-pasos-fronterizos-del-litoral-por-las-lluvias-y-crecidas/",
       "resumen": "El Gobierno recomienda consultar el estado de cada cruce antes de viajar. En Misiones siguen cerrados diez pasos fluviales, sobre todo con Paraguay, y Formosa está bajo vigilancia."
-    },
-    {
-      "titulo": "Río Paraná sigue subiendo y podría superar la cota 120 en Ciudad del Este",
-      "fuente": "ABC Color",
-      "fecha": "2026-12-18",
-      "url": "https://www.abc.com.py/este/2026/12/18/rio-parana-sigue-subiendo-y-podria-superar-la-cota-120-en-ciudad-del-este/",
-      "resumen": "Itaipú libera agua de forma gradual para evitar inundaciones nocturnas. Hay unas 45 familias evacuadas y se prevén cerca de 150 en el pico de la crecida."
     }
   ],
   "fuentes_consultadas": [
-    "https://www.ina.gob.ar/alerta/ (19/12: el pronóstico del Paraná sigue siendo el del 18/12; próxima actualización martes 22/12)",
-    "https://www.ina.gob.ar/archivos/alerta/TabProno20261218.pdf (18/12: tabla vigente de pronóstico)",
-    "https://www.eby.gov.py/cota-82-34-msnm-resumen-ejecutivo-n-6176-18-12-2026/ (EBY 18/12)",
-    "https://www.abc.com.py/este/2026/12/18/rio-parana-sigue-subiendo-y-podria-superar-la-cota-120-en-ciudad-del-este/ (18/12)",
+    "https://www.ina.gob.ar/archivos/alerta/TabProno20261218.pdf (18/12: tabla vigente; el INA no publicó una nueva al 20/12, próxima el martes 22/12)",
+    "https://www.ellitoral.com/area-metropolitana/rioparana-santafe-ciudad-crecida-inundacion-evacuados-ina-institutonacionaldelagua-smn-alerta-nivel-evacuacion-emergencia_0_kxY6kmCHnD.html (19/12, cita el pronóstico INA del 18/12)",
+    "https://www.eby.gov.py/cota-82-34-msnm-resumen-ejecutivo-n-6176-18-12-2026/ (EBY 18/12; sin parte posterior hallado)",
+    "https://www.abc.com.py/este/2026/12/19/asistencia-de-itaipu-llega-a-ciudad-del-este-pero-no-alcanza-a-los-evacuados-de-presidente-franco/ (19/12)",
     "https://www.itaipu.gov.py/noticias/energia/itaipu-aumenta-la-descarga-por-las-compuertas-del-vertedero-para-regular-nivel-del-embalse-ante-intensas-lluvias (16/12)",
-    "https://radiopacu.com.ar/2026/12/19/el-gobierno-advirtio-por-posibles-restricciones-en-los-pasos-fronterizos-del-litoral-por-las-lluvias-y-crecidas/ (19/12)",
-    "https://www.ellitoral.com.ar/sociedad/2026-12-18-20-44-0-corrientes-alerta-roja-por-tormentas-el-parana-supera-la-evacuacion-y-el-uruguay-crece (18/12)",
-    "https://www.rosario3.com/informaciongeneral/el-parana-volvio-a-subir-en-rosario-y-anticipan-lluvias-que-podrian-sostener-la-crecida-en-los-proximos-dias-20261218-0070.html (18/12)",
-    "https://www.examedia.com.ar/portada/post/88451594 (Defensa Civil Entre Ríos, 17/12)",
-    "data/alturas.json (escalas INA/Prefectura al 18/12)",
-    "https://www.unosantafe.com.ar/santa-fe/el-rio-parana-quedo-tres-centimetros-del-nivel-alerta-santa-fe-y-anticipan-que-seguira-subiendo-n10298469.html (19/12)",
+    "https://www.infobae.com/sociedad/2026/12/20/advirtieron-por-una-fuerte-suba-del-rio-parana-para-navidad-y-pidieron-autoevacuaciones-en-paso-de-la-patria/ (20/12)",
+    "https://www.unosantafe.com.ar/santa-fe/la-altura-del-parana-volvio-subir-y-quedo-al-borde-del-nivel-alerta-n10298575.html (19/12)",
+    "https://www.airedesantafe.com.ar/santa-fe/el-rio-parana-llego-los-528-metros-la-ciudad-santa-fe-y-quedo-al-borde-del-nivel-alerta-n680704 (19/12)",
     "https://www.ellitoral.com.ar/sociedad/2026-12-19-15-56-0-el-rio-parana-no-da-tregua-hay-1-552-evacuadas-por-la-crecida-en-corrientes (19/12)",
     "https://www.datachaco.com/656097-la-crecida-seguira-en-ascenso-en-chaco-y-corrientes-que-se-espera-para-las-proximas-semanas (19/12)",
-    "https://www.diarioellibertador.com.ar/itati-cerca-de-los-9-metros-crecida-parana/ (19/12)"
+    "https://radiopacu.com.ar/2026/12/19/el-gobierno-advirtio-por-posibles-restricciones-en-los-pasos-fronterizos-del-litoral-por-las-lluvias-y-crecidas/ (19/12)",
+    "data/alturas.json (escalas INA/Prefectura al 19/12)"
   ]
 }
