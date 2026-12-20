@@ -25,6 +25,7 @@ MEDIR = r"""
         if (!el.closest('summary') || el.closest('details') !== e) return false;
       }
       if (e.classList && (e.classList.contains('leaflet-container'))) return false;
+      if (s.position === 'fixed' || s.position === 'sticky') return false;   // barras fijas: el contenido pasa por debajo a propósito
     }
     return true;
   };

@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<base href="../">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Vigía del Paraná</title>
+<meta name="description" content="Estado de los ríos Paraná y Paraguay, pronóstico del INA y qué hacer hoy según tu ubicación. Herramienta comunitaria, no oficial.">
+<meta name="theme-color" content="#0B6E8A">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icono-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" crossorigin="">
+<link rel="stylesheet" href="nuevo/app.css?v=f552240f">
+</head>
+<body>
+<a class="skip" href="#estado">Ir al estado</a>
+<div class="wrap">
+  <header class="top">
+    <div class="marca">
+      <svg class="logo" aria-hidden="true" width="36" height="36" viewBox="0 0 36 36"><rect width="36" height="36" rx="11" fill="currentColor"/><path d="M7 15c3.7-3 7.3-3 11 0s7.3 3 11 0M7 22c3.7-3 7.3-3 11 0s7.3 3 11 0" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/></svg>
+      <div>
+        <h1>Vigía del Paraná</h1>
+        <div class="eyebrow">Ríos Paraná y Paraguay · Argentina</div>
+      </div>
+    </div>
+    <div class="meta">
+      <span class="chip" id="fresh">Cargando…</span>
+      <button class="link" id="instalar" type="button" hidden>Instalar en el celular</button>
+    </div>
+  </header>
+  <p class="tagline" id="tagline">Seguimiento de la cuenca del río Paraná: la altura del puerto más cercano a tu casa, cuánto falta para los niveles de alerta, qué viene bajando desde aguas arriba y cómo prepararse con tiempo. Datos del INA y Prefectura, estado de las represas y últimas noticias actualizados dos veces por día.</p>
+
+  <!-- Ubicación (se ve en Inicio) -->
+  <section class="card ubic" id="ubic">
+    <div class="ubic-head" id="ubicHead">
+      <span class="eyebrow">Tu ubicación</span>
+      <strong id="ubicResumen">Elegí dónde estás para ver tu estado</strong>
+      <button class="link" id="cambiarUbic" type="button" hidden>Cambiar</button>
+    </div>
+    <div class="ubic-body" id="ubicBody">
+      <div class="bigbtns">
+        <button class="bigbtn" id="btnGps" type="button">
+          <span class="ico">◎</span><span><b>Usar mi ubicación</b><small>El celular pide permiso una vez</small></span>
+        </button>
+        <button class="bigbtn" id="btnMapa" type="button">
+          <span class="ico">▦</span><span><b>Marcar en el mapa</b><small>Tocá tu casa en el mapa</small></span>
+        </button>
+        <button class="bigbtn" id="btnTexto" type="button">
+          <span class="ico">✎</span><span><b>Escribir o pegar</b><small>Tu dirección, barrio o un link de Google Maps</small></span>
+        </button>
+      </div>
+      <div id="mapaBox" hidden>
+        <div id="mapa" aria-label="Mapa para marcar tu ubicación"></div>
+        <p class="hint">Movete con el dedo, acercá con dos dedos y tocá sobre tu casa. Después tocá <b>Confirmar</b>.</p>
+        <div class="row"><button class="btn" id="mapaOk" type="button" disabled>Confirmar este punto</button><span class="hint" id="mapaInfo"></span></div>
+      </div>
+      <div id="textoBox" hidden>
+        <label for="textoIn" class="lbl">Escribí tu dirección o barrio, o pegá lo que te da Google Maps al tocar «Compartir»</label>
+        <div class="row">
+          <input id="textoIn" type="text" placeholder="Ej.: Los Zorzales 1200, Colastiné Norte" autocomplete="street-address" inputmode="text">
+          <button class="btn" id="textoOk" type="button">Buscar</button>
+        </div>
+        <p class="msg" id="textoMsg" role="status"></p>
+      </div>
+      <p class="msg" id="ubicMsg" role="status"></p>
+      <details class="sub">
+        <summary>O elegí tu ciudad de una lista</summary>
+        <div class="zones" id="listaCiudades" role="radiogroup" aria-label="Ciudad"></div>
+      </details>
+    </div>
+    <div class="confirm" id="confirmBox" hidden>
+      <p><b>Zona estimada:</b> <span id="confirmZona"></span></p>
+      <p class="hint" id="confirmRef"></p>
+      <div class="row">
+        <button class="btn" id="confirmOk" type="button">Sí, es mi zona</button>
+        <button class="btn ghost" id="confirmNo" type="button">No, elegir otra</button>
+      </div>
+      <div class="zones" id="confirmAlt" hidden></div>
+    </div>
+  </section>
+
+  <div id="app" hidden>
+  <!-- ============ INICIO ============ -->
+  <div class="panel" role="tabpanel" id="p-inicio" aria-labelledby="tab-inicio">
+    <section class="status" id="estado">
+      <div class="st-head">
+        <span class="eyebrow" id="lblPuerto">Puerto de Santa Fe</span>
+        <span class="st-tag" id="lvlTag"></span>
+      </div>
+      <div class="gauge" id="gauge">
+        <div class="gauge-svg" id="gaugeSvg"></div>
+        <div class="big num" id="hNow">–<span>m</span></div>
+      </div>
+      <div class="lvls" id="gaugeLvls"></div>
+      <div class="st-foot">
+        <span class="lvl-pill" id="lvlName">Normal</span>
+        <span class="margen num" id="margen"></span>
+      </div>
+      <p class="hdelta muted small num" id="hDelta"></p>
+    </section>
+
+    <div class="tiles" id="tiles">
+      <div class="tile"><div class="t-lbl">En 24 horas</div><div class="t-val num" id="t24">–</div></div>
+      <div class="tile"><div class="t-lbl">En 7 días</div><div class="t-val num" id="t7">–</div></div>
+      <button type="button" class="tile tile-btn" id="tileIna" data-goto="grafico"><span class="t-lbl" id="tileInaLbl">Pronóstico INA</span><span class="t-val num" id="tileInaVal">–</span><span class="t-sub" id="tileInaSub"></span></button>
+      <button type="button" class="tile tile-btn" id="tileVigia" data-goto="grafico"><span class="t-lbl" id="tileVigiaLbl">Proyección Vigía</span><span class="t-val num" id="tileVigiaVal">–</span><span class="t-sub" id="tileVigiaSub"></span></button>
+    </div>
+
+    <section class="card que" aria-labelledby="queTit">
+      <h2 id="queTit">Qué viene</h2>
+      <div class="lines" id="lines"></div>
+    </section>
+
+    <section class="damsmini" id="damsMini" aria-label="Represas, resumen">
+      <div class="dm-head"><h2>Represas</h2><button type="button" class="link claro" data-goto="cuenca">Ver más</button></div>
+      <div id="damsMiniList"></div>
+    </section>
+
+    <section class="block" id="aporteBox" hidden>
+      <h2>Aportá datos a la comunidad</h2>
+      <div class="card aporte">
+        <p>Con el río en nivel de alerta o superior, lo que ves hoy vale mucho: nadie sabe mejor que vos hasta dónde llega el agua en tu lugar. Con tu aporte, la app aprende a qué altura del río llega el agua a cada parte del barrio, y en la próxima crecida los avisos van a ser más precisos para todos.</p>
+        <button class="btn" id="aporteBtn" type="button">Aportar datos a la comunidad</button>
+        <div id="aportePaso" hidden>
+          <p class="aporte-q" id="aporteQ"></p>
+          <div class="zones" id="aporteOpc" role="group" aria-label="Hasta dónde llegó el agua"></div>
+        </div>
+        <p class="msg" id="aporteMsg" role="status"></p>
+        <p class="hint small">Se guarda el punto de tu GPS, la altura del río y tu respuesta, en una planilla privada. No se guarda tu nombre ni tu teléfono, y en el mapa nunca se muestra una casa: solo zonas de varias manzanas, cuando hay al menos 3 aportes.</p>
+      </div>
+    </section>
+
+    <section class="block">
+      <h2>Cómo prepararse hoy</h2>
+      <div class="card actuar">
+        <p class="actuar-lead" id="actuarLead"></p>
+        <ul class="todo" id="todo"></ul>
+        <p class="vigilar" id="vigilar"></p>
+      </div>
+    </section>
+  </div>
+
+  <!-- ============ GRÁFICO ============ -->
+  <div class="panel" role="tabpanel" id="p-grafico" aria-labelledby="tab-grafico" hidden>
+    <section class="block">
+      <h2>Últimos días y próximas semanas</h2>
+      <div class="card chart">
+        <div class="ch-head"><span class="eyebrow" id="chartLbl">Puerto</span><span class="eyebrow">metros</span></div>
+        <div id="chart"></div><div class="legend" id="legend"></div>
+        <p class="hint" id="chartNote"></p>
+      </div>
+    </section>
+
+    <section class="projcard" id="projCard" hidden>
+      <div class="pc-head"><h2>Proyección Vigía <a href="#como-proyecta" class="ast" title="Cómo se calcula">*</a></h2><span class="pc-tag">Estimación propia</span></div>
+      <div class="pc-val num" id="projVal"></div>
+      <p class="pc-rango" id="projRango"></p>
+      <p class="pc-como" id="projComo"></p>
+    </section>
+
+    <section class="block">
+      <h2>Pronóstico oficial del INA</h2>
+      <div class="card"><div class="fc" id="fc"></div><p class="hint" id="fcNote"></p></div>
+    </section>
+  </div>
+
+  <!-- ============ CUENCA ============ -->
+  <div class="panel" role="tabpanel" id="p-cuenca" aria-labelledby="tab-cuenca" hidden>
+    <section class="block">
+      <h2>Represas</h2>
+      <div class="dams" id="dams"></div>
+    </section>
+
+    <section class="block">
+      <h2>Toda la cuenca, de Iguazú al delta</h2>
+      <details class="card plegable" id="cuencaBox">
+        <summary>
+          <span class="sum-main">Ver los 33 puertos</span>
+          <span class="sum-sub" id="cuencaResumen"></span>
+          <span class="chev" aria-hidden="true"></span>
+        </summary>
+        <p class="hint">Ordenados como baja el agua, con tu ciudad resaltada. Debajo de cada nivel, cuánto falta para la alerta de ese puerto.</p>
+        <div class="tablewrap">
+          <table><thead><tr><th>Puerto</th><th>Nivel</th><th>Cambio</th></tr></thead>
+          <tbody id="upTable"></tbody></table>
+        </div>
+      </details>
+    </section>
+  </div>
+
+  <!-- ============ NOTICIAS ============ -->
+  <div class="panel" role="tabpanel" id="p-noticias" aria-labelledby="tab-noticias" hidden>
+    <section class="block">
+      <h2>Noticias de la cuenca</h2>
+      <div class="card"><ul class="news" id="news"></ul></div>
+    </section>
+
+    <section class="block" id="vecinosBox" hidden>
+      <h2>Lo que cuentan los vecinos</h2>
+      <div class="card">
+        <div id="mapaVecinos" aria-label="Mapa de aportes de vecinos"></div>
+        <div class="legend" id="vecinosLeyenda"></div>
+        <p class="hint" id="vecinosNota"></p>
+      </div>
+    </section>
+  </div>
+
+  <nav class="tabbar" role="tablist" aria-label="Secciones">
+    <button type="button" role="tab" id="tab-inicio" aria-controls="p-inicio" aria-selected="true" tabindex="0"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6h-6v6H5a1 1 0 0 1-1-1z"/></svg><span>Inicio</span></button>
+    <button type="button" role="tab" id="tab-grafico" aria-controls="p-grafico" aria-selected="false" tabindex="-1"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19h16M5 15l4-4 4 3 6-7"/></svg><span>Gráfico</span></button>
+    <button type="button" role="tab" id="tab-cuenca" aria-controls="p-cuenca" aria-selected="false" tabindex="-1"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9c3-2.5 6-2.5 9 0s6 2.5 9 0M3 15c3-2.5 6-2.5 9 0s6 2.5 9 0"/></svg><span>Cuenca</span></button>
+    <button type="button" role="tab" id="tab-noticias" aria-controls="p-noticias" aria-selected="false" tabindex="-1"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h11v14H6a1 1 0 0 1-1-1zM16 9h3v9a1 1 0 0 1-1 1h-2M8 9h5M8 13h5"/></svg><span>Noticias</span></button>
+  </nav>
+  </div>
+
+  <footer>
+    <p><strong>Vigía del Paraná no es una aplicación oficial.</strong> Es una herramienta comunitaria y gratuita, sin fines de lucro, que reúne información publicada por organismos oficiales. Ante una emergencia, seguí siempre las indicaciones de Defensa Civil (103) y de tu municipio.</p>
+    <p><b>De dónde salen los datos</b></p>
+    <ul class="fuentes">
+      <li>Alturas de los ríos y niveles de alerta y evacuación: <a href="https://alerta.ina.gob.ar/a5/diario/reporte_diario" target="_blank" rel="noopener">Instituto Nacional del Agua (INA), Alerta Hidrológico Cuenca del Plata</a>, con las escalas de <a href="https://contenidosweb.prefecturanaval.gob.ar/alturas/" target="_blank" rel="noopener">Prefectura Naval Argentina</a>. Dato diario de las 00 h.</li>
+      <li>Pronósticos: <a href="https://www.ina.gob.ar/alerta/" target="_blank" rel="noopener">INA</a> (tramo medio: martes a 7 y 14 días, viernes a 4 y 11 días).</li>
+      <li>Represas: <a href="https://www.eby.gov.py" target="_blank" rel="noopener">Entidad Binacional Yacyretá</a> y <a href="https://www.itaipu.gov.py" target="_blank" rel="noopener">Itaipú Binacional</a>.</li>
+      <li>Clima: <a href="https://www.smn.gob.ar" target="_blank" rel="noopener">Servicio Meteorológico Nacional</a>.</li>
+      <li>Noticias: medios de la región, resumidas con enlace a la nota original.</li>
+    </ul>
+    <p id="como-proyecta"><b>* Cómo se calcula la Proyección Vigía.</b> No es un pronóstico oficial: es una estimación propia de esta app. La idea es simple: el agua que hoy pasa por los puertos de aguas arriba llega al tuyo días después, y en una crecida grande llega lenta y estirada, porque el río se desparrama por el valle. Para cada ciudad, la app revisó las alturas del INA desde 2010 (incluidas las grandes crecidas de 2014, 2015-16 y 2019) y encontró qué puertos de arriba explican mejor cómo cambia la altura de tu puerto a 1, 2… y hasta 15 días (por ejemplo, para Santa Fe pesan Reconquista, Santa Elena y el río Paraguay en Puerto Pilcomayo y Formosa). Con eso, la proyección mira cuánto subió o bajó el río en esos puertos en las últimas dos semanas y estima cuánto le falta subir o bajar al tuyo. La banda de error no es un adorno: es el error real que tuvo el cálculo al probarlo contra el pasado con datos que el modelo no había visto; cuando el río viene subiendo, se usa el error medido en crecidas, que es mayor. El modelo se recalibra solo cada lunes. No sabe de lluvias, del río Salado ni de maniobras nuevas en las represas, así que cuando hay pronóstico del INA, el del INA manda. Si el pronóstico del INA queda fuera de la banda, la app lo avisa y muestra la Proyección Vigía apagada y solo los primeros 4 días, que es donde más acierta. Si arriba dice «Datos viejos», la actualización automática falló: no te guíes por esta página.</p>
+    <p id="privAportes" hidden><b>Aportes de vecinos.</b> Cuando el río está en alerta, quien usa la ubicación del celular puede contar hasta dónde llegó el agua. Se guarda el punto del GPS, su margen de error, la altura del río en ese momento, la respuesta y un código al azar del celular (para contar un aporte por día), en una planilla privada. No se guardan nombres, teléfonos ni ningún otro dato personal. Lo único que se publica es el resumen por zonas de unos 250 m, y solo cuando hay al menos 3 aportes de celulares distintos.</p>
+    <p id="resumenFoot"></p>
+    <p class="small">© 2026 Melisa Franzotti — Vigía del Paraná. Diseñada y creada en Santa Fe con Claude (Anthropic) modelo Fable 5.1 · código público en <a id="repoLink" href="#" target="_blank" rel="noopener">GitHub</a> bajo licencia <a href="https://polyformproject.org/licenses/noncommercial/1.0.0" target="_blank" rel="noopener">PolyForm Noncommercial 1.0.0</a> · uso no comercial.</p>
+  </footer>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" crossorigin=""></script>
+<script src="nuevo/app.js?v=f552240f"></script>
+</body>
+</html>
