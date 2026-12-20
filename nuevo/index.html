@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" crossorigin="">
-<link rel="stylesheet" href="nuevo/app.css?v=f552240f">
+<link rel="stylesheet" href="nuevo/app.css?v=cb56948b">
 </head>
 <body>
 <a class="skip" href="#estado">Ir al estado</a>
@@ -86,6 +86,7 @@
   <div id="app" hidden>
   <!-- ============ INICIO ============ -->
   <div class="panel" role="tabpanel" id="p-inicio" aria-labelledby="tab-inicio">
+   <div class="panel-in" id="zonaInicio">
     <section class="status" id="estado">
       <div class="st-head">
         <span class="eyebrow" id="lblPuerto">Puerto de Santa Fe</span>
@@ -142,10 +143,13 @@
         <p class="vigilar" id="vigilar"></p>
       </div>
     </section>
+   </div>
   </div>
 
   <!-- ============ GRÁFICO ============ -->
   <div class="panel" role="tabpanel" id="p-grafico" aria-labelledby="tab-grafico" hidden>
+   <p class="card sinzona" id="sinZonaGraf" hidden>Para ver el gráfico y la Proyección Vigía de tu puerto, elegí tu ubicación en <button type="button" class="link" data-goto="inicio">Inicio</button>.</p>
+   <div class="panel-in" id="zonaGrafico">
     <section class="block">
       <h2>Últimos días y próximas semanas</h2>
       <div class="card chart">
@@ -166,6 +170,7 @@
       <h2>Pronóstico oficial del INA</h2>
       <div class="card"><div class="fc" id="fc"></div><p class="hint" id="fcNote"></p></div>
     </section>
+   </div>
   </div>
 
   <!-- ============ CUENCA ============ -->
@@ -234,6 +239,6 @@
   </footer>
 </div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" crossorigin=""></script>
-<script src="nuevo/app.js?v=f552240f"></script>
+<script src="nuevo/app.js?v=cb56948b"></script>
 </body>
 </html>

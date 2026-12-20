@@ -280,8 +280,9 @@ function render(){
   if(hrs==null){ fr.textContent="Sin datos"; fr.className="chip stale"; }
   else { var when=new Date(D.alturas.actualizado).toLocaleString("es-AR",{day:"numeric",month:"numeric",hour:"2-digit",minute:"2-digit"}); fr.textContent=(hrs>36?"Datos viejos · ":"Actualizado ")+when; fr.className="chip"+(hrs>36?" stale":""); }
   if(D.ctx&&D.ctx.resumen) $("resumenFoot").textContent="Resumen del día: "+D.ctx.resumen;
-  if(!z){ $("app").hidden=true; return; }
-  $("app").hidden=false;
+  // sin ubicación igual se ven la cuenca, las represas y las noticias
+  $("app").hidden=false; $("zonaInicio").hidden=!z; $("zonaGrafico").hidden=!z; $("sinZonaGraf").hidden=!!z;
+  if(!z){ renderUp(null); renderDams(); renderDamsMini(); renderNews(); return; }
   var e=estById(z.estacion), serie=serieOf(z.estacion);
   var t={a:z.umbrales[0],p:z.umbrales[1],s:z.umbrales[2]};
   $("lblPuerto").textContent="Puerto de "+e.nombre+(z.generica?"":" · tu zona: "+z.nombre);
@@ -411,7 +412,7 @@ function renderUp(e){
   var cr=$("cuencaResumen"); if(cr) cr.textContent = partes.length ? partes.join(" · ") : "Sin puertos en alerta";
   var sumMain=document.querySelector("#cuencaBox .sum-main"); if(sumMain) sumMain.textContent="Ver los "+list.length+" puertos";
   list.forEach(function(x){
-    var s=serieOf(x.id), tr=document.createElement("tr"); if(x.id===e.id) tr.className="here";
+    var s=serieOf(x.id), tr=document.createElement("tr"); if(e&&x.id===e.id) tr.className="here";
     tr.innerHTML="<td></td><td></td><td></td>"; var c=tr.children;
     var nm=document.createElement("span"); nm.textContent=x.nombre; c[0].appendChild(nm);
     var sm=document.createElement("span"); sm.className="st"; c[0].appendChild(sm);

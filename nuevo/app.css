@@ -25,7 +25,8 @@ html{padding-top:env(safe-area-inset-top,0px)}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.5;-webkit-text-size-adjust:100%}
 .wrap{max-width:720px;margin:0 auto;padding:16px 16px calc(96px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:16px}
 #app{display:flex;flex-direction:column;gap:16px}
-.panel{display:flex;flex-direction:column;gap:16px}
+.panel,.panel-in{display:flex;flex-direction:column;gap:16px}
+.sinzona .link{padding:0;min-height:0;font-size:inherit;text-decoration:underline}
 h1,h2,h3{font-family:var(--f-display);font-weight:700;margin:0;letter-spacing:-.01em;text-wrap:balance}
 h1{font-size:22px;line-height:1.1}
 h2{font-size:21px;line-height:1.2}
