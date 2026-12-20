@@ -5,32 +5,35 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Vigía del Paraná</title>
 <meta name="description" content="Estado de los ríos Paraná y Paraguay, pronóstico del INA y qué hacer hoy según tu ubicación. Herramienta comunitaria, no oficial.">
-<meta name="theme-color" content="#2C6B6E">
+<meta name="theme-color" content="#0B6E8A">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icono.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icono-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" crossorigin="">
-<link rel="stylesheet" href="app.css?v=23031eca">
+<link rel="stylesheet" href="app.css?v=cb56948b">
 </head>
 <body>
 <a class="skip" href="#estado">Ir al estado</a>
 <div class="wrap">
   <header class="top">
-    <div>
-      <div class="eyebrow">Ríos Paraná y Paraguay · Argentina</div>
-      <h1>Vigía del Paraná</h1>
-      <p class="tagline">Seguimiento de la cuenca del río Paraná: la altura del puerto más cercano a tu casa, cuánto falta para los niveles de alerta, qué viene bajando desde aguas arriba y cómo prepararse con tiempo. Datos del INA y Prefectura, estado de las represas y últimas noticias actualizados dos veces por día.</p>
+    <div class="marca">
+      <svg class="logo" aria-hidden="true" width="36" height="36" viewBox="0 0 36 36"><rect width="36" height="36" rx="11" fill="currentColor"/><path d="M7 15c3.7-3 7.3-3 11 0s7.3 3 11 0M7 22c3.7-3 7.3-3 11 0s7.3 3 11 0" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/></svg>
+      <div>
+        <h1>Vigía del Paraná</h1>
+        <div class="eyebrow">Ríos Paraná y Paraguay · Argentina</div>
+      </div>
     </div>
     <div class="meta">
       <span class="chip" id="fresh">Cargando…</span>
       <button class="link" id="instalar" type="button" hidden>Instalar en el celular</button>
     </div>
   </header>
+  <p class="tagline" id="tagline">Seguimiento de la cuenca del río Paraná: la altura del puerto más cercano a tu casa, cuánto falta para los niveles de alerta, qué viene bajando desde aguas arriba y cómo prepararse con tiempo. Datos del INA y Prefectura, estado de las represas y últimas noticias actualizados dos veces por día.</p>
 
-  <!-- Ubicación -->
+  <!-- Ubicación (se ve en Inicio) -->
   <section class="card ubic" id="ubic">
     <div class="ubic-head" id="ubicHead">
       <span class="eyebrow">Tu ubicación</span>
@@ -80,24 +83,43 @@
   </section>
 
   <div id="app" hidden>
-    <!-- Estado -->
+  <!-- ============ INICIO ============ -->
+  <div class="panel" role="tabpanel" id="p-inicio" aria-labelledby="tab-inicio">
+   <div class="panel-in" id="zonaInicio">
     <section class="status" id="estado">
-      <div class="status-band"><span id="lvlName">Normal</span><small id="lvlTag"></small></div>
-      <div class="status-body">
-        <div class="gauge" id="gauge"></div>
-        <div class="facts">
-          <div>
-            <div class="eyebrow" id="lblPuerto">Puerto de Santa Fe</div>
-            <div class="big num" id="hNow">–<span>m</span></div>
-            <div class="muted num small" id="hDelta"></div>
-            <div class="margen num" id="margen"></div>
-          </div>
-          <div class="lines" id="lines"></div>
-        </div>
+      <div class="st-head">
+        <span class="eyebrow" id="lblPuerto">Puerto de Santa Fe</span>
+        <span class="st-tag" id="lvlTag"></span>
       </div>
+      <div class="gauge" id="gauge">
+        <div class="gauge-svg" id="gaugeSvg"></div>
+        <div class="big num" id="hNow">–<span>m</span></div>
+      </div>
+      <div class="lvls" id="gaugeLvls"></div>
+      <div class="st-foot">
+        <span class="lvl-pill" id="lvlName">Normal</span>
+        <span class="margen num" id="margen"></span>
+      </div>
+      <p class="hdelta muted small num" id="hDelta"></p>
     </section>
 
-    <!-- Aportes de vecinos -->
+    <div class="tiles" id="tiles">
+      <div class="tile"><div class="t-lbl">En 24 horas</div><div class="t-val num" id="t24">–</div></div>
+      <div class="tile"><div class="t-lbl">En 7 días</div><div class="t-val num" id="t7">–</div></div>
+      <button type="button" class="tile tile-btn" id="tileIna" data-goto="grafico"><span class="t-lbl" id="tileInaLbl">Pronóstico INA</span><span class="t-val num" id="tileInaVal">–</span><span class="t-sub" id="tileInaSub"></span></button>
+      <button type="button" class="tile tile-btn" id="tileVigia" data-goto="grafico"><span class="t-lbl" id="tileVigiaLbl">Proyección Vigía</span><span class="t-val num" id="tileVigiaVal">–</span><span class="t-sub" id="tileVigiaSub"></span></button>
+    </div>
+
+    <section class="card que" aria-labelledby="queTit">
+      <h2 id="queTit">Qué viene</h2>
+      <div class="lines" id="lines"></div>
+    </section>
+
+    <section class="damsmini" id="damsMini" aria-label="Represas, resumen">
+      <div class="dm-head"><h2>Represas</h2><button type="button" class="link claro" data-goto="cuenca">Ver más</button></div>
+      <div id="damsMiniList"></div>
+    </section>
+
     <section class="block" id="aporteBox" hidden>
       <h2>Aportá datos a la comunidad</h2>
       <div class="card aporte">
@@ -112,14 +134,6 @@
       </div>
     </section>
 
-    <!-- Gráfico -->
-    <section class="block">
-      <h2>Últimos días y próximas semanas</h2>
-      <div class="card chart"><div id="chart"></div><div class="legend" id="legend"></div>
-        <p class="hint" id="chartNote"></p></div>
-    </section>
-
-    <!-- Cómo actuar hoy -->
     <section class="block">
       <h2>Cómo prepararse hoy</h2>
       <div class="card actuar">
@@ -128,18 +142,43 @@
         <p class="vigilar" id="vigilar"></p>
       </div>
     </section>
+   </div>
+  </div>
 
-    <!-- Mapa de vecinos -->
-    <section class="block" id="vecinosBox" hidden>
-      <h2>Lo que cuentan los vecinos</h2>
-      <div class="card">
-        <div id="mapaVecinos" aria-label="Mapa de aportes de vecinos"></div>
-        <div class="legend" id="vecinosLeyenda"></div>
-        <p class="hint" id="vecinosNota"></p>
+  <!-- ============ GRÁFICO ============ -->
+  <div class="panel" role="tabpanel" id="p-grafico" aria-labelledby="tab-grafico" hidden>
+   <p class="card sinzona" id="sinZonaGraf" hidden>Para ver el gráfico y la Proyección Vigía de tu puerto, elegí tu ubicación en <button type="button" class="link" data-goto="inicio">Inicio</button>.</p>
+   <div class="panel-in" id="zonaGrafico">
+    <section class="block">
+      <h2>Últimos días y próximas semanas</h2>
+      <div class="card chart">
+        <div class="ch-head"><span class="eyebrow" id="chartLbl">Puerto</span><span class="eyebrow">metros</span></div>
+        <div id="chart"></div><div class="legend" id="legend"></div>
+        <p class="hint" id="chartNote"></p>
       </div>
     </section>
 
-    <!-- Aguas arriba -->
+    <section class="projcard" id="projCard" hidden>
+      <div class="pc-head"><h2>Proyección Vigía <a href="#como-proyecta" class="ast" title="Cómo se calcula">*</a></h2><span class="pc-tag">Estimación propia</span></div>
+      <div class="pc-val num" id="projVal"></div>
+      <p class="pc-rango" id="projRango"></p>
+      <p class="pc-como" id="projComo"></p>
+    </section>
+
+    <section class="block">
+      <h2>Pronóstico oficial del INA</h2>
+      <div class="card"><div class="fc" id="fc"></div><p class="hint" id="fcNote"></p></div>
+    </section>
+   </div>
+  </div>
+
+  <!-- ============ CUENCA ============ -->
+  <div class="panel" role="tabpanel" id="p-cuenca" aria-labelledby="tab-cuenca" hidden>
+    <section class="block">
+      <h2>Represas</h2>
+      <div class="dams" id="dams"></div>
+    </section>
+
     <section class="block">
       <h2>Toda la cuenca, de Iguazú al delta</h2>
       <details class="card plegable" id="cuencaBox">
@@ -155,21 +194,31 @@
         </div>
       </details>
     </section>
+  </div>
 
-    <section class="block">
-      <h2>Represas</h2>
-      <div class="dams" id="dams"></div>
-    </section>
-
-    <section class="block">
-      <h2>Pronóstico oficial del INA</h2>
-      <div class="card"><div class="fc" id="fc"></div><p class="hint" id="fcNote"></p></div>
-    </section>
-
+  <!-- ============ NOTICIAS ============ -->
+  <div class="panel" role="tabpanel" id="p-noticias" aria-labelledby="tab-noticias" hidden>
     <section class="block">
       <h2>Noticias de la cuenca</h2>
       <div class="card"><ul class="news" id="news"></ul></div>
     </section>
+
+    <section class="block" id="vecinosBox" hidden>
+      <h2>Lo que cuentan los vecinos</h2>
+      <div class="card">
+        <div id="mapaVecinos" aria-label="Mapa de aportes de vecinos"></div>
+        <div class="legend" id="vecinosLeyenda"></div>
+        <p class="hint" id="vecinosNota"></p>
+      </div>
+    </section>
+  </div>
+
+  <nav class="tabbar" role="tablist" aria-label="Secciones">
+    <button type="button" role="tab" id="tab-inicio" aria-controls="p-inicio" aria-selected="true" tabindex="0"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6h-6v6H5a1 1 0 0 1-1-1z"/></svg><span>Inicio</span></button>
+    <button type="button" role="tab" id="tab-grafico" aria-controls="p-grafico" aria-selected="false" tabindex="-1"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19h16M5 15l4-4 4 3 6-7"/></svg><span>Gráfico</span></button>
+    <button type="button" role="tab" id="tab-cuenca" aria-controls="p-cuenca" aria-selected="false" tabindex="-1"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9c3-2.5 6-2.5 9 0s6 2.5 9 0M3 15c3-2.5 6-2.5 9 0s6 2.5 9 0"/></svg><span>Cuenca</span></button>
+    <button type="button" role="tab" id="tab-noticias" aria-controls="p-noticias" aria-selected="false" tabindex="-1"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h11v14H6a1 1 0 0 1-1-1zM16 9h3v9a1 1 0 0 1-1 1h-2M8 9h5M8 13h5"/></svg><span>Noticias</span></button>
+  </nav>
   </div>
 
   <footer>
@@ -189,6 +238,6 @@
   </footer>
 </div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" crossorigin=""></script>
-<script src="app.js?v=23031eca"></script>
+<script src="app.js?v=cb56948b"></script>
 </body>
 </html>

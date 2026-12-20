@@ -40,6 +40,7 @@ function parseD(s){ var p=s.split("-"); return new Date(+p[0],+p[1]-1,+p[2]); }
 function isoD(d){ return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); }
 function daysBetween(a,b){ return Math.round((parseD(b)-parseD(a))/86400000); }
 function todayStr(){ return isoD(new Date()); }
+function ritmoTxt(sl){ var v=Math.abs(sl)*100; if(v<0.5) return "Está estable. "; var n=Math.round(v); return (sl>0?"Sube":"Baja")+(n<1?" menos de 1 cm":n===1?" 1 cm":" unos "+n+" cm")+" por día. "; }
 function levelOf(h,t){ if(h>=t.s) return 3; if(h>=t.p) return 2; if(h>=t.a) return 1; return 0; }
 function slope(serie,n){
   var pts=serie.slice(-n); if(pts.length<3) return 0;
@@ -190,7 +191,7 @@ function zoneLabel(z){ return z.generica?z.nombre:(z.barrio===z.nombre?z.barrio:
 function commitZone(z,lat,lng,origen){
   setLoc({lat:lat,lng:lng,zonaId:z.id,estacion:z.estacion,zona:z,origen:origen||null});
   $("confirmBox").hidden=true; $("ubicBody").hidden=true; $("cambiarUbic").hidden=false;
-  render();
+  showTab("inicio",true); render();
   $("estado").scrollIntoView({behavior:"smooth",block:"start"});
 }
 function currentZone(){
@@ -279,15 +280,17 @@ function render(){
   if(hrs==null){ fr.textContent="Sin datos"; fr.className="chip stale"; }
   else { var when=new Date(D.alturas.actualizado).toLocaleString("es-AR",{day:"numeric",month:"numeric",hour:"2-digit",minute:"2-digit"}); fr.textContent=(hrs>36?"Datos viejos · ":"Actualizado ")+when; fr.className="chip"+(hrs>36?" stale":""); }
   if(D.ctx&&D.ctx.resumen) $("resumenFoot").textContent="Resumen del día: "+D.ctx.resumen;
-  if(!z){ $("app").hidden=true; return; }
-  $("app").hidden=false;
+  // sin ubicación igual se ven la cuenca, las represas y las noticias
+  $("app").hidden=false; $("zonaInicio").hidden=!z; $("zonaGrafico").hidden=!z; $("sinZonaGraf").hidden=!!z;
+  if(!z){ renderUp(null); renderDams(); renderDamsMini(); renderNews(); return; }
   var e=estById(z.estacion), serie=serieOf(z.estacion);
   var t={a:z.umbrales[0],p:z.umbrales[1],s:z.umbrales[2]};
   $("lblPuerto").textContent="Puerto de "+e.nombre+(z.generica?"":" · tu zona: "+z.nombre);
+  $("chartLbl").textContent="Puerto de "+e.nombre+(z.generica?"":" · tu zona");
   if(!serie||!serie.length){
     $("hNow").innerHTML="–<span>m</span>"; $("hDelta").textContent="Todavía no hay mediciones cargadas para este puerto."; $("margen").textContent="";
     $("estado").className="status"; $("lvlName").textContent="Sin datos"; $("lvlTag").textContent="";
-    $("lines").textContent=""; $("gauge").textContent=""; $("chart").textContent=""; renderTodo(0,z); renderUp(e); renderDams(); renderFc(z.estacion,e); renderNews(); renderAportes(z,e,null,null); return;
+    $("lines").textContent=""; $("gaugeSvg").textContent=""; $("gaugeLvls").textContent=""; $("chart").textContent=""; $("projCard").hidden=true; ["t24","t7","tileInaVal","tileVigiaVal"].forEach(function(i){ $(i).textContent="–"; }); $("tileInaSub").textContent=""; $("tileVigiaSub").textContent=""; renderTodo(0,z); renderDamsMini(); renderUp(e); renderDams(); renderFc(z.estacion,e); renderNews(); renderAportes(z,e,null,null); return;
   }
   var last=serie[serie.length-1], h=last[1], sl=slope(serie,8), d1=valueDaysAgo(serie,1), d7=valueDaysAgo(serie,7);
   var lvlNow=levelOf(h,t);
@@ -305,16 +308,19 @@ function render(){
   var lvlOut=levelOf(peak,t);
   $("estado").className="status lvl-"+LVL[lvlNow].id;
   $("lvlName").textContent=LVL[lvlNow].nombre;
-  $("lvlTag").textContent= lvlOut>lvlNow ? "Próximas "+HORIZONTE+" días: "+LVL[lvlOut].nombre : "Nivel actual";
-  $("hNow").innerHTML=fmt(h)+"<span>m</span>";
-  $("hDelta").textContent=cm(d1!=null?h-d1:null)+" en 24 h · "+cm(d7!=null?h-d7:null)+" en 7 días · dato del "+dateLabel(last[0]);
+  $("lvlTag").textContent= lvlOut>lvlNow ? "Próximos días: "+LVL[lvlOut].nombre : "Nivel actual";
+  $("hNow").innerHTML=fmt(h)+"<span>m</span>"; $("hNow").className="big num"+(fmt(h).length>4?" largo":"");
+  $("hDelta").textContent="Dato del "+dateLabel(last[0])+" · niveles de tu zona";
+  var dd1=d1!=null?h-d1:null, dd7=d7!=null?h-d7:null;
+  $("t24").textContent=cm(dd1); $("t24").className="t-val num"+(dd1>0.005?" up":dd1<-0.005?" down":"");
+  $("t7").textContent=cm(dd7); $("t7").className="t-val num"+(dd7>0.005?" up":dd7<-0.005?" down":"");
   var lines=[];
   var next=[["atención",t.a],["preparación",t.p],["salida",t.s]].filter(function(x){return x[1]>h;})[0];
   var mg=$("margen");
   if(next){ var faltan=Math.round((next[1]-h)*100); mg.className="margen "+(lvlNow===0?"ok":lvlNow===1?"":"alarm"); mg.textContent="Faltan "+faltan+" cm para "+next[0].charAt(0).toUpperCase()+next[0].slice(1)+" en tu zona ("+fmt(next[1])+" m)"; }
   else { mg.className="margen crit"; mg.textContent="Superó el umbral de salida de tu zona ("+fmt(t.s)+" m)"; }
   if(next && proj && dv){
-    var ritmoD=sl>0.003?"Sube unos "+Math.round(sl*100)+" cm por día. ":sl<-0.003?"Baja unos "+Math.abs(Math.round(sl*100))+" cm por día. ":"Está estable. ";
+    var ritmoD=ritmoTxt(sl);
     var iHit=null, iMax=null; fcFuture.forEach(function(p){ if(!iHit && p.central>=next[1]) iHit=p; if(!iMax && p.max!=null && p.max>=next[1]) iMax=p; });
     if(iHit) lines.push(ritmoD+"Según el pronóstico del INA, llegaría al umbral de "+next[0]+" ("+fmt(next[1])+" m) alrededor del "+dateLabel(iHit.fecha)+".");
     else if(iMax) lines.push(ritmoD+"El valor central del INA no llega al umbral de "+next[0]+" ("+fmt(next[1])+" m), pero su escenario alto lo alcanza hacia el "+dateLabel(iMax.fecha)+".");
@@ -322,15 +328,15 @@ function render(){
   } else if(next && proj){
     var hit=null; proj.forEach(function(p){ if(!hit && p.central>=next[1]) hit=p; });
     var hitMax=null; proj.forEach(function(p){ if(!hitMax && p.max!=null && p.max>=next[1]) hitMax=p; });
-    var ritmo=sl>0.003?"Sube unos "+Math.round(sl*100)+" cm por día. ":sl<-0.003?"Baja unos "+Math.abs(Math.round(sl*100))+" cm por día. ":"Está estable. ";
+    var ritmo=ritmoTxt(sl);
     if(hit) lines.push(ritmo+"Según la proyección, llegaría al umbral de "+next[0]+" ("+fmt(next[1])+" m) alrededor del "+dateLabel(hit.fecha)+".");
     else if(hitMax) lines.push(ritmo+"La proyección no llega al umbral de "+next[0]+" ("+fmt(next[1])+" m) en "+proj.length+" días, aunque en el escenario alto podría rozarlo hacia el "+dateLabel(hitMax.fecha)+".");
     else lines.push(ritmo+"La proyección a "+proj.length+" días no alcanza el umbral de "+next[0]+" ("+fmt(next[1])+" m).");
   } else if(next && e.marea){
     lines.push("En este puerto la altura depende sobre todo de la marea del Río de la Plata y del viento: con sudestada puede subir más de un metro en pocas horas. Por eso acá no se calcula tendencia ni Proyección Vigía. El próximo umbral es "+next[0]+" ("+fmt(next[1])+" m), "+Math.round((next[1]-h)*100)+" cm más arriba.");
   } else if(next){
-    if(sl>0.003){ lines.push("Sube unos "+Math.round(sl*100)+" cm por día. Si sigue igual, llegaría al umbral de "+next[0]+" ("+fmt(next[1])+" m) en unos "+Math.round((next[1]-h)/sl)+" días."); }
-    else if(sl<-0.003){ lines.push("Está bajando unos "+Math.abs(Math.round(sl*100))+" cm por día. El próximo umbral es "+next[0]+" ("+fmt(next[1])+" m)."); }
+    if(sl>=0.005){ lines.push(ritmoTxt(sl)+"Si sigue igual, llegaría al umbral de "+next[0]+" ("+fmt(next[1])+" m) en unos "+Math.round((next[1]-h)/sl)+" días."); }
+    else if(sl<=-0.005){ lines.push(ritmoTxt(sl)+"El próximo umbral es "+next[0]+" ("+fmt(next[1])+" m)."); }
     else { lines.push("Está estable. El próximo umbral es "+next[0]+" ("+fmt(next[1])+" m), "+Math.round((next[1]-h)*100)+" cm más arriba."); }
   } else lines.push("El río superó el umbral de salida de tu zona ("+fmt(t.s)+" m).");
   if(proj){ var M=D.modelo.estaciones[String(z.estacion)], pl=proj[proj.length-1], pk=proj.reduce(function(m,p){return p.central>m.central?p:m;},proj[0]);
@@ -345,8 +351,49 @@ function render(){
   cand.forEach(function(up){ var us=serieOf(up.id); if(us&&us.length>7){ var c=us[us.length-1][1]-valueDaysAgo(us,7); if(c>bc){ bc=c; best=up; } } });
   if(best && !e.marea){ var sig=document.createElement("p"); sig.className="signal"+(bc>=0.3?"":" calm");
     sig.textContent = bc>=0.3 ? "Aguas arriba viene agua: "+best.nombre+(best.rio!==e.rio?" (río "+best.rio+")":"")+" subió "+Math.round(bc*100)+" cm en 7 días. Ese pulso llega a tu ciudad días después." : "Aguas arriba sin cambios grandes: el puerto que más varió fue "+best.nombre+(best.rio!==e.rio?" (río "+best.rio+")":"")+", "+cm(bc)+" en 7 días."; box.appendChild(sig); }
-  drawGauge(h,t,e); drawChart(serie,fc,t,e.marea?null:sl,proj,dv);
-  renderTodo(lvlNow,z); renderUp(e); renderDams(); renderFc(z.estacion,e); renderNews(); renderAportes(z,e,h,last[0]);
+  drawGauge(h,t,e,lvlNow,next); CHART_ARGS=[serie,fc,t,e.marea?null:sl,proj,dv]; drawChart.apply(null,CHART_ARGS);
+  renderTiles(fcFuture,proj,dv,e,z); renderProj(proj,dv,z,e);
+  renderTodo(lvlNow,z); renderDamsMini(); renderUp(e); renderDams(); renderFc(z.estacion,e); renderNews(); renderAportes(z,e,h,last[0]);
+}
+var CHART_ARGS=null;
+function renderTiles(fcFuture,proj,dv,e,z){
+  var fp=fcFuture.length?fcFuture[fcFuture.length-1]:null;
+  $("tileInaLbl").textContent="Pronóstico INA"+(fp?" · "+dateLabel(fp.fecha):"");
+  $("tileInaVal").textContent=fp?fmt(fp.central)+" m":"–";
+  $("tileInaSub").textContent=fp?(fp.min!=null&&fp.max!=null?"entre "+fmt(fp.min)+" y "+fmt(fp.max):fp.max!=null?"hasta "+fmt(fp.max):"valor central"):(e.marea?"lo emiten el INA y Hidrografía Naval":"sin pronóstico cargado");
+  var tv=$("tileVigia");
+  if(!proj){ tv.hidden=true; return; }
+  tv.hidden=false;
+  var pk=proj.reduce(function(m,p){return p.central>m.central?p:m;},proj[0]);
+  if(dv) pk=proj[proj.length-1];
+  tv.className="tile tile-btn"+(dv?" apagado":"");
+  $("tileVigiaLbl").textContent="Proyección Vigía · "+dateLabel(pk.fecha);
+  $("tileVigiaVal").textContent=fmt(pk.central)+" m";
+  $("tileVigiaSub").textContent=dv?"no coincide con el INA: guiate por el INA":(pk.max!=null?"entre "+fmt(pk.min)+" y "+fmt(pk.max):"estimación propia");
+}
+function renderProj(proj,dv,z,e){
+  var box=$("projCard");
+  if(!proj){ box.hidden=true; return; }
+  box.hidden=false; box.className="projcard"+(dv?" apagado":"");
+  var M=D.modelo.estaciones[String(z.estacion)];
+  var pk=dv?proj[proj.length-1]:proj.reduce(function(m,p){return p.central>m.central?p:m;},proj[0]);
+  $("projVal").innerHTML=""; $("projVal").appendChild(document.createTextNode(fmt(pk.central)+" m"));
+  var sm=document.createElement("small"); sm.textContent="hacia el "+dateLabel(pk.fecha); $("projVal").appendChild(sm);
+  $("projRango").textContent= pk.max!=null ? "Con su margen de error, entre "+fmt(pk.min)+" y "+fmt(pk.max)+" m." : "";
+  $("projComo").textContent= dv ? porQueDifiere(dv)+" Por eso esta semana se muestra apagada y solo "+VIGIA_CORTO+" días: guiate por el INA."
+    : "Mira cuánto subió o bajó el río en las últimas dos semanas en "+entradasTxt(M,z.estacion)+" y, con lo que pasó "+(D.modelo.desde?"desde "+D.modelo.desde.slice(0,4):"en los últimos "+(D.modelo.anios||3)+" años")+", estima cómo sigue en el puerto de "+e.nombre+". No es un pronóstico oficial: cuando el INA publica, vale el del INA.";
+}
+function renderDamsMini(){
+  var box=$("damsMiniList"); box.textContent=""; var list=(D.ctx&&D.ctx.represas)||[];
+  $("damsMini").hidden=!list.length;
+  list.forEach(function(r){
+    var row=document.createElement("div"); row.className="dm-row";
+    var a=document.createElement("span"); a.textContent=r.nombre+(r.estado?" · "+r.estado.split(/[;(]/)[0].trim().toLowerCase():"");
+    var hoyCtx=(D.ctx.actualizado||"").slice(0,10), dias=(r.fecha&&hoyCtx)?daysBetween(r.fecha,hoyCtx):0;
+    var sm=document.createElement("small"); sm.textContent="dato del "+(r.fecha?dateLabel(r.fecha):"?")+(dias>=3?" (puede haber cambiado)":""); a.appendChild(sm);
+    var b=document.createElement("b"); b.className="num"; b.textContent=(r.valor||"–")+(r.unidad?" "+r.unidad:"");
+    row.appendChild(a); row.appendChild(b); box.appendChild(row);
+  });
 }
 function upstreamOf(e,n){ return D.est.filter(function(x){return x.orden<e.orden;}).sort(function(a,b){return b.orden-a.orden;}).slice(0,n); }
 function renderTodo(lvl,z){
@@ -365,7 +412,7 @@ function renderUp(e){
   var cr=$("cuencaResumen"); if(cr) cr.textContent = partes.length ? partes.join(" · ") : "Sin puertos en alerta";
   var sumMain=document.querySelector("#cuencaBox .sum-main"); if(sumMain) sumMain.textContent="Ver los "+list.length+" puertos";
   list.forEach(function(x){
-    var s=serieOf(x.id), tr=document.createElement("tr"); if(x.id===e.id) tr.className="here";
+    var s=serieOf(x.id), tr=document.createElement("tr"); if(e&&x.id===e.id) tr.className="here";
     tr.innerHTML="<td></td><td></td><td></td>"; var c=tr.children;
     var nm=document.createElement("span"); nm.textContent=x.nombre; c[0].appendChild(nm);
     var sm=document.createElement("span"); sm.className="st"; c[0].appendChild(sm);
@@ -416,7 +463,7 @@ function renderFc(estId,e){
     var d=document.createElement("div"); d.className="day";
     var l=document.createElement("div"); l.className="eyebrow"; l.textContent=dateLabel(p.fecha); d.appendChild(l);
     var v=document.createElement("div"); v.className="v num"; v.textContent=fmt(p.central)+" m"; d.appendChild(v);
-    var r=document.createElement("div"); r.className="muted small num"; r.textContent=(p.min!=null||p.max!=null)?"Rango: "+(p.min!=null?fmt(p.min):"?")+" a "+(p.max!=null?fmt(p.max):"?")+" m":"Valor central"; d.appendChild(r); box.appendChild(d);
+    var r=document.createElement("div"); r.className="muted small num"; r.textContent=(p.min!=null&&p.max!=null)?"entre "+fmt(p.min)+" y "+fmt(p.max):p.max!=null?"hasta "+fmt(p.max):p.min!=null?"desde "+fmt(p.min):"valor central"; d.appendChild(r); box.appendChild(d);
   });
   $("fcNote").textContent="Puerto de "+e.nombre+" · emitido el "+(fc.emitido?dateLabel(fc.emitido):"?")+(fc.fuente?" · "+fc.fuente:"")+". "+(fc.nota||"");
 }
@@ -431,71 +478,101 @@ function renderNews(){
 }
 
 /* ---------- gráficos ---------- */
-function drawGauge(h,t,e){
-  var max=Math.max(8, Math.ceil(e.evac+1)); if(e.evac>12) max=Math.ceil(e.evac*1.15);
-  var W=112,H=330,top=14,bot=14,x0=46,w=26,min=0, y=function(v){ return top+(max-v)/(max-min)*(H-top-bot); };
-  var svg=svgEl("svg",{viewBox:"0 0 "+W+" "+H,role:"img"}); svg.appendChild(svgEl("title",{},"Regla del puerto: "+fmt(h)+" m"));
-  svg.appendChild(svgEl("rect",{x:x0,y:top,width:w,height:H-top-bot,rx:3,fill:"var(--bg)",stroke:"var(--line)"}));
-  svg.appendChild(svgEl("rect",{x:x0,y:y(Math.max(h,0)),width:w,height:y(min)-y(Math.max(h,0)),fill:"var(--water)",opacity:.85}));
-  var step=max>12?2:1;
-  for(var v=0;v<=max+0.001;v+=step/2){ var whole=Math.abs(v/step-Math.round(v/step))<0.01;
-    svg.appendChild(svgEl("line",{x1:x0,x2:x0+(whole?10:6),y1:y(v),y2:y(v),stroke:"var(--silt)","stroke-width":whole?1.5:1}));
-    if(whole) svg.appendChild(svgEl("text",{x:x0-6,y:y(v)+4,"text-anchor":"end","font-size":11,fill:"var(--muted)"},String(v))); }
-  var marks=[{v:e.evac,c:"var(--crit)",l:"Evac."},{v:e.alerta,c:"var(--alarm)",l:"Alerta"},{v:t.s,c:"var(--crit)",l:"Salida",dash:true},{v:t.p,c:"var(--alarm)",l:"Prep.",dash:true},{v:t.a,c:"var(--warn)",l:"Aten.",dash:true}];
-  var used=[];
-  marks.forEach(function(m){ if(m.v>max) return; var yy=y(m.v);
-    svg.appendChild(svgEl("line",{x1:x0-2,x2:x0+w+2,y1:yy,y2:yy,stroke:m.c,"stroke-width":1.6,"stroke-dasharray":m.dash?"3 2":"none"}));
-    var ly=yy+3.5; used.forEach(function(u){ if(Math.abs(u-ly)<10) ly=u+10; }); used.push(ly);
-    svg.appendChild(svgEl("text",{x:x0+w+5,y:ly,"font-size":10,fill:m.c,"font-weight":600},m.l)); });
-  svg.appendChild(svgEl("line",{x1:x0-4,x2:x0+w+4,y1:y(h),y2:y(h),stroke:"var(--ink)","stroke-width":2}));
-  var g=$("gauge"); g.textContent=""; g.appendChild(svg);
+function drawGauge(h,t,e,lvl,next){
+  var cx=140, cy=146, r=110, u=Math.max(0.2,(t.s-t.a)/2);
+  var frac=function(v){
+    if(v<=t.a) return Math.max(0,Math.min(1,(v-(t.a-2*u))/(2*u)))*0.25;
+    if(v<=t.p) return 0.25+(v-t.a)/Math.max(0.01,t.p-t.a)*0.25;
+    if(v<=t.s) return 0.5+(v-t.p)/Math.max(0.01,t.s-t.p)*0.25;
+    return 0.75+Math.max(0,Math.min(1,(v-t.s)/(2*u)))*0.25; };
+  var pt=function(deg,rr){ var a=deg*Math.PI/180; return [cx+(rr||r)*Math.cos(a), cy-(rr||r)*Math.sin(a)]; };
+  var nombre=LVL[lvl].nombre, aria="Medidor de tu zona: "+fmt(h)+" metros, nivel "+nombre+(next?". Faltan "+Math.round((next[1]-h)*100)+" centímetros para "+next[0]:". Superó el umbral de salida")+".";
+  var svg=svgEl("svg",{viewBox:"0 0 280 160",role:"img","aria-label":aria});
+  var cols=["var(--ok)","var(--warn)","var(--alarm)","var(--crit)"];
+  for(var i=0;i<4;i++){
+    var a1=180-45*i-(i?0.9:0), a2=180-45*(i+1)+(i<3?0.9:0), p1=pt(a1), p2=pt(a2);
+    svg.appendChild(svgEl("path",{d:"M"+p1[0].toFixed(1)+" "+p1[1].toFixed(1)+"A"+r+" "+r+" 0 0 1 "+p2[0].toFixed(1)+" "+p2[1].toFixed(1),fill:"none",stroke:cols[i],"stroke-width":20,"stroke-linecap":(i===0||i===3)?"round":"butt",opacity:i<=lvl?1:0.28}));
+  }
+  [[135,t.a,"end"],[90,t.p,"middle"],[45,t.s,"start"]].forEach(function(m){ var q=pt(m[0],r+20);
+    svg.appendChild(svgEl("text",{x:q[0].toFixed(1),y:(q[1]+(m[0]===90?-2:4)).toFixed(1),"text-anchor":m[2],"font-size":12.5,fill:"var(--muted)","font-family":"Inter, sans-serif"},fmt(m[1]))); });
+  var mk=pt(180-frac(h)*180);
+  svg.appendChild(svgEl("circle",{cx:mk[0].toFixed(1),cy:mk[1].toFixed(1),r:11,fill:"var(--ink)",stroke:"var(--surface)","stroke-width":4}));
+  var g=$("gaugeSvg"); g.textContent=""; g.appendChild(svg);
+  var lv=$("gaugeLvls"); lv.textContent="";
+  LVL.forEach(function(L0,i){ var sp=document.createElement("span"); sp.className="l"+i+(i===lvl?" act":""); sp.textContent=L0.nombre; lv.appendChild(sp); });
 }
 function drawChart(serie,fc,t,sl,proj,dv){
-  var W=640,H=270,L=40,R=14,T=14,B=28, pts=serie.slice(-21), d0=pts[0][0], last=pts[pts.length-1];
+  var c=$("chart"), cw=c.clientWidth||Math.min(window.innerWidth,720)-64;
+  var W=Math.round(Math.max(280,Math.min(660,cw))), H=Math.round(Math.max(230,Math.min(300,W*0.72)));
+  var L=34, R=62, T=12, B=26, NDAYS=14;
+  var pts=serie.slice(-NDAYS), d0=pts[0][0], last=pts[pts.length-1];
   var fpts=(fc&&fc.puntos?fc.puntos:[]).filter(function(p){return p.fecha>d0;});
-  var endD=new Date(parseD(last[0]).getTime()+HORIZONTE*86400000), dEnd=isoD(endD);
+  var tEnd=isoD(new Date(parseD(last[0]).getTime()+HORIZONTE*86400000)), dEnd=proj?proj[proj.length-1].fecha:tEnd;
   fpts.forEach(function(p){ if(p.fecha>dEnd) dEnd=p.fecha; });
   var span=Math.max(daysBetween(d0,dEnd),1);
-  var trendEnd=sl==null?last[1]:last[1]+sl*HORIZONTE;
-  var vals=pts.map(function(p){return p[1];}).concat(proj?[]:[trendEnd]);
-  if(proj){ proj.forEach(function(p){ vals.push(p.central); if(p.max!=null) vals.push(p.max); if(p.min!=null) vals.push(p.min); if(p.fecha>dEnd) dEnd=p.fecha; }); span=Math.max(daysBetween(d0,dEnd),1); }
+  var trendEnd=sl==null?null:last[1]+sl*HORIZONTE;
+  var vals=pts.map(function(p){return p[1];});
+  if(proj) proj.forEach(function(p){ vals.push(p.central); if(p.max!=null) vals.push(p.max); if(p.min!=null) vals.push(p.min); });
+  else if(trendEnd!=null) vals.push(trendEnd);
   fpts.forEach(function(p){ vals.push(p.central); if(p.max!=null) vals.push(p.max); if(p.min!=null) vals.push(p.min); });
-  var lo=Math.floor((Math.min.apply(null,vals)-0.2)*2)/2, hi=Math.ceil((Math.max.apply(null,vals)+0.3)*2)/2;
-  [t.a,t.p,t.s].forEach(function(v){ if(v>hi&&v<=hi+0.8) hi=Math.ceil((v+0.1)*2)/2; });
+  var vmin=Math.min.apply(null,vals), vmax=Math.max.apply(null,vals);
+  [t.a,t.p,t.s].forEach(function(v){ if(v<vmin&&v>=vmin-1.0) vmin=v; if(v>vmax&&v<=vmax+1.0) vmax=v; });
+  var lo=Math.floor((vmin-0.15)*2)/2, hi=Math.ceil((vmax+0.15)*2)/2;
   var x=function(d){ return L+daysBetween(d0,d)/span*(W-L-R); }, y=function(v){ return T+(hi-v)/(hi-lo)*(H-T-B); };
-  var svg=svgEl("svg",{viewBox:"0 0 "+W+" "+H,role:"img"}); svg.appendChild(svgEl("title",{},"Altura observada, pronóstico del INA y tendencia"));
+  var svg=svgEl("svg",{viewBox:"0 0 "+W+" "+H,width:W,height:H,role:"img","aria-label":"Altura medida en las últimas dos semanas"+(proj?", Proyección Vigía":"")+(fpts.length?" y pronóstico del INA":"")+" para los próximos días."});
+  var F="Inter, sans-serif";
   var gstep=(hi-lo)>6?1:0.5;
-  for(var v=lo;v<=hi+0.001;v+=gstep){ svg.appendChild(svgEl("line",{x1:L,x2:W-R,y1:y(v),y2:y(v),stroke:"var(--line)"})); svg.appendChild(svgEl("text",{x:L-6,y:y(v)+4,"text-anchor":"end","font-size":11,fill:"var(--muted)"},fmt(v,1))); }
-  [{v:t.a,c:"var(--warn)",l:"Atención"},{v:t.p,c:"var(--alarm)",l:"Preparación"},{v:t.s,c:"var(--crit)",l:"Salida"}].forEach(function(m){ if(m.v>lo&&m.v<hi){
-    svg.appendChild(svgEl("line",{x1:L,x2:W-R,y1:y(m.v),y2:y(m.v),stroke:m.c,"stroke-width":1.5,"stroke-dasharray":"5 4"}));
-    svg.appendChild(svgEl("text",{x:W-R,y:y(m.v)-5,"text-anchor":"end","font-size":11,fill:m.c,"font-weight":600},m.l+" "+fmt(m.v))); } });
-  var step=Math.max(1,Math.round(span/6));
-  for(var i=0;i<=span;i+=step){ var s=isoD(new Date(parseD(d0).getTime()+i*86400000)); svg.appendChild(svgEl("text",{x:x(s),y:H-8,"text-anchor":"middle","font-size":11,fill:"var(--muted)"},dateLabel(s))); }
-  svg.appendChild(svgEl("line",{x1:x(last[0]),x2:x(last[0]),y1:T,y2:H-B,stroke:"var(--line)","stroke-dasharray":"2 3"}));
-  var area="M"+x(pts[0][0])+","+y(lo), line=""; pts.forEach(function(p,i){ area+=" L"+x(p[0])+","+y(p[1]); line+=(i?" L":"M")+x(p[0])+","+y(p[1]); }); area+=" L"+x(last[0])+","+y(lo)+" Z";
-  svg.appendChild(svgEl("path",{d:area,fill:"var(--water-soft)"})); svg.appendChild(svgEl("path",{d:line,fill:"none",stroke:"var(--water)","stroke-width":2.5,"stroke-linejoin":"round"}));
+  for(var v=lo;v<=hi+0.001;v+=gstep){ svg.appendChild(svgEl("line",{x1:L,x2:W-R,y1:y(v),y2:y(v),stroke:"var(--line)"})); svg.appendChild(svgEl("text",{x:L-6,y:y(v)+4,"text-anchor":"end","font-size":11,fill:"var(--muted)","font-family":F},fmt(v,1))); }
+  var gut=[]; // etiquetas de la columna derecha: se separan para que no se pisen
+  [{v:t.a,c:"var(--warn)",tc:"var(--warn-t)",l:"Atención"},{v:t.p,c:"var(--alarm)",tc:"var(--alarm-t)",l:"Prep."},{v:t.s,c:"var(--crit)",tc:"var(--crit-t)",l:"Salida"}].forEach(function(m){ if(m.v>lo&&m.v<hi){
+    svg.appendChild(svgEl("line",{x1:L,x2:W-R,y1:y(m.v),y2:y(m.v),stroke:m.c,"stroke-width":1.4,"stroke-dasharray":"5 4"}));
+    gut.push({y:y(m.v),t:m.l,c:m.tc,w:600}); } });
+  // fechas: unas 5 marcas, separadas al menos 46 px
+  var nt=Math.max(2,Math.min(5,Math.floor((W-L-R)/46))), stepD=Math.max(1,Math.round(span/(nt-1)));
+  for(var i=0;i<=span;i+=stepD){ var s0=isoD(new Date(parseD(d0).getTime()+i*86400000)); svg.appendChild(svgEl("text",{x:x(s0),y:H-7,"text-anchor":"middle","font-size":11,fill:"var(--muted)","font-family":F},dateLabel(s0))); }
+  svg.appendChild(svgEl("line",{x1:x(last[0]),x2:x(last[0]),y1:T,y2:H-B,stroke:"var(--muted)","stroke-dasharray":"2 3",opacity:.5}));
+  var hp=pts.map(function(p){ return [x(p[0]),y(p[1])]; });
+  var occ=[]; // cajas ocupadas por marcas del INA, para no poner texto encima
   if(proj){
     var band="M"+x(last[0])+","+y(last[1]); proj.forEach(function(p){ band+=" L"+x(p.fecha)+","+y(p.max!=null?p.max:p.central); });
     for(var q=proj.length-1;q>=0;q--){ band+=" L"+x(proj[q].fecha)+","+y(proj[q].min!=null?proj[q].min:proj[q].central); } band+=" Z";
     var pc=dv?"var(--muted)":"var(--water)";
-    svg.appendChild(svgEl("path",{d:band,fill:pc,opacity:dv?.08:.12}));
+    svg.appendChild(svgEl("path",{d:band,fill:pc,opacity:dv?.1:.15}));
     var pl="M"+x(last[0])+","+y(last[1]); proj.forEach(function(p){ pl+=" L"+x(p.fecha)+","+y(p.central); });
-    svg.appendChild(svgEl("path",{d:pl,fill:"none",stroke:pc,"stroke-width":dv?1.5:2,"stroke-dasharray":"4 3",opacity:dv?.7:1}));
-    var pe=proj[proj.length-1]; if(!dv) svg.appendChild(svgEl("text",{x:x(pe.fecha),y:y(pe.central)-9,"text-anchor":"end","font-size":11.5,fill:"var(--water)","font-weight":600},fmt(pe.central)));
-  } else if(sl!=null){
-    svg.appendChild(svgEl("path",{d:"M"+x(last[0])+","+y(last[1])+" L"+x(isoD(endD))+","+y(Math.max(lo,Math.min(hi,trendEnd))),fill:"none",stroke:"var(--muted)","stroke-width":1.5,"stroke-dasharray":"2 4"}));
+    svg.appendChild(svgEl("path",{d:pl,fill:"none",stroke:pc,"stroke-width":2.4,"stroke-dasharray":"6 4","stroke-linecap":"round",opacity:dv?.7:1}));
+    var pe=proj[proj.length-1];
+    svg.appendChild(svgEl("circle",{cx:x(pe.fecha),cy:y(pe.central),r:4,fill:pc}));
+    if(!dv) gut.push({y:y(pe.central),t:fmt(pe.central),c:"var(--water)",w:700,big:true});
+  } else if(trendEnd!=null){
+    var te=Math.max(lo,Math.min(hi,trendEnd));
+    svg.appendChild(svgEl("path",{d:"M"+x(last[0])+","+y(last[1])+" L"+x(tEnd)+","+y(te),fill:"none",stroke:"var(--muted)","stroke-width":1.8,"stroke-dasharray":"2 4"}));
+    gut.push({y:y(te),t:fmt(trendEnd),c:"var(--muted)",w:600,big:true});
   }
-  if(fpts.length){ var fl="M"+x(last[0])+","+y(last[1]); fpts.forEach(function(p){ fl+=" L"+x(p.fecha)+","+y(p.central); });
-    svg.appendChild(svgEl("path",{d:fl,fill:"none",stroke:"var(--silt)","stroke-width":2,"stroke-dasharray":"6 5"}));
-    fpts.forEach(function(p){ var top=p.max!=null?p.max:p.central, bot=p.min!=null?p.min:p.central;
-      if(top!==bot){ svg.appendChild(svgEl("line",{x1:x(p.fecha),x2:x(p.fecha),y1:y(top),y2:y(bot),stroke:"var(--silt)","stroke-width":2})); svg.appendChild(svgEl("line",{x1:x(p.fecha)-5,x2:x(p.fecha)+5,y1:y(top),y2:y(top),stroke:"var(--silt)","stroke-width":2})); if(p.min!=null) svg.appendChild(svgEl("line",{x1:x(p.fecha)-5,x2:x(p.fecha)+5,y1:y(bot),y2:y(bot),stroke:"var(--silt)","stroke-width":2})); }
-      svg.appendChild(svgEl("circle",{cx:x(p.fecha),cy:y(p.central),r:4.5,fill:"var(--surface)",stroke:"var(--silt)","stroke-width":2}));
-      svg.appendChild(svgEl("text",{x:x(p.fecha)-8,y:y(p.central)+4,"text-anchor":"end","font-size":11.5,fill:"var(--silt)","font-weight":600},fmt(p.central))); }); }
-  svg.appendChild(svgEl("circle",{cx:x(last[0]),cy:y(last[1]),r:5,fill:"var(--water)"}));
-  svg.appendChild(svgEl("text",{x:x(last[0])-8,y:y(last[1])-9,"text-anchor":"end","font-size":12,fill:"var(--ink)","font-weight":600},fmt(last[1])+" m"));
-  var c=$("chart"); c.textContent=""; c.appendChild(svg);
-  $("legend").innerHTML='<span><i style="background:var(--water)"></i>Medido</span>'+(fpts.length?'<span><i style="background:var(--silt)"></i>Pronóstico INA (central y rango)</span>':'')+(proj?(dv?'<span><i style="background:var(--muted);opacity:.6"></i>Proyección Vigía (solo '+VIGIA_CORTO+' días: no coincide con el INA) <a':'<span><i style="background:var(--water);opacity:.6"></i>Proyección Vigía y banda de error <a')+' href="#como-proyecta" class="ast" title="Cómo se calcula">*</a></span>':sl==null?'':'<span><i style="background:var(--muted)"></i>Tendencia '+HORIZONTE+' días (estimación propia)</span>');
-  if(proj){ var M=D.modelo.estaciones[String(state.loc.estacion)]; $("chartNote").textContent="La proyección Vigía mira cuánto subió o bajó el río en las últimas dos semanas en "+entradasTxt(M,state.loc.estacion)+" y, con lo que pasó "+(D.modelo.desde?"desde "+D.modelo.desde.slice(0,4):"en los últimos "+(D.modelo.anios||3)+" años")+", estima cómo sigue en este puerto. La banda es el error real del método al probarlo contra el pasado"+(proj[0].sube?", medido en días en que el río venía subiendo como ahora":"")+"."+(dv?" "+porQueDifiere(dv)+" Por eso acá la mostramos apagada y solo "+VIGIA_CORTO+" días: guiate por el INA.":" Cuando el INA publica pronóstico, vale el INA."); }
+  svg.appendChild(svgEl("path",{d:"M"+hp.map(function(p){return p[0].toFixed(1)+","+p[1].toFixed(1);}).join(" L"),fill:"none",stroke:"var(--ink)","stroke-width":2.6,"stroke-linejoin":"round","stroke-linecap":"round"}));
+  fpts.forEach(function(p){ var tp=p.max!=null?p.max:p.central, bt=p.min!=null?p.min:p.central, px=x(p.fecha);
+    if(tp!==bt){ svg.appendChild(svgEl("line",{x1:px,x2:px,y1:y(tp),y2:y(bt),stroke:"var(--silt-line)","stroke-width":2}));
+      [tp,bt].forEach(function(vv){ svg.appendChild(svgEl("line",{x1:px-5,x2:px+5,y1:y(vv),y2:y(vv),stroke:"var(--silt-line)","stroke-width":2})); }); }
+    svg.appendChild(svgEl("circle",{cx:px,cy:y(p.central),r:5,fill:"var(--surface)",stroke:"var(--silt)","stroke-width":2.4}));
+    occ.push([px-7,y(tp)-2,px+7,y(bt)+2]); });
+  svg.appendChild(svgEl("circle",{cx:x(last[0]),cy:y(last[1]),r:5.5,fill:"var(--ink)",stroke:"var(--surface)","stroke-width":2}));
+  // «Hoy x,xx»: se prueba abajo y arriba del punto, a la izquierda, y se usa el primer lugar libre
+  var hoyT="Hoy "+fmt(last[1]), tw=hoyT.length*7.1, hx=x(last[0]), hy=y(last[1]);
+  var libre=function(bx0,by0,bx1,by1){
+    for(var k=1;k<hp.length;k++){ var a=hp[k-1], b=hp[k]; if(b[0]<bx0||a[0]>bx1) continue;
+      for(var f=0;f<=1;f+=0.1){ var px=a[0]+(b[0]-a[0])*f, py=a[1]+(b[1]-a[1])*f; if(px>=bx0-2&&px<=bx1+2&&py>=by0-3&&py<=by1+3) return false; } }
+    for(var o=0;o<occ.length;o++){ var q=occ[o]; if(q[0]<bx1&&q[2]>bx0&&q[1]<by1&&q[3]>by0) return false; }
+    return bx0>=L&&by0>=T&&by1<=H-B; };
+  var cands=[[hx-8,hy+22,"end"],[hx-8,hy-12,"end"],[hx-14,hy+36,"end"],[hx-14,hy-26,"end"]], ch=cands[0];
+  for(var k2=0;k2<cands.length;k2++){ var cc=cands[k2]; if(libre(cc[0]-tw,cc[1]-12,cc[0],cc[1]+3)){ ch=cc; break; } }
+  svg.appendChild(svgEl("text",{x:ch[0],y:ch[1],"text-anchor":ch[2],"font-size":12,"font-weight":600,fill:"var(--ink)","font-family":F},hoyT));
+  // columna derecha: separar etiquetas al menos 14 px
+  gut.sort(function(a,b){return a.y-b.y;});
+  for(var g=1;g<gut.length;g++){ if(gut[g].y-gut[g-1].y<14) gut[g].y=gut[g-1].y+14; }
+  for(var g2=gut.length-2;g2>=0;g2--){ if(gut[g2].y>H-B-2-14*(gut.length-1-g2)) gut[g2].y=Math.min(gut[g2].y,gut[g2+1].y-14); }
+  gut.forEach(function(m){ svg.appendChild(svgEl("text",{x:W-R+6,y:(m.y+4).toFixed(1),"font-size":m.big?12:11,"font-weight":m.w,fill:m.c,"font-family":F},m.t)); });
+  c.textContent=""; c.appendChild(svg);
+  $("legend").innerHTML='<span><i style="background:var(--ink)"></i>Medido</span>'+(proj?'<span><i class="banda"'+(dv?' style="opacity:.5"':'')+'></i>Proyección Vigía'+(dv?' (solo '+VIGIA_CORTO+' días)':' y su margen')+' <a href="#como-proyecta" class="ast" title="Cómo se calcula">*</a></span>':sl==null?'':'<span><i style="background:var(--muted)"></i>Tendencia '+HORIZONTE+' días (estimación propia)</span>')+(fpts.length?'<span><i class="ina"></i>Pronóstico INA (central y rango)</span>':'');
+  if(proj){ $("chartNote").textContent="La banda es el error real del método al probarlo contra el pasado"+(proj[0].sube?", medido en días en que el río venía subiendo como ahora":"")+"."+(dv?" Esta semana no coincide con el INA: se muestra apagada y solo "+VIGIA_CORTO+" días.":" Cuando el INA publica pronóstico, vale el INA."); }
   else if(sl==null){ $("chartNote").textContent="En el Delta inferior y el Río de la Plata cada punto es la altura más alta registrada ese día. Acá manda la marea y el viento (sudestada), así que no se dibuja tendencia: para lo que viene, seguí los avisos del INA y del Servicio de Hidrografía Naval."; }
   else { $("chartNote").textContent="La tendencia prolonga el ritmo de la última semana; sirve para orientarse, no reemplaza al pronóstico del INA."; }
 }
@@ -595,6 +672,28 @@ function renderVecinos(){
   $("vecinosNota").textContent="Cada cuadrado reúne al menos "+(vecinosData.minimo||3)+" aportes de celulares distintos en una zona de unos "+(vecinosData.celda_m||250)+" m, y muestra lo que más se repitió. Tocá un cuadrado para ver con qué altura del río pasó. Nunca se muestra una casa.";
 }
 
+/* ---------- pestañas ---------- */
+var TABS=["inicio","grafico","cuenca","noticias"], tabActual="inicio";
+function showTab(id,quiet){
+  if(TABS.indexOf(id)<0) id="inicio";
+  tabActual=id;
+  TABS.forEach(function(t){ var b=$("tab-"+t), p=$("p-"+t), on=t===id; b.setAttribute("aria-selected",on?"true":"false"); b.tabIndex=on?0:-1; p.hidden=!on; });
+  document.querySelector(".wrap").classList.toggle("en-tab",id!=="inicio");
+  if(id==="grafico" && CHART_ARGS) drawChart.apply(null,CHART_ARGS);
+  setTimeout(function(){ if(vecinosMap) vecinosMap.invalidateSize(); if(map) map.invalidateSize(); },60);
+  if(!quiet) window.scrollTo(0,0);
+}
+function bindTabs(){
+  TABS.forEach(function(t,i){ var b=$("tab-"+t);
+    b.addEventListener("click",function(){ showTab(t); });
+    b.addEventListener("keydown",function(ev){ var j=ev.key==="ArrowRight"?i+1:ev.key==="ArrowLeft"?i-1:null; if(j==null) return; ev.preventDefault(); j=(j+TABS.length)%TABS.length; showTab(TABS[j]); $("tab-"+TABS[j]).focus(); }); });
+  Array.prototype.forEach.call(document.querySelectorAll("[data-goto]"),function(el){ el.addEventListener("click",function(){ showTab(el.getAttribute("data-goto")); }); });
+  // enlaces dentro de la página (#...): se resuelven acá, sin recargar
+  document.addEventListener("click",function(ev){ var a=ev.target.closest&&ev.target.closest('a[href^="#"]'); if(!a) return; var el=document.getElementById(a.getAttribute("href").slice(1)); if(!el) return; ev.preventDefault();
+    var pan=el.closest&&el.closest("[role=tabpanel]"); if(pan&&pan.hidden) showTab(pan.id.slice(2),true); el.scrollIntoView({behavior:"smooth",block:"start"}); });
+  var rz=null; window.addEventListener("resize",function(){ clearTimeout(rz); rz=setTimeout(function(){ if(tabActual==="grafico"&&CHART_ARGS) drawChart.apply(null,CHART_ARGS); },200); });
+}
+
 /* ---------- eventos ---------- */
 function bind(){
   $("btnGps").addEventListener("click",gps);
@@ -611,7 +710,7 @@ function bind(){
       var n=document.createElement("b"); n.textContent=zoneLabel(z); b.appendChild(n); var r=document.createElement("span"); r.textContent=z.ref; b.appendChild(r);
       b.addEventListener("click",function(){ commitZone(z,p.lat,p.lng,p.origen); }); box.appendChild(b); });
   });
-  $("cambiarUbic").addEventListener("click",function(){ $("ubicBody").hidden=false; $("confirmBox").hidden=true; $("ubic").scrollIntoView({behavior:"smooth",block:"start"}); });
+  $("cambiarUbic").addEventListener("click",function(){ showTab("inicio",true); $("ubicBody").hidden=false; $("confirmBox").hidden=true; $("ubic").scrollIntoView({behavior:"smooth",block:"start"}); });
   $("repoLink").href=REPO;
   var deferred=null;
   window.addEventListener("beforeinstallprompt",function(ev){ ev.preventDefault(); deferred=ev; $("instalar").hidden=false; });
@@ -620,7 +719,7 @@ function bind(){
 }
 
 load().then(function(){
-  bind(); buildCityList();
+  bind(); bindTabs(); buildCityList();
   // link con zona: #colastine-norte-setubal o #ciudad-34
   var h=(location.hash||"").replace(/^#/,"").toLowerCase();
   if(h){ var z=null; D.zonas.features.forEach(function(f){ if(f.properties.id===h) z=f.properties; });
