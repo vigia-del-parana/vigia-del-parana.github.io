@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T20:05:00-03:00",
+  "actualizado": "2026-12-21T20:12:00-03:00",
   "resumen": "Lunes 21 de diciembre: el Paraná sigue muy alto y en ascenso lento en el tramo correntino. En Corrientes capital marca 7,99 m (evacuación: 7,00 m), Itatí superó con 8,95 m la marca de 1998 y Paso de la Patria, con el río en 8,58 m, advierte que puede quedar aislada. Itaipú y Yacyretá siguen vertiendo (último parte de la EBY: 18/12). En Santa Fe el puerto marca 5,30 m, justo en el nivel de alerta, con 330 personas asistidas en Alto Verde y Colastiné Sur; el INA actualiza su pronóstico mañana, martes 22.",
   "represas": [
     {
@@ -43,7 +43,7 @@
           "max": 8.7
         }
       ],
-      "nota": "Tabla oficial del INA del 18/12 (tendencias en valores medios diarios al 22 y 29/12); central con rango mínimo-máximo. Lectura del 20/12: Corrientes 7,95 m (alerta 6,50 m, evacuación 7,00 m). Pendiente la actualización del INA del martes 22/12."
+      "nota": "Tabla oficial del INA del 18/12 (tendencias en valores medios diarios al 22 y 29/12); central con rango mínimo-máximo. Lectura del 21/12: Corrientes 7,99 m (alerta 6,50 m, evacuación 7,00 m). Pendiente la actualización del INA del martes 22/12."
     },
     "20": {
       "emitido": "2026-12-18",
@@ -62,7 +62,7 @@
           "max": 8.7
         }
       ],
-      "nota": "Tabla oficial del INA del 18/12 (tendencias en valores medios diarios al 22 y 29/12); central con rango mínimo-máximo. Lectura del 20/12: Barranqueras 7,70 m (alerta 6,00 m, evacuación 6,50 m). Pendiente la actualización del INA del martes 22/12."
+      "nota": "Tabla oficial del INA del 18/12 (tendencias en valores medios diarios al 22 y 29/12); central con rango mínimo-máximo. Lectura del 21/12: Barranqueras 7,78 m (alerta 6,00 m, evacuación 6,50 m). Pendiente la actualización del INA del martes 22/12."
     },
     "23": {
       "emitido": "2026-12-18",
@@ -81,7 +81,7 @@
           "max": 6.65
         }
       ],
-      "nota": "Tabla oficial del INA del 18/12 (tendencias en valores medios diarios al 22 y 29/12); central con rango mínimo-máximo. Lectura del 20/12: Goya 5,65 m (alerta 5,20 m, evacuación 5,70 m). Pendiente la actualización del INA del martes 22/12."
+      "nota": "Tabla oficial del INA del 18/12 (tendencias en valores medios diarios al 22 y 29/12); central con rango mínimo-máximo. Lectura del 21/12: Goya 5,68 m (alerta 5,20 m, evacuación 5,70 m). Pendiente la actualización del INA del martes 22/12."
     },
     "24": {
       "emitido": "2026-12-18",
@@ -100,7 +100,7 @@
           "max": 6.35
         }
       ],
-      "nota": "Tabla oficial del INA del 18/12 (tendencias en valores medios diarios al 22 y 29/12); central con rango mínimo-máximo. Lectura del 20/12: Reconquista 5,34 m (alerta 5,10 m, evacuación 5,30 m). Pendiente la actualización del INA del martes 22/12."
+      "nota": "Tabla oficial del INA del 18/12 (tendencias en valores medios diarios al 22 y 29/12); central con rango mínimo-máximo. Lectura del 21/12: Reconquista 5,36 m (alerta 5,10 m, evacuación 5,30 m). Pendiente la actualización del INA del martes 22/12."
     },
     "26": {
       "emitido": "2026-12-18",
@@ -119,7 +119,7 @@
           "max": 6.8
         }
       ],
-      "nota": "Tabla oficial del INA del 18/12 (tendencias en valores medios diarios al 22 y 29/12); central con rango mínimo-máximo. Lectura del 20/12: La Paz 5,95 m (alerta 5,80 m, evacuación 6,15 m). Pendiente la actualización del INA del martes 22/12."
+      "nota": "Tabla oficial del INA del 18/12 (tendencias en valores medios diarios al 22 y 29/12); central con rango mínimo-máximo. Lectura del 21/12: La Paz 6,00 m (alerta 5,80 m, evacuación 6,15 m). Pendiente la actualización del INA del martes 22/12."
     },
     "29": {
       "emitido": "2026-12-18",
@@ -138,7 +138,7 @@
           "max": 5.8
         }
       ],
-      "nota": "Tabla oficial del INA del 18/12 (tendencias en valores medios diarios al 22 y 29/12); central con rango mínimo-máximo. Lectura del 20/12: Paraná 5,17 m (alerta 4,70 m, evacuación 5,00 m). Pendiente la actualización del INA del martes 22/12."
+      "nota": "Tabla oficial del INA del 18/12 (tendencias en valores medios diarios al 22 y 29/12); central con rango mínimo-máximo. Lectura del 21/12: Paraná 5,20 m (alerta 4,70 m, evacuación 5,00 m). Pendiente la actualización del INA del martes 22/12."
     },
     "30": {
       "emitido": "2026-12-18",
@@ -157,7 +157,7 @@
           "max": 5.9
         }
       ],
-      "nota": "Tabla oficial del INA del 18/12 (tendencias en valores medios diarios al 22 y 29/12); central con rango mínimo-máximo. Lectura del 20/12: Santa Fe 5,28 m en la lectura diaria (5,30 m a las 18 según Prefectura) (alerta 5,30 m, evacuación 5,70 m). Pendiente la actualización del INA del martes 22/12."
+      "nota": "Tabla oficial del INA del 18/12 (tendencias en valores medios diarios al 22 y 29/12); central con rango mínimo-máximo. Lectura del 21/12: Santa Fe 5,30 m (alerta 5,30 m, evacuación 5,70 m). Pendiente la actualización del INA del martes 22/12."
     },
     "34": {
       "emitido": "2026-12-18",
@@ -176,7 +176,7 @@
           "max": 5.4
         }
       ],
-      "nota": "Tabla oficial del INA del 18/12 (tendencias en valores medios diarios al 22 y 29/12); central con rango mínimo-máximo. Lectura del 20/12: Rosario 4,88 m (alerta 5,00 m, evacuación 5,25 m). Pendiente la actualización del INA del martes 22/12."
+      "nota": "Tabla oficial del INA del 18/12 (tendencias en valores medios diarios al 22 y 29/12); central con rango mínimo-máximo. Lectura del 21/12: Rosario 4,87 m (alerta 5,00 m, evacuación 5,25 m). Pendiente la actualización del INA del martes 22/12."
     }
   },
   "noticias": [
