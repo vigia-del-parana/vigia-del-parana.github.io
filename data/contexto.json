@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-20T19:58:00-03:00",
-  "resumen": "Domingo 20 de diciembre: el Paraná sigue en ascenso en Corrientes y Chaco (Corrientes 7,95 m y Barranqueras 7,70 m, ambos sobre su cota de evacuación; en Paso de la Patria prevén evacuar unas 200 familias) y Reconquista volvió a la etapa de evacuación con 5,32 m. Itaipú sigue vertiendo y Yacyretá erogaba unos 25.400 m³/s según el último parte de la EBY (18/12), sin novedades posteriores. En Santa Fe el puerto llegó a 5,30 m a las 18 según Prefectura, o sea al nivel de alerta, con 330 asistidos en Alto Verde y Colastiné Sur; el INA ve entre 5,3 y 5,9 m el 29/12 y actualiza su pronóstico el martes 22.",
+  "actualizado": "2026-12-21T07:48:34-03:00",
+  "resumen": "Lunes 21 de diciembre: el Paraná sigue muy alto y en ascenso en el norte. En Corrientes capital llegó a 8 m según la prensa local, por primera vez desde 1998, Itatí marcó un máximo histórico el domingo y en Paso de la Patria hay cientos de evacuados. Itaipú sigue vertiendo y Yacyretá erogaba unos 25.400 m³/s según el último parte de la EBY (18/12). En Santa Fe el puerto tocó ayer los 5,30 m, el nivel de alerta, y había unas 330 personas asistidas; el INA prevé una suba lenta y actualiza su pronóstico mañana, martes 22.",
   "represas": [
     {
       "nombre": "Itaipú",
@@ -181,6 +181,27 @@
   },
   "noticias": [
     {
+      "titulo": "El Paraná llegó a 8 metros en Corrientes, por primera vez desde 1998",
+      "fuente": "Diario Época",
+      "fecha": "2026-12-21",
+      "url": "https://www.diarioepoca.com/1398133-el-parana-llego-a-8-metros-y-preven-un-desborde-en-la-costanera",
+      "resumen": "La capital habilitó dos escuelas como centros de evacuados y trabaja en la costanera ante un posible desborde. El INA prevé un máximo cerca de 8,70 m a fin de mes y no descarta 9 m a comienzos de enero."
+    },
+    {
+      "titulo": "Cientos de vecinos fuera de sus casas en Paso de la Patria, Itatí y San Luis del Palmar",
+      "fuente": "República de Corrientes",
+      "fecha": "2026-12-21",
+      "url": "https://www.republicadecorrientes.com/77469-situacion-critica-en-el-paso-la-creciente-obligo-a-reubicar-al-50-de-la-poblacion",
+      "resumen": "En Paso de la Patria se movilizaron 424 personas, cerca de la mitad de la población según el comité de emergencia; hay 369 en Itatí y 581 en San Luis del Palmar. El río sube más lento, pero la situación podría durar meses."
+    },
+    {
+      "titulo": "Miles de evacuados en el norte: el panorama de Chaco, Corrientes y Formosa",
+      "fuente": "Política Argentina",
+      "fecha": "2026-12-21",
+      "url": "https://www.politicargentina.com/notas/202612/77793-el-nino-golpea-al-norte-argentino-inundaciones-y-miles-de-evacuados.html",
+      "resumen": "El gobierno chaqueño informó 1.956 evacuados y en Formosa el río Paraguay está en 8,55 m, por encima de su cota de evacuación. Un estudio advierte que los efectos de El Niño podrían llegar hasta el otoño de 2027."
+    },
+    {
       "titulo": "El Paraná volvió al nivel de alerta en Santa Fe tras dos semanas por debajo de 5,30 m",
       "fuente": "Uno Santa Fe",
       "fecha": "2026-12-20",
@@ -195,47 +216,27 @@
       "resumen": "Rosario marcaba 4,86 m y el INA proyecta un nuevo ascenso en 10 a 15 días, con un máximo cerca de 5,35 m hacia el 10 de enero. La cota de alerta es 5 m y la de evacuación, 5,25 m."
     },
     {
-      "titulo": "Pidieron autoevacuaciones en Paso de la Patria ante una suba fuerte del Paraná para Navidad",
-      "fuente": "Infobae",
-      "fecha": "2026-12-20",
-      "url": "https://www.infobae.com/sociedad/2026/12/20/advirtieron-por-una-fuerte-suba-del-rio-parana-para-navidad-y-pidieron-autoevacuaciones-en-paso-de-la-patria/",
-      "resumen": "El río está en torno a 8,4 m y se espera cerca de 8,6 m para Navidad. Prefectura asistió a 20 familias aisladas y el intendente pidió salir antes de que llegue el agua, porque no puede garantizar que las defensas aguanten."
-    },
-    {
       "titulo": "Puerto Reconquista volvió a la etapa de evacuación y se espera más de 6 m a fin de año",
       "fuente": "ReconquistaHOY",
       "fecha": "2026-12-20",
       "url": "https://www.reconquistahoy.com/94769-puerto-reconquista-reingreso-este-domingo-a-la-etapa-de-evacuacion-y-pronostican-que-a-fin-de-ano-estara-arriba-de-los-6-metros",
       "resumen": "El muelle marcó 5,32 m al empezar el domingo, sobre la cota de evacuación. El INA estima unos 6,15 m para el 29/12, algo menos que la estimación anterior de 6,30 m."
-    },
-    {
-      "titulo": "El Paraná no da tregua: 1.552 evacuados y autoevacuados en Corrientes",
-      "fuente": "El Litoral (Corrientes)",
-      "fecha": "2026-12-19",
-      "url": "https://www.ellitoral.com.ar/sociedad/2026-12-19-15-56-0-el-rio-parana-no-da-tregua-hay-1-552-evacuadas-por-la-crecida-en-corrientes",
-      "resumen": "La capital correntina está en 7,83 m, Itatí en 8,80 m y Paso de la Patria en 8,35 m, todos por encima de su cota de evacuación. En Paso de la Patria hay calles cortadas y viviendas anegadas."
-    },
-    {
-      "titulo": "La crecida seguirá en ascenso en Chaco y Corrientes en las próximas semanas",
-      "fuente": "DataChaco",
-      "fecha": "2026-12-19",
-      "url": "https://www.datachaco.com/656097-la-crecida-seguira-en-ascenso-en-chaco-y-corrientes-que-se-espera-para-las-proximas-semanas",
-      "resumen": "Barranqueras registró 7,53 m según el reporte provincial y el INA anticipa que el río podría igualar los niveles de octubre en unos 15 días. Hubo lluvias de hasta 84 mm en el interior chaqueño."
     }
   ],
   "fuentes_consultadas": [
+    "https://www.ina.gob.ar/alerta/ (21/12: último pronóstico publicado, 18/12; el próximo se publica el 22/12)",
+    "https://alerta.ina.gob.ar/a5/diario/reporte_diario (reporte del 18/12)",
+    "https://eby.gov.py/noticias (21/12: último Resumen Ejecutivo publicado, N° 6176 del 18/12)",
     "https://www.ina.gob.ar/archivos/alerta/TabProno20261218.pdf (18/12: tabla vigente; el INA no publicó una nueva al 20/12, próxima el martes 22/12)",
-    "https://eby.gov.py/noticias (último Resumen Ejecutivo disponible: N° 6176, 18/12)",
     "https://www.eby.gov.py/cota-82-34-msnm-resumen-ejecutivo-n-6176-18-12-2026/ (EBY 18/12)",
     "https://www.noticiasdelacalle.com.ar/noticias/2026/12/16/214075-itaipu-aumenta-la-descarga-de-agua-por-el-vertedero-ante-las-intensas-lluvias-y-la-crecida-del-parana (Itaipú 16/12)",
     "https://www.abc.com.py/este/2026/12/19/asistencia-de-itaipu-llega-a-ciudad-del-este-pero-no-alcanza-a-los-evacuados-de-presidente-franco/ (19/12)",
     "https://www.unosantafe.com.ar/santa-fe/crecida-santa-fe-luego-dos-semanas-abajo-530-metros-el-rio-parana-volvio-alcanzar-el-nivel-alerta-n10298666.html (20/12)",
     "https://www.cadena3.com/noticia/sociedad/el-parana-seguira-creciendo-y-podria-superar-el-nivel-de-evacuacion-en-rosario-en-enero_623379 (20/12)",
-    "https://eltribuno.com/nacionales/2026-12-20-12-14-0-impactante-crecida-del-rio-parana-en-corrientes-preven-evacuar-a-unas-200-familias-en-paso-de-la-patria (20/12)",
     "https://www.reconquistahoy.com/94769-puerto-reconquista-reingreso-este-domingo-a-la-etapa-de-evacuacion-y-pronostican-que-a-fin-de-ano-estara-arriba-de-los-6-metros (20/12)",
-    "https://www.infobae.com/sociedad/2026/12/20/advirtieron-por-una-fuerte-suba-del-rio-parana-para-navidad-y-pidieron-autoevacuaciones-en-paso-de-la-patria/ (20/12)",
-    "https://www.ellitoral.com.ar/sociedad/2026-12-19-15-56-0-el-rio-parana-no-da-tregua-hay-1-552-evacuadas-por-la-crecida-en-corrientes (19/12)",
-    "https://www.datachaco.com/656097-la-crecida-seguira-en-ascenso-en-chaco-y-corrientes-que-se-espera-para-las-proximas-semanas (19/12)",
-    "data/alturas.json (escalas INA/Prefectura al 20/12)"
+    "data/alturas.json (escalas INA/Prefectura al 20/12)",
+    "https://www.diarioepoca.com/1398133-el-parana-llego-a-8-metros-y-preven-un-desborde-en-la-costanera (21/12)",
+    "https://www.republicadecorrientes.com/77469-situacion-critica-en-el-paso-la-creciente-obligo-a-reubicar-al-50-de-la-poblacion (21/12)",
+    "https://www.politicargentina.com/notas/202612/77793-el-nino-golpea-al-norte-argentino-inundaciones-y-miles-de-evacuados.html (21/12)"
   ]
 }
