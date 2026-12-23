@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-23T08:05:00-03:00",
-  "resumen": "Miércoles 23 de diciembre: el Paraná sigue en ascenso en toda la cuenca argentina; el INA proyecta que Corrientes y Barranqueras lleguen a unos 8,3 m hacia el 29/12, muy por encima de sus cotas de evacuación, y hay más de 2.250 evacuados en Chaco, cerca de 2.000 familias en Clorinda y 642 afectados en Itatí. Yacyretá sigue vertiendo por el principal y Aña Cuá con un ingreso cercano a 39.000 m³/s e Itaipú mantiene el vertedero abierto; no hay cifras nuevas de ninguna de las dos desde ayer. En Santa Fe el puerto marca unos 5,44 m (alerta 5,30 m, evacuación 5,70 m): subió unos 13 cm en un día, hay 331 asistidos en Alto Verde y Colastiné Sur, y el INA prevé 5,63 m el 29/12 y 6,01 m el 5/01. Reconquista llegó a 5,57 m, ya sobre su cota de evacuación.",
+  "actualizado": "2026-12-23T19:55:00-03:00",
+  "resumen": "Miércoles 23 de diciembre: el Paraná sigue subiendo en toda la cuenca argentina; Corrientes marca unos 8,1 m, Goya 5,91 m y Reconquista 5,64 m, los tres por encima de sus cotas de evacuación, y Paraná (5,35 m) y La Paz (6,07 m) siguen en alerta o evacuación. Corrientes suma 2.660 evacuados y autoevacuados, Chaco más de 2.250 y Paso de la Patria prepara un camino alternativo; Yacyretá sigue vertiendo por el principal y Aña Cuá e Itaipú mantiene el vertedero abierto, sin cifras nuevas desde ayer. En Santa Fe el puerto llegó a 5,44 m (alerta 5,30 m, evacuación 5,70 m), subió 13 cm en un día, hay 331 personas asistidas en Alto Verde y Colastiné Sur, y el INA prevé 5,63 m el 29/12 y 6,01 m el 5/01.",
   "represas": [
     {
       "nombre": "Itaipú",
@@ -43,7 +43,7 @@
           "max": 8.4
         }
       ],
-      "nota": "Tabla oficial del INA del 22/12 (tendencias en valores medios diarios al 29/12 y al 05/01); central con rango mínimo-máximo. Nivel de hoy según la tabla: Corrientes 8,08 m (alerta 6,50 m, evacuación 7,00 m). El INA vuelve a actualizar el jueves 24/12."
+      "nota": "Tabla oficial del INA del 22/12 (tendencias en valores medios diarios al 29/12 y al 05/01); central con rango mínimo-máximo. Nivel el 22/12 según la tabla: Corrientes 8,08 m (alerta 6,50 m, evacuación 7,00 m). Hoy no hubo tabla nueva: pendiente la actualización del INA del jueves 24/12."
     },
     "20": {
       "emitido": "2026-12-22",
@@ -62,7 +62,7 @@
           "max": 8.4
         }
       ],
-      "nota": "Tabla oficial del INA del 22/12 (tendencias en valores medios diarios al 29/12 y al 05/01); central con rango mínimo-máximo. Nivel de hoy según la tabla: Barranqueras 7,85 m (alerta 6,00 m, evacuación 6,50 m). El INA vuelve a actualizar el jueves 24/12."
+      "nota": "Tabla oficial del INA del 22/12 (tendencias en valores medios diarios al 29/12 y al 05/01); central con rango mínimo-máximo. Nivel el 22/12 según la tabla: Barranqueras 7,85 m (alerta 6,00 m, evacuación 6,50 m). Hoy no hubo tabla nueva: pendiente la actualización del INA del jueves 24/12."
     },
     "23": {
       "emitido": "2026-12-22",
@@ -81,7 +81,7 @@
           "max": 6.5
         }
       ],
-      "nota": "Tabla oficial del INA del 22/12 (tendencias en valores medios diarios al 29/12 y al 05/01); central con rango mínimo-máximo. Nivel de hoy según la tabla: Goya 5,74 m (alerta 5,20 m, evacuación 5,70 m). El INA vuelve a actualizar el jueves 24/12."
+      "nota": "Tabla oficial del INA del 22/12 (tendencias en valores medios diarios al 29/12 y al 05/01); central con rango mínimo-máximo. Nivel el 22/12 según la tabla: Goya 5,74 m (alerta 5,20 m, evacuación 5,70 m). Hoy no hubo tabla nueva: pendiente la actualización del INA del jueves 24/12."
     },
     "24": {
       "emitido": "2026-12-22",
@@ -100,7 +100,7 @@
           "max": 6.4
         }
       ],
-      "nota": "Tabla oficial del INA del 22/12 (tendencias en valores medios diarios al 29/12 y al 05/01); central con rango mínimo-máximo. Nivel de hoy según la tabla: Reconquista 5,45 m (alerta 5,10 m, evacuación 5,30 m). El INA vuelve a actualizar el jueves 24/12."
+      "nota": "Tabla oficial del INA del 22/12 (tendencias en valores medios diarios al 29/12 y al 05/01); central con rango mínimo-máximo. Nivel el 22/12 según la tabla: Reconquista 5,45 m (alerta 5,10 m, evacuación 5,30 m). Hoy no hubo tabla nueva: pendiente la actualización del INA del jueves 24/12."
     },
     "26": {
       "emitido": "2026-12-22",
@@ -119,7 +119,7 @@
           "max": 6.7
         }
       ],
-      "nota": "Tabla oficial del INA del 22/12 (tendencias en valores medios diarios al 29/12 y al 05/01); central con rango mínimo-máximo. Nivel de hoy según la tabla: La Paz 6,00 m (alerta 5,80 m, evacuación 6,150 m). El INA vuelve a actualizar el jueves 24/12."
+      "nota": "Tabla oficial del INA del 22/12 (tendencias en valores medios diarios al 29/12 y al 05/01); central con rango mínimo-máximo. Nivel el 22/12 según la tabla: La Paz 6,00 m (alerta 5,80 m, evacuación 6,150 m). Hoy no hubo tabla nueva: pendiente la actualización del INA del jueves 24/12."
     },
     "29": {
       "emitido": "2026-12-22",
@@ -138,7 +138,7 @@
           "max": 6.2
         }
       ],
-      "nota": "Tabla oficial del INA del 22/12 (tendencias en valores medios diarios al 29/12 y al 05/01); central con rango mínimo-máximo. Nivel de hoy según la tabla: Paraná 5,27 m (alerta 4,70 m, evacuación 5,00 m). El INA vuelve a actualizar el jueves 24/12."
+      "nota": "Tabla oficial del INA del 22/12 (tendencias en valores medios diarios al 29/12 y al 05/01); central con rango mínimo-máximo. Nivel el 22/12 según la tabla: Paraná 5,27 m (alerta 4,70 m, evacuación 5,00 m). Hoy no hubo tabla nueva: pendiente la actualización del INA del jueves 24/12."
     },
     "30": {
       "emitido": "2026-12-22",
@@ -157,7 +157,7 @@
           "max": 6.2
         }
       ],
-      "nota": "Tabla oficial del INA del 22/12 (tendencias en valores medios diarios al 29/12 y al 05/01); central con rango mínimo-máximo. Nivel de hoy según la tabla: Santa Fe 5,31 m (alerta 5,30 m, evacuación 5,70 m). El INA vuelve a actualizar el jueves 24/12."
+      "nota": "Tabla oficial del INA del 22/12 (tendencias en valores medios diarios al 29/12 y al 05/01); central con rango mínimo-máximo. Nivel el 22/12 según la tabla: Santa Fe 5,31 m (alerta 5,30 m, evacuación 5,70 m). Hoy no hubo tabla nueva: pendiente la actualización del INA del jueves 24/12."
     },
     "34": {
       "emitido": "2026-12-22",
@@ -176,7 +176,7 @@
           "max": 5.4
         }
       ],
-      "nota": "Tabla oficial del INA del 22/12 (tendencias en valores medios diarios al 29/12 y al 05/01); central con rango mínimo-máximo. Nivel de hoy según la tabla: Rosario 4,89 m (alerta 5,00 m, evacuación 5,30 m). El INA vuelve a actualizar el jueves 24/12."
+      "nota": "Tabla oficial del INA del 22/12 (tendencias en valores medios diarios al 29/12 y al 05/01); central con rango mínimo-máximo. Nivel el 22/12 según la tabla: Rosario 4,89 m (alerta 5,00 m, evacuación 5,30 m). Hoy no hubo tabla nueva: pendiente la actualización del INA del jueves 24/12."
     }
   },
   "noticias": [
@@ -202,18 +202,18 @@
       "resumen": "Chaco suma 2.253 evacuados y en Clorinda hay más de 2.000 familias fuera de sus casas. En Itatí hay 642 afectados y en Misiones se suspendieron cruces con Paraguay."
     },
     {
+      "titulo": "Corrientes: 2.660 evacuados y Paso de la Patria prepara una salida alternativa",
+      "fuente": "NEA Hoy",
+      "fecha": "2026-12-23",
+      "url": "https://neahoy.com/2026/12/23/crecida-del-rio-parana-en-corrientes-hay-2-660-evacuados-y-paso-de-la-patria-prepara-una-salida-alternativa/",
+      "resumen": "Defensa Civil provincial cuenta 2.660 personas evacuadas o autoevacuadas y el río todavía no llegó a su pico. En Paso de la Patria unas 670 familias dejaron sus casas y el municipio arma un camino por la Ruta 98 por si el arroyo Guajó aísla el pueblo."
+    },
+    {
       "titulo": "Chaco: ya son más de 2.250 los evacuados y autoevacuados por la crecida",
       "fuente": "NEA Hoy",
       "fecha": "2026-12-22",
       "url": "https://neahoy.com/2026/12/22/la-crecida-del-parana-y-el-paraguay-agrava-la-emergencia-en-chaco-mas-de-2-200-personas-dejaron-sus-hogares/",
       "resumen": "El parte provincial suma 243 personas más que el lunes. Puerto Vilelas, Isla del Cerrito y Las Palmas (en alerta roja) concentran los casos, y el acceso a Antequeras quedó bajo el agua."
-    },
-    {
-      "titulo": "Itatí: 436 afectados y entre 60 y 70 familias aisladas por el agua",
-      "fuente": "El Tribuno",
-      "fecha": "2026-12-22",
-      "url": "https://www.eltribuno.com/nacionales/2026-12-22-12-5-0-crecida-del-rio-parana-mas-de-430-afectados-y-decenas-de-familias-aisladas-en-corrientes",
-      "resumen": "Según el intendente, la crecida alcanza a cerca del 10% de la población y cortó los accesos por tierra. Se espera un nuevo ascenso entre el 23 y el 29 de diciembre, y se asiste con lanchas municipales, la Armada y Gendarmería."
     },
     {
       "titulo": "Yacyretá explicó por qué opera los vertederos y habilitó un paso alternativo a Clorinda",
@@ -224,6 +224,7 @@
     }
   ],
   "fuentes_consultadas": [
+    "https://www.ina.gob.ar/alerta/ (sigue vigente el pronóstico del 22/12; Cuadro hidrométrico del 23/12)",
     "https://www.ina.gob.ar/archivos/alerta/TabProno20261222.pdf (última tabla del INA, 22/12; sin tabla nueva hoy, próxima actualización el jueves 24/12)",
     "https://www.ellitoral.com/servicios/clima/altura_rios (Prefectura, Santa Fe 5,31 m al 22/12)",
     "https://www.abc.com.py/clima/2026/12/21/parana-registra-un-leve-descenso-pero-ayolas-sigue-en-situacion-critica/",
@@ -233,7 +234,8 @@
     "https://reconquistahoy.com/94846-puerto-reconquista-llega-este-miercoles-a-560-metros-ya-desbordo-el-muelle-3-y-sigue-creciendo-te-mostramos-como-estan-los-distintos-sectores",
     "https://infobae.com/sociedad/2026/12/23/el-agua-no-da-tregua-en-el-litoral-las-evacuaciones-siguen-en-aumento-y-las-familias-reclaman-ayuda",
     "https://neahoy.com/2026/12/22/la-crecida-del-parana-y-el-paraguay-agrava-la-emergencia-en-chaco-mas-de-2-200-personas-dejaron-sus-hogares/",
-    "https://www.eltribuno.com/nacionales/2026-12-22-12-5-0-crecida-del-rio-parana-mas-de-430-afectados-y-decenas-de-familias-aisladas-en-corrientes",
-    "https://neahoy.com/2026/12/22/yacyreta-explico-la-apertura-de-los-vertederos-y-habilitaron-el-paso-fronterizo-como-alternativa-a-clorinda/"
+    "https://neahoy.com/2026/12/22/yacyreta-explico-la-apertura-de-los-vertederos-y-habilitaron-el-paso-fronterizo-como-alternativa-a-clorinda/",
+    "https://neahoy.com/2026/12/23/crecida-del-rio-parana-en-corrientes-hay-2-660-evacuados-y-paso-de-la-patria-prepara-una-salida-alternativa/",
+    "https://www.eby.gov.py/alerta-hidrologico-n08-diciembre/"
   ]
 }
