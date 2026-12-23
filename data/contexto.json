@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-22T19:50:26-03:00",
-  "resumen": "Martes 22 de diciembre: el INA publicó su tabla nueva y proyecta que el Paraná siga subiendo hasta fin de mes: Corrientes 8,35 m y Barranqueras 8,28 m hacia el 29/12 (evacuación: 7,00 y 6,50 m), con más de 2.200 evacuados en Chaco y 436 afectados en Itatí. Yacyretá sigue vertiendo por el principal y Aña Cuá, con un ingreso cercano a 39.800 m³/s, e Itaipú mantiene la descarga y el río llegó a 120,22 m en Ciudad del Este. En Santa Fe el puerto está sobre el nivel de alerta (5,30 m), con una lectura de 5,40 m hoy y 331 evacuados en Alto Verde y Colastiné Sur; el INA prevé unos 5,63 m el 29/12 (por debajo de la cota de evacuación, 5,70 m) y 6,01 m el 5/01 (por encima).",
+  "actualizado": "2026-12-23T08:05:00-03:00",
+  "resumen": "Miércoles 23 de diciembre: el Paraná sigue en ascenso en toda la cuenca argentina; el INA proyecta que Corrientes y Barranqueras lleguen a unos 8,3 m hacia el 29/12, muy por encima de sus cotas de evacuación, y hay más de 2.250 evacuados en Chaco, cerca de 2.000 familias en Clorinda y 642 afectados en Itatí. Yacyretá sigue vertiendo por el principal y Aña Cuá con un ingreso cercano a 39.000 m³/s e Itaipú mantiene el vertedero abierto; no hay cifras nuevas de ninguna de las dos desde ayer. En Santa Fe el puerto marca unos 5,44 m (alerta 5,30 m, evacuación 5,70 m): subió unos 13 cm en un día, hay 331 asistidos en Alto Verde y Colastiné Sur, y el INA prevé 5,63 m el 29/12 y 6,01 m el 5/01. Reconquista llegó a 5,57 m, ya sobre su cota de evacuación.",
   "represas": [
     {
       "nombre": "Itaipú",
@@ -181,18 +181,25 @@
   },
   "noticias": [
     {
-      "titulo": "Santa Fe: el Paraná sube a 5,40 m y sigue por encima de la alerta",
-      "fuente": "UNO Santa Fe",
-      "fecha": "2026-12-22",
-      "url": "https://www.unosantafe.com.ar/santa-fe/el-parana-llego-los-540-metros-santa-fe-crecio-8-centimetros-seis-horas-n10299031.html",
-      "resumen": "La lectura del puerto creció 8 cm en seis horas y sigue en ascenso. Hay 331 personas asistidas en Alto Verde y Colastiné Sur, y avanza el armado de módulos habitacionales en Colastiné Norte; el Salado está estable en Recreo (2,80 m)."
+      "titulo": "Santa Fe: el Paraná llegó a 5,44 m y quedó a 26 cm de la cota de evacuación",
+      "fuente": "Radio EME",
+      "fecha": "2026-12-23",
+      "url": "https://www.radioeme.com/2026/12/el-parana-sigue-creciendo-en-santa-fe-y-se-encuentra-a-26-centimetros-del-nivel-de-evacuacion/",
+      "resumen": "El puerto de la capital sigue subiendo y podría rondar los 5,70 m hacia fin de año. Hay 331 personas en centros de asistencia y el municipio amplía el alojamiento."
     },
     {
-      "titulo": "Ciudad del Este: el río llegó a 120 metros y suben las familias en albergues",
-      "fuente": "La Nación (Paraguay)",
-      "fecha": "2026-12-22",
-      "url": "https://www.lanacion.com.py/pais/2026/12/22/cde-nivel-del-rio-parana-llego-a-120-metros-y-sube-a-170-las-familias-en-albergues/",
-      "resumen": "El Paraná marcó 120,22 m en el Puente de la Amistad y seguía subiendo. Las familias refugiadas son unas 170, la mayoría en San Rafael y la parroquia San Agustín."
+      "titulo": "Reconquista: el río llegó a 5,57 m, cubrió el muelle 3 y sigue creciendo",
+      "fuente": "ReconquistaHOY",
+      "fecha": "2026-12-23",
+      "url": "https://reconquistahoy.com/94846-puerto-reconquista-llega-este-miercoles-a-560-metros-ya-desbordo-el-muelle-3-y-sigue-creciendo-te-mostramos-como-estan-los-distintos-sectores",
+      "resumen": "Se esperan unos 5,60 m hoy y subas por un par de semanas más. Hay familias evacuadas y autoevacuadas, caminos bajo agua, cortes puntuales de luz y tres bombas trabajando."
+    },
+    {
+      "titulo": "El Litoral: siguen en aumento las evacuaciones y las familias reclaman ayuda",
+      "fuente": "Infobae",
+      "fecha": "2026-12-23",
+      "url": "https://infobae.com/sociedad/2026/12/23/el-agua-no-da-tregua-en-el-litoral-las-evacuaciones-siguen-en-aumento-y-las-familias-reclaman-ayuda",
+      "resumen": "Chaco suma 2.253 evacuados y en Clorinda hay más de 2.000 familias fuera de sus casas. En Itatí hay 642 afectados y en Misiones se suspendieron cruces con Paraguay."
     },
     {
       "titulo": "Chaco: ya son más de 2.250 los evacuados y autoevacuados por la crecida",
@@ -214,27 +221,19 @@
       "fecha": "2026-12-22",
       "url": "https://neahoy.com/2026/12/22/yacyreta-explico-la-apertura-de-los-vertederos-y-habilitaron-el-paso-fronterizo-como-alternativa-a-clorinda/",
       "resumen": "La entidad dijo que la represa es de pasada y no almacena agua, y que primero se abre el vertedero de la central principal. El cruce Ayolas–Ituzaingó funciona para vehículos livianos de 9 a 19 h mientras Clorinda–Falcón sigue cerrado."
-    },
-    {
-      "titulo": "El Litoral, bajo amenaza: Clorinda con más de 2.000 familias evacuadas y Paso de la Patria en 8,36 m",
-      "fuente": "Ámbito",
-      "fecha": "2026-12-22",
-      "url": "https://www.ambito.com/informacion-general/el-litoral-amenaza-el-parana-podria-superar-los-840-metros-y-agravar-las-inundaciones-n6358447",
-      "resumen": "Barranqueras marcaba 7,82 m, por encima de su cota de evacuación, y se esperaban unos 8,40 m a fin de mes. En Itatí hay 642 afectados y Paso de la Patria sigue en ascenso."
     }
   ],
   "fuentes_consultadas": [
-    "https://www.ina.gob.ar/archivos/alerta/TabProno20261222.pdf (tabla de pronóstico del INA del 22/12: de acá salen los 8 pronósticos)",
-    "https://www.ina.gob.ar/alerta/",
-    "https://www.eby.org.ar/informe-hidrologico (alerta N° 8 de la EBY, 21/12)",
-    "https://www.eby.gov.py/cota-82-35-msnm-resumen-ejecutivo-n-6179-21-12-2026/ (EBY 21/12)",
-    "https://www.abc.com.py/este/2026/12/19/asistencia-de-itaipu-llega-a-ciudad-del-este-pero-no-alcanza-a-los-evacuados-de-presidente-franco/ (19/12)",
-    "data/alturas.json (escalas INA/Prefectura al 22/12)",
-    "https://www.unosantafe.com.ar/santa-fe/el-parana-llego-los-540-metros-santa-fe-crecio-8-centimetros-seis-horas-n10299031.html",
-    "https://www.lanacion.com.py/pais/2026/12/22/cde-nivel-del-rio-parana-llego-a-120-metros-y-sube-a-170-las-familias-en-albergues/",
+    "https://www.ina.gob.ar/archivos/alerta/TabProno20261222.pdf (última tabla del INA, 22/12; sin tabla nueva hoy, próxima actualización el jueves 24/12)",
+    "https://www.ellitoral.com/servicios/clima/altura_rios (Prefectura, Santa Fe 5,31 m al 22/12)",
+    "https://www.abc.com.py/clima/2026/12/21/parana-registra-un-leve-descenso-pero-ayolas-sigue-en-situacion-critica/",
+    "https://www.eby.gov.py/cota-82-35-msnm-resumen-ejecutivo-n-6179-21-12-2026/",
+    "https://www.abc.com.py/este/2026/12/19/asistencia-de-itaipu-llega-a-ciudad-del-este-pero-no-alcanza-a-los-evacuados-de-presidente-franco/",
+    "https://www.radioeme.com/2026/12/el-parana-sigue-creciendo-en-santa-fe-y-se-encuentra-a-26-centimetros-del-nivel-de-evacuacion/",
+    "https://reconquistahoy.com/94846-puerto-reconquista-llega-este-miercoles-a-560-metros-ya-desbordo-el-muelle-3-y-sigue-creciendo-te-mostramos-como-estan-los-distintos-sectores",
+    "https://infobae.com/sociedad/2026/12/23/el-agua-no-da-tregua-en-el-litoral-las-evacuaciones-siguen-en-aumento-y-las-familias-reclaman-ayuda",
     "https://neahoy.com/2026/12/22/la-crecida-del-parana-y-el-paraguay-agrava-la-emergencia-en-chaco-mas-de-2-200-personas-dejaron-sus-hogares/",
     "https://www.eltribuno.com/nacionales/2026-12-22-12-5-0-crecida-del-rio-parana-mas-de-430-afectados-y-decenas-de-familias-aisladas-en-corrientes",
-    "https://neahoy.com/2026/12/22/yacyreta-explico-la-apertura-de-los-vertederos-y-habilitaron-el-paso-fronterizo-como-alternativa-a-clorinda/",
-    "https://www.ambito.com/informacion-general/el-litoral-amenaza-el-parana-podria-superar-los-840-metros-y-agravar-las-inundaciones-n6358447"
+    "https://neahoy.com/2026/12/22/yacyreta-explico-la-apertura-de-los-vertederos-y-habilitaron-el-paso-fronterizo-como-alternativa-a-clorinda/"
   ]
 }
