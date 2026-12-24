@@ -693,12 +693,16 @@
     "nombre": "Fuera del terraplén",
     "ref": "Bañado o costa: entre tu casa y el agua no hay terraplén",
     "umbrales": [
+     3.7,
      3.9,
-     4.1,
-     4.3
+     4.1
     ],
-    "vigilar": "Esta zona no tiene terraplén. Como referencia útil: en crecidas anteriores, con el puerto de Santa Fe cerca de 4,50 m, el agua ya llegó a sectores del bañado. Los umbrales de la app para tu zona están pensados con ese dato.",
-    "estacion": 30
+    "vigilar": "Esta zona no tiene terraplén. Como referencia útil: en octubre de 2026, con el puerto de Santa Fe entre 4,05 y 4,16 m, el agua ya entró a casas de la costa junto al terraplén Garello. Los umbrales de la app para tu zona están pensados con ese dato.",
+    "estacion": 30,
+    "fuentes": [
+     "https://www.airedesantafe.com.ar/santa-fe/crecida-del-rio-santa-fe-cuatro-familias-que-estaban-fuera-del-anillo-defensa-se-autoevacuaron-n674321",
+     "https://www.ellitoral.com/area-metropolitana/fenomenoelnino-santafe-ciudad-colastinenorte-inundacion-crecida-autoevacuados-municipalidad-reclamo-asistencia-agua-banos-sanitarios_0_P3paKC4TMR.html"
+    ]
    },
    "geometry": {
     "type": "MultiPolygon",
@@ -1709,11 +1713,11 @@
     "nombre": "Costa del riacho, fuera de la defensa",
     "ref": "La franja entre la defensa de Barranqueras y el riacho: zona del puerto, Club Náutico, La Hormiga y la costa hacia el Paraná.",
     "umbrales": [
+     4.6,
      5.0,
-     5.4,
-     6.0
+     5.4
     ],
-    "vigilar": "Es el sector del Gran Resistencia que queda afuera del anillo de defensa, a la altura del riacho. Referencias documentadas: en octubre de 2026, con el puerto entre 5,30 y 5,40 m, el municipio ya trasladó de forma preventiva a 21 familias (71 personas) de la costa, entre ellas la zona del Club Náutico; en diciembre de 2015, con 7,23 m, hubo que desalojar sectores de Barranqueras. Barranqueras preparó 70 módulos para la asistencia. La app marca Salida en la alerta oficial (6,00 m).",
+    "vigilar": "Es el sector del Gran Resistencia que queda afuera del anillo de defensa, a la altura del riacho. Referencias documentadas: en octubre de 2026, con el puerto entre 5,30 y 5,40 m, el municipio ya trasladó de forma preventiva a 21 familias (71 personas) de la costa, entre ellas la zona del Club Náutico; en diciembre de 2015, con 7,23 m, hubo que desalojar sectores de Barranqueras. Barranqueras preparó 70 módulos para la asistencia. La app marca Salida en 5,40 m, la altura de esos traslados, antes de la alerta oficial (6,00 m).",
     "estacion": 20,
     "estimada": true,
     "fuentes": [
@@ -1854,17 +1858,18 @@
     "nombre": "Barrios costeros",
     "ref": "La franja sobre el río fuera de la defensa costera: Molina Punta, Quinta Ferré, Caridi, Itatí, Seminario, Santa Marta, Galván, Costa Esperanza, La Tosquera y otros barrios ribereños.",
     "umbrales": [
-     6.0,
-     6.5,
-     7.0
+     5.0,
+     5.5,
+     6.0
     ],
-    "vigilar": "Los barrios ribereños de Corrientes son los primeros en recibir el agua. Referencias documentadas: en julio de 2013, con el puerto en 7,19 m, la Municipalidad informó trece barrios costeros afectados (Itatí, Seminario, Quinta Ferré, Sol de Mayo, Virgen de los Dolores, Quilmes, Molina Punta, Costa Esperanza, Santa Marta, Galván, Caridi, Río Paraná y La Tosquera); en diciembre de 2015, justo en 7,00 m, se trasladó a familias de Pujol, Quinta Ferré, Itatí, Molina Punta, Caridi y La Tosquera. Por eso la app marca Salida para esta zona en la evacuación oficial (7,00 m).",
+    "vigilar": "Los barrios ribereños de Corrientes son los primeros en recibir el agua. Referencias documentadas: en octubre de 2026, con el puerto en 6,23 m, ya había 222 personas evacuadas o autoevacuadas en la ciudad; en julio de 2013, con el puerto en 7,19 m, la Municipalidad informó trece barrios costeros afectados (Itatí, Seminario, Quinta Ferré, Sol de Mayo, Virgen de los Dolores, Quilmes, Molina Punta, Costa Esperanza, Santa Marta, Galván, Caridi, Río Paraná y La Tosquera); en diciembre de 2015, justo en 7,00 m, se trasladó a familias de Pujol, Quinta Ferré, Itatí, Molina Punta, Caridi y La Tosquera. Por eso la app marca Salida para esta zona en 6,00 m, antes de la evacuación oficial (7,00 m): la idea es que tengas más tiempo.",
     "estacion": 19,
     "estimada": true,
     "fuentes": [
      "https://www.lanueva.com/nota/2013-7-2-11-44-0-corrientes-la-crecida-del-rio-parana-afecta-a-10-barrios-de-la-ciudad",
      "https://www.lanacion.com.ar/sociedad/la-crecida-del-rio-parana-no-da-tregua-nid1597465/",
-     "https://www.diariodecuyo.com.ar/noticias/una-crecida-en-el-rio-parana-obligo-a-evacuar-miles-de-personas-611114.html"
+     "https://www.diariodecuyo.com.ar/noticias/una-crecida-en-el-rio-parana-obligo-a-evacuar-miles-de-personas-611114.html",
+     "https://www.perfil.com/noticias/nea/crecida-del-rio-parana-supero-los-6-metros-en-la-capital-y-ya-hay-222-evacuados-en-corrientes.phtml"
     ]
    },
    "geometry": {
@@ -1959,14 +1964,15 @@
     "ref": "El área poblada de Puerto Reconquista protegida por el anillo de defensa con bombeo.",
     "umbrales": [
      5.3,
-     6.0,
-     6.8
+     5.8,
+     6.3
     ],
-    "vigilar": "Puerto Reconquista tiene un anillo de defensa alrededor de la zona habitada, con estaciones de bombeo. Referencia: en la crecida de 1998 el río llegó a 7,09 m. Esta semana el municipio anunció que va a elevar la defensa unos 80 cm, reacondicionar las bombas y profundizar los canales, porque los pronósticos se acercan a los valores del 98. La app usa la evacuación oficial (5,30 m) como primer umbral; el municipio informa el avance de las obras.",
+    "vigilar": "Puerto Reconquista tiene un anillo de defensa alrededor de la zona habitada, con estaciones de bombeo. Referencias: en la crecida de 1998 el río llegó a 7,09 m; en octubre de 2026, con 5,36 m, no hubo evacuados y la defensa funcionó, y el coordinador municipal explicó que en algunos tramos aguanta cerca de un metro más y en otros hasta dos. Esta semana el municipio anunció que va a elevar la defensa unos 80 cm, reacondicionar las bombas y profundizar los canales, porque los pronósticos se acercan a los valores del 98. La app usa la evacuación oficial (5,30 m) como primer umbral y marca Salida en 6,30 m; el municipio informa el avance de las obras.",
     "estacion": 24,
     "estimada": true,
     "fuentes": [
-     "https://www.lt9.com.ar/reconquista-refuerza-las-defensas-ante-la-crecida-del-parana-podemos-tener-cifras-superiores-a-las-del-98/"
+     "https://www.lt9.com.ar/reconquista-refuerza-las-defensas-ante-la-crecida-del-parana-podemos-tener-cifras-superiores-a-las-del-98/",
+     "https://radioamanecer.com.ar/puerto-reconquista-con-el-rio-a-533-metros-no-hay-evacuados-y-destacan-el-funcionamiento-de-las-defensas/"
     ]
    },
    "geometry": {
@@ -2122,16 +2128,18 @@
     "nombre": "Vuelta del Paraguayo",
     "ref": "Sobre el riacho Santa Fe y la Ruta 168, entre el puente y La Guardia, fuera del anillo de defensa.",
     "umbrales": [
-     4.3,
-     4.7,
-     5.0
+     3.9,
+     4.1,
+     4.3
     ],
-    "vigilar": "La Vuelta del Paraguayo queda fuera del anillo de defensa. Referencias documentadas: según el municipio, con el puerto por encima de 5,00 m hay que evacuar este barrio; en enero de 2016, con 6,03 m, unas 300 personas estaban en refugios municipales y fue, junto con Colastiné Sur, el sector más crítico de la ciudad. Por eso la app marca Salida en 5,00 m. También quedan expuestas las familias que viven sobre la Ruta 168 fuera del terraplén.",
+    "vigilar": "La Vuelta del Paraguayo queda fuera del anillo de defensa. Referencias documentadas: en esta crecida los primeros traslados de familias fueron a fines de octubre de 2026, con el puerto cerca de 4,10 m, y el 3 de noviembre, con 4,45 m, ya eran nueve familias; según el diario El Litoral, con el puerto por encima de 5,00 m hay que evacuar este barrio; en enero de 2016, con 6,03 m, unas 300 personas estaban en refugios municipales y fue, junto con Colastiné Sur, el sector más crítico de la ciudad. Por eso la app marca Preparación en 4,10 m y Salida en 4,30 m: la idea es que tengas más tiempo. También quedan expuestas las familias que viven sobre la Ruta 168 fuera del terraplén.",
     "estacion": 30,
     "estimada": true,
     "fuentes": [
      "https://www.ellitoral.com/area-metropolitana/puntos-vulnerables-ciudad-frente-crecida_0_efYZwuSJvq.html",
-     "https://www.pausa.com.ar/2016/01/crecida-santa-fe-evacuados/"
+     "https://www.pausa.com.ar/2016/01/crecida-santa-fe-evacuados/",
+     "https://www.ellitoral.com/area-metropolitana/ina-santafe-evacuados-crecida-parana-rio-fenomeno-elnino-pronostico-actualizacion-poletti-altoverde-lavueltadelparaguayo-colatine_0_APBgkzmB3M.html",
+     "https://www.unosantafe.com.ar/santa-fe/el-rio-parana-alcanzo-los-445-metros-santa-fe-y-ya-son-31-los-evacuados-la-crecida-el-centro-asistencia-alto-verde-n10290143.html"
     ]
    },
    "geometry": {
@@ -2266,17 +2274,18 @@
     "nombre": "Santa Rosa de Calchines",
     "ref": "La localidad y el paraje Los Zapallos, sobre el río San Javier.",
     "umbrales": [
-     4.5,
-     5.0,
-     5.5
+     4.3,
+     4.7,
+     5.0
     ],
-    "vigilar": "Santa Rosa de Calchines y Los Zapallos tienen defensas sobre el riacho, reforzadas en varias crecidas, y hay una defensa costera nueva de 3,2 km proyectada. Referencia documentada: en enero de 2016, con el puerto de Santa Fe en 6,59 m, el departamento Garay tuvo 412 evacuados, la cifra más alta de la provincia después de la capital. No hay escala del INA en el San Javier en esta app: usamos el puerto de Santa Fe como referencia, con umbrales algo por debajo de los oficiales para dar margen.",
+    "vigilar": "Santa Rosa de Calchines y Los Zapallos tienen defensas sobre el riacho, reforzadas en varias crecidas, y hay una defensa costera nueva de 3,2 km proyectada. Referencias documentadas: en noviembre de 2026 el presidente comunal explicó que, cuando el puerto de Santa Fe supera los 5,00 m, empieza a entrar agua en el barrio Los Ejes, uno de los más bajos, y ese mes hubo unas 30 personas evacuadas ahí; en enero de 2016, con el puerto de Santa Fe en 6,59 m, el departamento Garay tuvo 412 evacuados, la cifra más alta de la provincia después de la capital. No hay escala del INA en el San Javier en esta app: usamos el puerto de Santa Fe como referencia, y por eso la app marca Salida en 5,00 m.",
     "estacion": 30,
     "estimada": true,
     "fuentes": [
      "https://www.pausa.com.ar/2016/01/crecida-santa-fe-evacuados/",
      "https://www.santafe.gob.ar/noticias/noticia/258354/",
-     "https://www.airesdelinterior.com/articulo-5894-santa-rosa-de-calchines-contara-con-una-defensa-costera.html"
+     "https://www.airesdelinterior.com/articulo-5894-santa-rosa-de-calchines-contara-con-una-defensa-costera.html",
+     "https://www.lt9.com.ar/la-crecida-del-parana-complica-a-santa-rosa-de-calchines-ya-hay-30-personas-evacuada/"
     ]
    },
    "geometry": {
