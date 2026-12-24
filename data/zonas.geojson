@@ -2434,6 +2434,423 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "puerto-pilcomayo",
+    "barrio": "Clorinda",
+    "nombre": "Puerto Pilcomayo",
+    "ref": "Pueblo Viejo, km 11 y el camino al puerto, sobre el río Paraguay.",
+    "umbrales": [
+     3.5,
+     4.0,
+     4.5
+    ],
+    "vigilar": "Es el sector de Clorinda que primero siente la crecida, porque está sobre el río. En diciembre de 2026, con el puerto en 4,68 m, ya hubo familias que se trasladaron, y cerca de 5,90 m se cortó el tramo bajo entre la ruta y la escuela. Por eso los umbrales de la app para tu zona son más bajos que la alerta oficial (5,35 m): la idea es que tengas más tiempo.",
+    "estacion": 55,
+    "estimada": true,
+    "fuentes": [
+     "https://algoestapasando.com.ar/crecida-del-rio-paraguay-evacuaron-a-4-familias-en-puerto-pilcomayo-y-otras-200-podrian-ser-alcanzadas/",
+     "https://algoestapasando.com.ar/crecida-del-rio-paraguay-en-clorinda-unas-10-familias-ya-levantan-casillas-junto-a-la-ruta-y-el-municipio-preve-hasta-250-afectadas/",
+     "https://www.elterritorio.com.ar/noticias/2014/06/28/394880-la-situacion-se-agravo-en-formosa-por-la-crecida-del-rio-paraguay"
+    ]
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -57.6765,
+        -25.349
+       ],
+       [
+        -57.6725,
+        -25.3475
+       ],
+       [
+        -57.6705,
+        -25.353
+       ],
+       [
+        -57.664,
+        -25.3553
+       ],
+       [
+        -57.659,
+        -25.3618
+       ],
+       [
+        -57.6525,
+        -25.366
+       ],
+       [
+        -57.6495,
+        -25.3705
+       ],
+       [
+        -57.649,
+        -25.3755
+       ],
+       [
+        -57.6515,
+        -25.3765
+       ],
+       [
+        -57.6605,
+        -25.371
+       ],
+       [
+        -57.6605,
+        -25.365
+       ],
+       [
+        -57.67,
+        -25.3585
+       ],
+       [
+        -57.6765,
+        -25.349
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "formosa-isla-de-oro",
+    "barrio": "Formosa",
+    "nombre": "Isla de Oro",
+    "ref": "Del lado del río, fuera de la barrera de defensa, a la altura del club Caza y Pesca.",
+    "umbrales": [
+     6.0,
+     6.5,
+     7.0
+    ],
+    "vigilar": "Tu zona está del lado del río, fuera de la barrera de defensa de Formosa. En diciembre de 2026 según contó un vecino a la prensa, empezaron a trasladar sus cosas con el puerto cerca de 7,30 m, antes de la alerta oficial (7,80 m). Por eso los umbrales de la app para tu zona son más bajos: la idea es que tengas más tiempo.",
+    "estacion": 57,
+    "estimada": true,
+    "fuentes": [
+     "https://www.elcomercial.com.ar/59453-evacuan-en-canoa-a-vecinos-de-isla-de-oro-por-el-avance-del-agua-en-la-zona-de-la-barrera",
+     "https://www.diariopinion.com.ar/12273-el-rio-paraguay-entro-en-etapa-de-alerta-en-formosa-y-crecen-los-traslados-y-reclamos-vecinales-por-el-agua"
+    ]
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -58.14727,
+        -26.20104
+       ],
+       [
+        -58.14716,
+        -26.20113
+       ],
+       [
+        -58.147,
+        -26.2023
+       ],
+       [
+        -58.14614,
+        -26.20531
+       ],
+       [
+        -58.14492,
+        -26.21109
+       ],
+       [
+        -58.14376,
+        -26.21442
+       ],
+       [
+        -58.14391,
+        -26.21461
+       ],
+       [
+        -58.14436,
+        -26.21476
+       ],
+       [
+        -58.1385,
+        -26.21476
+       ],
+       [
+        -58.137,
+        -26.2075
+       ],
+       [
+        -58.144,
+        -26.2005
+       ],
+       [
+        -58.14727,
+        -26.20104
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "rosario-mangrullo",
+    "barrio": "Rosario",
+    "nombre": "El Mangrullo bajo",
+    "ref": "La franja baja del barrio, junto al Brazo Seco y la orilla norte del arroyo Saladillo.",
+    "umbrales": [
+     4.0,
+     4.5,
+     5.0
+    ],
+    "vigilar": "Es la parte baja del barrio, junto al arroyo Saladillo y el Brazo Seco. En 2015 y en 2026, con el puerto cerca de 4,95 m, el agua llegó a los patios y quedó cerca de algunas casas, sin evacuados. En enero de 2016, con 5,46 m, algunas familias se autoevacuaron. Si llueve fuerte, el arroyo Saladillo puede subir más rápido que el río, y eso la altura del puerto no lo muestra. El puente de calle Mangrullo es el único acceso, así que conviene seguir también cómo está ese paso.",
+    "estacion": 34,
+    "estimada": true,
+    "fuentes": [
+     "https://www.lacapital.com.ar/la-ciudad/quedarse-cuidar-lo-propio-o-aceptar-la-evacuacion-el-dilema-el-mangrullo-n485792.html",
+     "https://www.rosario3.com/noticias/El-rio-supero-los-540-metros-en-Rosario-20160109-0005.html",
+     "https://www.lacapital.com.ar/la-ciudad/el-parana-se-acerca-su-nivel-alerta-y-tiene-vilo-al-barrio-el-mangrullo-n10293932.html"
+    ]
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -60.61622,
+        -32.99994
+       ],
+       [
+        -60.61469,
+        -32.99873
+       ],
+       [
+        -60.61597,
+        -32.99794
+       ],
+       [
+        -60.61614,
+        -32.99741
+       ],
+       [
+        -60.61601,
+        -32.99712
+       ],
+       [
+        -60.61576,
+        -32.99697
+       ],
+       [
+        -60.61526,
+        -32.99705
+       ],
+       [
+        -60.61506,
+        -32.99742
+       ],
+       [
+        -60.61382,
+        -32.99818
+       ],
+       [
+        -60.612,
+        -32.99754
+       ],
+       [
+        -60.61144,
+        -32.99771
+       ],
+       [
+        -60.61114,
+        -32.99809
+       ],
+       [
+        -60.6117,
+        -32.9981
+       ],
+       [
+        -60.61373,
+        -32.99891
+       ],
+       [
+        -60.61475,
+        -32.99987
+       ],
+       [
+        -60.61579,
+        -33.00051
+       ],
+       [
+        -60.61787,
+        -33.00126
+       ],
+       [
+        -60.61784,
+        -33.00084
+       ],
+       [
+        -60.61761,
+        -33.00054
+       ],
+       [
+        -60.61622,
+        -32.99994
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "la-paz-puerto",
+    "barrio": "La Paz",
+    "nombre": "Barrio Puerto y Barrio Estación",
+    "ref": "Los bajos del arroyo Cabayú Cuatiá, desde el puerto hasta los puentes.",
+    "umbrales": [
+     4.8,
+     5.3,
+     5.8
+    ],
+    "vigilar": "En estos barrios el río entra por el arroyo Cabayú Cuatiá. En noviembre de 2026, con el puerto en 6,00 m, el agua cubrió calles bajas. Si además llueve fuerte, el arroyo puede subir más rápido que el río, y eso la altura del puerto no lo muestra.",
+    "estacion": 26,
+    "estimada": true,
+    "fuentes": [
+     "https://examedia.com.ar/portada/post/88194454",
+     "https://examedia.com.ar/portada/post/88210207"
+    ]
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -59.6412,
+        -30.7338
+       ],
+       [
+        -59.6385,
+        -30.7323
+       ],
+       [
+        -59.6362,
+        -30.7325
+       ],
+       [
+        -59.6362,
+        -30.7372
+       ],
+       [
+        -59.634,
+        -30.7385
+       ],
+       [
+        -59.634,
+        -30.7432
+       ],
+       [
+        -59.639,
+        -30.7432
+       ],
+       [
+        -59.6398,
+        -30.7375
+       ],
+       [
+        -59.6408,
+        -30.7354
+       ],
+       [
+        -59.6412,
+        -30.7338
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "victoria-quinto-cuartel",
+    "barrio": "Victoria",
+    "nombre": "Quinto Cuartel y Camino de la Costa",
+    "ref": "La costa baja de la ciudad: camping, Camino de la Costa y el borde del Quinto Cuartel.",
+    "umbrales": [
+     3.6,
+     4.1,
+     4.6
+    ],
+    "vigilar": "Es la costa baja de la ciudad. En diciembre de 2026, con el puerto en 5,50 m y viento del sudeste (sudestada), hubo familias trasladadas desde el Quinto Cuartel y Camino de la Costa. Acá el viento del sudeste puede empujar el agua aunque el puerto no suba, y eso la altura sola no lo muestra.",
+    "estacion": 32,
+    "estimada": true,
+    "fuentes": [
+     "https://elmonterizo.com/el-rio-quedo-a-un-suspiro-del-limite-y-ya-hay-22-personas-fuera-de-sus-casas-en-victoria",
+     "https://www.examedia.com.ar/portada/post/88347491",
+     "https://www.conclusion.com.ar/la-region/aumentan-los-evacuados-en-victoria-por-la-crecida/01/2016/"
+    ]
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -60.1668,
+        -32.6318
+       ],
+       [
+        -60.1612,
+        -32.6318
+       ],
+       [
+        -60.1588,
+        -32.6335
+       ],
+       [
+        -60.1545,
+        -32.6385
+       ],
+       [
+        -60.15,
+        -32.6425
+       ],
+       [
+        -60.144,
+        -32.6455
+       ],
+       [
+        -60.144,
+        -32.649
+       ],
+       [
+        -60.154,
+        -32.649
+       ],
+       [
+        -60.161,
+        -32.6445
+       ],
+       [
+        -60.1668,
+        -32.638
+       ],
+       [
+        -60.1668,
+        -32.6318
+       ]
+      ]
+     ]
+    ]
+   }
   }
  ]
 }

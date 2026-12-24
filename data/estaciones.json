@@ -360,6 +360,7 @@
    "lng": -60.21958,
    "alerta": 4.6,
    "evac": 5.9,
+   "evac_nota": "La evacuación de 5,90 m es la del INA; Defensa Civil de Entre Ríos trabaja con 4,90 m.",
    "cero_ign": 1.536,
    "provincia": "Entre Ríos",
    "orden": 21.0,
