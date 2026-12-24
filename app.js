@@ -405,7 +405,8 @@ function renderDamsMini(){
     row.appendChild(a); row.appendChild(b); box.appendChild(row);
   });
 }
-function upstreamOf(e,n){ return D.est.filter(function(x){return x.orden<e.orden;}).sort(function(a,b){return b.orden-a.orden;}).slice(0,n); }
+// en el río Paraguay solo cuentan los puertos de ese mismo río: los del Paraná en Misiones no están aguas arriba
+function upstreamOf(e,n){ return D.est.filter(function(x){return x.orden<e.orden && (e.rio!=="Paraguay" || x.rio==="Paraguay");}).sort(function(a,b){return b.orden-a.orden;}).slice(0,n); }
 function renderTodo(lvl,z){
   var key=LVL[lvl].id;
   var sx=(key==="salida"&&SALIDA[z.defensa])||null;
