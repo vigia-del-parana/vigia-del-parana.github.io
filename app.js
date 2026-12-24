@@ -21,6 +21,16 @@ var TODO = {
   preparacion:["Ir subiendo a lugares altos lo que se dañaría con agua: electrodomésticos, colchones, papeles, fotos.","Dejar el auto o la moto en un lugar alto.","Confirmar con la familia el lugar al que irían y cómo.","Tener agua potable guardada.","Mirar el terraplén más seguido; cualquier filtración se avisa al 103."],
   salida:["Salir con el bolso que ya tenés armado, sin cargar de más.","Cortar la luz y el gas antes de irte.","Avisar a la familia y a la vecinal que saliste y a dónde.","Evitar cruzar calles con agua en movimiento, a pie o en auto.","Si tenés vecinos mayores o con movilidad reducida, acompañarlos a salir."]
 };
+// Texto del nivel Salida según el campo "defensa" de la zona (data/zonas.geojson). Sin ese campo se usan LEAD y TODO.
+var SALIDA = {
+  fuera:{ lead:"El río llegó al nivel que en tu zona indica salir: acá no hay una defensa entre las casas y el agua. Si tu casa está en un lugar bajo, lo más seguro es irte ahora, con calma, al lugar que ya tenías pensado.",
+    antes:[] },
+  mixta:{ lead:"El río llegó al nivel más alto de la escala de tu zona. Si tu casa está en un lugar bajo, sobre la costa o donde ya entra agua, lo más seguro es irte ahora, con calma, al lugar que ya tenías pensado. Si estás en una parte alta o protegida, tené todo listo y seguí los avisos de tu municipio o comuna.",
+    antes:["Tener a mano el bolso con documentos, medicamentos y cargadores.", "Si ves agua que filtra por una defensa, avisar al 103."] },
+  dentro:{ lead:"El río llegó al nivel más alto de la escala de tu zona. Tu barrio tiene defensas, así que este nivel no significa que todos tengan que irse. Tené todo listo y seguí los avisos del municipio. Si te piden salir, si entra agua o si tu casa quedó del lado del río, fuera de la defensa, lo más seguro es irte, con calma, al lugar que ya tenías pensado.",
+    antes:["Tener a mano el bolso con documentos, medicamentos y cargadores.", "Si ves agua que filtra por una defensa, avisar al 103.", "Con el río alto, la lluvia tarda más en irse. Mantener limpias las zanjas y los desagües ayuda a todo el barrio."] }
+};
+var SALIDA_AYUDA = "Si necesitás ayuda para salir, llamar a Defensa Civil: 103.";
 
 var $ = function(id){ return document.getElementById(id); };
 var store = {
@@ -318,7 +328,7 @@ function render(){
   var next=[["atención",t.a],["preparación",t.p],["salida",t.s]].filter(function(x){return x[1]>h;})[0];
   var mg=$("margen");
   if(next){ var faltan=Math.round((next[1]-h)*100); mg.className="margen "+(lvlNow===0?"ok":lvlNow===1?"":"alarm"); mg.textContent="Faltan "+faltan+" cm para "+next[0].charAt(0).toUpperCase()+next[0].slice(1)+" en tu zona ("+fmt(next[1])+" m)"; }
-  else { mg.className="margen crit"; mg.textContent="Superó el umbral de salida de tu zona ("+fmt(t.s)+" m)"; }
+  else { mg.className="margen crit"; mg.textContent="Llegó al nivel Salida de tu zona ("+fmt(t.s)+" m)"; }
   if(next && proj && dv){
     var ritmoD=ritmoTxt(sl);
     var iHit=null, iMax=null; fcFuture.forEach(function(p){ if(!iHit && p.central>=next[1]) iHit=p; if(!iMax && p.max!=null && p.max>=next[1]) iMax=p; });
@@ -338,7 +348,7 @@ function render(){
     if(sl>=0.005){ lines.push(ritmoTxt(sl)+"Si sigue igual, llegaría al umbral de "+next[0]+" ("+fmt(next[1])+" m) en unos "+Math.round((next[1]-h)/sl)+" días."); }
     else if(sl<=-0.005){ lines.push(ritmoTxt(sl)+"El próximo umbral es "+next[0]+" ("+fmt(next[1])+" m)."); }
     else { lines.push("Está estable. El próximo umbral es "+next[0]+" ("+fmt(next[1])+" m), "+Math.round((next[1]-h)*100)+" cm más arriba."); }
-  } else lines.push("El río superó el umbral de salida de tu zona ("+fmt(t.s)+" m).");
+  } else lines.push("El río llegó al nivel Salida de tu zona ("+fmt(t.s)+" m).");
   if(proj){ var M=D.modelo.estaciones[String(z.estacion)], pl=proj[proj.length-1], pk=proj.reduce(function(m,p){return p.central>m.central?p:m;},proj[0]);
     if(!dv) lines.push("Proyección Vigía a "+proj.length+" días (según cómo viene el río en "+entradasTxt(M,z.estacion)+"): "+fmt(pk.central)+" m hacia el "+dateLabel(pk.fecha)+(pk.max!=null?" (entre "+fmt(pk.min)+" y "+fmt(pk.max)+")":"")+"."); }
   if(dv) lines.push(porQueDifiere(dv)+" Por eso esta semana la Proyección Vigía se muestra apagada y solo "+VIGIA_CORTO+" días: guiate por el INA.");
@@ -398,9 +408,13 @@ function renderDamsMini(){
 function upstreamOf(e,n){ return D.est.filter(function(x){return x.orden<e.orden;}).sort(function(a,b){return b.orden-a.orden;}).slice(0,n); }
 function renderTodo(lvl,z){
   var key=LVL[lvl].id;
-  $("actuarLead").textContent=LEAD[key];
+  var sx=(key==="salida"&&SALIDA[z.defensa])||null;
+  $("actuarLead").textContent=sx?sx.lead:LEAD[key];
   var ul=$("todo"); ul.textContent="";
-  TODO[key].forEach(function(txt){ var li=document.createElement("li"); li.textContent=txt; ul.appendChild(li); });
+  var item=function(txt,cls){ var li=document.createElement("li"); if(cls) li.className=cls; li.textContent=txt; ul.appendChild(li); };
+  if(sx&&sx.antes.length){ sx.antes.forEach(function(x){ item(x); }); item("Si te toca salir:","todo-tit"); }
+  TODO[key].forEach(function(x){ item(x); });
+  if(sx) item(SALIDA_AYUDA);
   var vg=$("vigilar"); vg.textContent=""; var b=document.createElement("b"); b.textContent="Para conocer tu zona: "; vg.appendChild(b); vg.appendChild(document.createTextNode(z.vigilar)); if(z.estimada){ var es=document.createElement("span"); es.className="muted small"; es.textContent=" Zona armada con registros públicos de crecidas anteriores; si conocés el barrio y algo no cierra, avisanos."; vg.appendChild(es); }
 }
 function renderUp(e){
@@ -486,7 +500,7 @@ function drawGauge(h,t,e,lvl,next){
     if(v<=t.s) return 0.5+(v-t.p)/Math.max(0.01,t.s-t.p)*0.25;
     return 0.75+Math.max(0,Math.min(1,(v-t.s)/(2*u)))*0.25; };
   var pt=function(deg,rr){ var a=deg*Math.PI/180; return [cx+(rr||r)*Math.cos(a), cy-(rr||r)*Math.sin(a)]; };
-  var nombre=LVL[lvl].nombre, aria="Medidor de tu zona: "+fmt(h)+" metros, nivel "+nombre+(next?". Faltan "+Math.round((next[1]-h)*100)+" centímetros para "+next[0]:". Superó el umbral de salida")+".";
+  var nombre=LVL[lvl].nombre, aria="Medidor de tu zona: "+fmt(h)+" metros, nivel "+nombre+(next?". Faltan "+Math.round((next[1]-h)*100)+" centímetros para "+next[0]:". Llegó al nivel Salida")+".";
   var svg=svgEl("svg",{viewBox:"0 0 280 160",role:"img","aria-label":aria});
   var cols=["var(--ok)","var(--warn)","var(--alarm)","var(--crit)"];
   for(var i=0;i<4;i++){

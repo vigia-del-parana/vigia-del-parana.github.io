@@ -134,6 +134,7 @@ details.sub>summary{cursor:pointer;color:var(--water);font-weight:600;min-height
 .todo{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:10px}
 .todo li{padding-left:4px}
 .todo li::marker{color:var(--water)}
+.todo .todo-tit{list-style:none;font-weight:600}
 .vigilar{font-size:15.5px;background:var(--surface-2);border-radius:14px;padding:10px 12px}
 
 /* Gráfico y Proyección Vigía */

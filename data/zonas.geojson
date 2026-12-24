@@ -6,6 +6,7 @@
    "type": "Feature",
    "properties": {
     "id": "colastine-norte-setubal",
+    "defensa": "dentro",
     "barrio": "Colastiné Norte",
     "nombre": "Lado Setúbal",
     "ref": "Entre la Ruta 1 y el terraplén oeste (laguna Setúbal)",
@@ -143,6 +144,7 @@
    "type": "Feature",
    "properties": {
     "id": "colastine-norte-rio",
+    "defensa": "dentro",
     "barrio": "Colastiné Norte",
     "nombre": "Lado río Colastiné",
     "ref": "Entre la Ruta 1 y el terraplén del río, zona de la toma de agua",
@@ -348,6 +350,7 @@
    "type": "Feature",
    "properties": {
     "id": "rincon",
+    "defensa": "dentro",
     "barrio": "San José del Rincón",
     "nombre": "Dentro del anillo",
     "ref": "Sector de Rincón protegido por el anillo de la Costa",
@@ -429,6 +432,7 @@
    "type": "Feature",
    "properties": {
     "id": "rincon-oeste",
+    "defensa": "fuera",
     "barrio": "San José del Rincón",
     "nombre": "Rincón Norte, lado Setúbal",
     "ref": "Al norte del terraplén Rincón Oeste, sin defensa sobre la laguna",
@@ -522,6 +526,7 @@
    "type": "Feature",
    "properties": {
     "id": "rincon-fuera",
+    "defensa": "fuera",
     "barrio": "San José del Rincón",
     "nombre": "Fuera del terraplén",
     "ref": "Costa y bañado del río, por fuera del terraplén Rincón Este",
@@ -587,6 +592,7 @@
    "type": "Feature",
    "properties": {
     "id": "colastine-sur",
+    "defensa": "mixta",
     "barrio": "Colastiné Sur",
     "nombre": "Dentro del terraplén",
     "ref": "Al sur de la Ruta 168, protegido por el anillo",
@@ -636,6 +642,7 @@
    "type": "Feature",
    "properties": {
     "id": "colastine-sur-fuera",
+    "defensa": "fuera",
     "barrio": "Colastiné Sur",
     "nombre": "Fuera del terraplén",
     "ref": "Casas sobre la costa del río Colastiné",
@@ -681,6 +688,7 @@
    "type": "Feature",
    "properties": {
     "id": "colastine-norte-fuera",
+    "defensa": "fuera",
     "barrio": "Colastiné Norte",
     "nombre": "Fuera del terraplén",
     "ref": "Bañado o costa: entre tu casa y el agua no hay terraplén",
@@ -910,6 +918,7 @@
    "type": "Feature",
    "properties": {
     "id": "arroyo-leyes-oeste",
+    "defensa": "fuera",
     "barrio": "Arroyo Leyes",
     "nombre": "Lado Setúbal",
     "ref": "Entre la Ruta 1 y la laguna, sin terraplén",
@@ -1010,6 +1019,7 @@
    "type": "Feature",
    "properties": {
     "id": "arroyo-leyes",
+    "defensa": "mixta",
     "barrio": "Arroyo Leyes",
     "nombre": "Lado río",
     "ref": "Entre la Ruta 1 y el arroyo Ubajay",
@@ -1114,6 +1124,7 @@
    "type": "Feature",
    "properties": {
     "id": "la-guardia",
+    "defensa": "dentro",
     "barrio": "La Guardia",
     "nombre": "La Guardia",
     "ref": "Sobre la Ruta 168, al cruzar la Setúbal",
@@ -1159,6 +1170,7 @@
    "type": "Feature",
    "properties": {
     "id": "alto-verde",
+    "defensa": "dentro",
     "barrio": "Alto Verde",
     "nombre": "Alto Verde",
     "ref": "Isla frente al puerto de Santa Fe",
@@ -1204,6 +1216,7 @@
    "type": "Feature",
    "properties": {
     "id": "santa-fe-este",
+    "defensa": "dentro",
     "barrio": "Santa Fe (ciudad)",
     "nombre": "Costanera y este",
     "ref": "Barrios sobre la Setúbal: Guadalupe, Candioti, costanera, 7 Jefes",
@@ -1249,6 +1262,7 @@
    "type": "Feature",
    "properties": {
     "id": "santa-fe",
+    "defensa": "dentro",
     "barrio": "Santa Fe (ciudad)",
     "nombre": "Resto de la ciudad",
     "ref": "Centro, sur, norte y oeste",
@@ -2103,6 +2117,7 @@
    "type": "Feature",
    "properties": {
     "id": "vuelta-del-paraguayo",
+    "defensa": "fuera",
     "barrio": "Santa Fe (ciudad)",
     "nombre": "Vuelta del Paraguayo",
     "ref": "Sobre el riacho Santa Fe y la Ruta 168, entre el puente y La Guardia, fuera del anillo de defensa.",
@@ -2151,6 +2166,7 @@
    "type": "Feature",
    "properties": {
     "id": "santo-tome-sauce-viejo",
+    "defensa": "mixta",
     "barrio": "Santo Tomé y Sauce Viejo",
     "nombre": "Santo Tomé y Sauce Viejo",
     "ref": "Santo Tomé, sobre el Salado, y Sauce Viejo, sobre el río Coronda.",
@@ -2199,6 +2215,7 @@
    "type": "Feature",
    "properties": {
     "id": "coronda",
+    "defensa": "mixta",
     "barrio": "Coronda",
     "nombre": "Coronda",
     "ref": "La ciudad de Coronda y su costa sobre el río Coronda.",
@@ -2244,6 +2261,7 @@
    "type": "Feature",
    "properties": {
     "id": "santa-rosa-de-calchines",
+    "defensa": "mixta",
     "barrio": "Santa Rosa de Calchines",
     "nombre": "Santa Rosa de Calchines",
     "ref": "La localidad y el paraje Los Zapallos, sobre el río San Javier.",
@@ -2293,6 +2311,7 @@
    "type": "Feature",
    "properties": {
     "id": "cayasta-helvecia",
+    "defensa": "mixta",
     "barrio": "Cayastá y Helvecia",
     "nombre": "Cayastá y Helvecia",
     "ref": "Las localidades de la costa sobre el río San Javier, al norte de Santa Rosa de Calchines.",
