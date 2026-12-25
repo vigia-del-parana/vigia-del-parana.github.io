@@ -1,13 +1,15 @@
 {
- "generado": "2026-12-25T13:35+00:00",
+ "generado": "2026-12-25T22:47+00:00",
  "metodo": "árboles (gradient boosting) sobre alturas del INA desde 1970",
- "nota": "Proyección Vigía ya calculada, por puerto: 'puntos' trae la altura estimada (central) y su banda (min, max) para cada uno de los próximos 15 días a partir de 'dato'. Solo figuran los puertos donde este método le gana al de modelo.json al probarlo contra el pasado; en el resto la app sigue con modelo.json.",
+ "nota": "Proyección Vigía ya calculada, por puerto: 'puntos' trae la altura estimada (central) y su banda (min, max) para cada uno de los próximos 15 días a partir de 'dato'; 'mira' son los puertos de aguas arriba que entran al cálculo. Solo figuran los puertos donde este método le gana al de modelo.json al probarlo contra el pasado; en el resto la app sigue con modelo.json.",
+ "desde": "1970-01-01",
  "estaciones": {
   "9": {
    "nombre": "Puerto Iguazú",
    "dato": "2026-12-24",
    "altura": 33.0,
    "sube": true,
+   "mira": [],
    "puntos": [
     {
      "fecha": "2026-12-25",
@@ -106,6 +108,13 @@
    "dato": "2026-12-24",
    "altura": 7.0,
    "sube": true,
+   "mira": [
+    "Ituzaingó",
+    "Posadas",
+    "Santa Ana",
+    "Eldorado",
+    "Puerto Iguazú"
+   ],
    "puntos": [
     {
      "fecha": "2026-12-25",
@@ -204,6 +213,13 @@
    "dato": "2026-12-24",
    "altura": 8.86,
    "sube": true,
+   "mira": [
+    "Itá Ibaté",
+    "Ituzaingó",
+    "Posadas",
+    "Puerto Libertador",
+    "Libertad"
+   ],
    "puntos": [
     {
      "fecha": "2026-12-25",
@@ -302,6 +318,13 @@
    "dato": "2026-12-24",
    "altura": 8.66,
    "sube": true,
+   "mira": [
+    "Itatí",
+    "Itá Ibaté",
+    "Ituzaingó",
+    "Santa Ana",
+    "Eldorado"
+   ],
    "puntos": [
     {
      "fecha": "2026-12-25",
@@ -400,6 +423,13 @@
    "dato": "2026-12-24",
    "altura": 8.13,
    "sube": true,
+   "mira": [
+    "Paso de la Patria",
+    "Itatí",
+    "Itá Ibaté",
+    "Posadas",
+    "Puerto Libertador"
+   ],
    "puntos": [
     {
      "fecha": "2026-12-25",
@@ -498,6 +528,14 @@
    "dato": "2026-12-24",
    "altura": 7.91,
    "sube": true,
+   "mira": [
+    "Corrientes",
+    "Paso de la Patria",
+    "Itatí",
+    "Ituzaingó",
+    "Santa Ana",
+    "Puerto Pilcomayo"
+   ],
    "puntos": [
     {
      "fecha": "2026-12-25",
@@ -596,6 +634,14 @@
    "dato": "2026-12-24",
    "altura": 6.68,
    "sube": true,
+   "mira": [
+    "Barranqueras (Resistencia)",
+    "Corrientes",
+    "Paso de la Patria",
+    "Itá Ibaté",
+    "Posadas",
+    "Puerto Pilcomayo"
+   ],
    "puntos": [
     {
      "fecha": "2026-12-25",
@@ -694,6 +740,14 @@
    "dato": "2026-12-24",
    "altura": 6.85,
    "sube": true,
+   "mira": [
+    "Empedrado",
+    "Barranqueras (Resistencia)",
+    "Corrientes",
+    "Itatí",
+    "Ituzaingó",
+    "Puerto Pilcomayo"
+   ],
    "puntos": [
     {
      "fecha": "2026-12-25",
@@ -792,6 +846,14 @@
    "dato": "2026-12-24",
    "altura": 6.11,
    "sube": true,
+   "mira": [
+    "Bella Vista",
+    "Empedrado",
+    "Barranqueras (Resistencia)",
+    "Paso de la Patria",
+    "Itá Ibaté",
+    "Puerto Pilcomayo"
+   ],
    "puntos": [
     {
      "fecha": "2026-12-25",
@@ -890,6 +952,14 @@
    "dato": "2026-12-24",
    "altura": 5.81,
    "sube": true,
+   "mira": [
+    "Goya",
+    "Bella Vista",
+    "Empedrado",
+    "Corrientes",
+    "Itatí",
+    "Puerto Pilcomayo"
+   ],
    "puntos": [
     {
      "fecha": "2026-12-25",
@@ -988,6 +1058,14 @@
    "dato": "2026-12-24",
    "altura": 5.39,
    "sube": true,
+   "mira": [
+    "Reconquista",
+    "Goya",
+    "Bella Vista",
+    "Barranqueras (Resistencia)",
+    "Paso de la Patria",
+    "Puerto Pilcomayo"
+   ],
    "puntos": [
     {
      "fecha": "2026-12-25",
@@ -1086,6 +1164,14 @@
    "dato": "2026-12-24",
    "altura": 6.08,
    "sube": false,
+   "mira": [
+    "Esquina",
+    "Reconquista",
+    "Goya",
+    "Empedrado",
+    "Corrientes",
+    "Puerto Pilcomayo"
+   ],
    "puntos": [
     {
      "fecha": "2026-12-25",
@@ -1184,6 +1270,14 @@
    "dato": "2026-12-24",
    "altura": 6.02,
    "sube": true,
+   "mira": [
+    "La Paz",
+    "Esquina",
+    "Reconquista",
+    "Bella Vista",
+    "Barranqueras (Resistencia)",
+    "Puerto Pilcomayo"
+   ],
    "puntos": [
     {
      "fecha": "2026-12-25",
@@ -1282,6 +1376,14 @@
    "dato": "2026-12-24",
    "altura": 5.89,
    "sube": true,
+   "mira": [
+    "Santa Elena",
+    "La Paz",
+    "Esquina",
+    "Goya",
+    "Empedrado",
+    "Puerto Pilcomayo"
+   ],
    "puntos": [
     {
      "fecha": "2026-12-25",
@@ -1380,6 +1482,14 @@
    "dato": "2026-12-24",
    "altura": 5.5,
    "sube": true,
+   "mira": [
+    "Hernandarias",
+    "Santa Elena",
+    "La Paz",
+    "Reconquista",
+    "Bella Vista",
+    "Puerto Pilcomayo"
+   ],
    "puntos": [
     {
      "fecha": "2026-12-25",
@@ -1478,6 +1588,14 @@
    "dato": "2026-12-24",
    "altura": 5.42,
    "sube": true,
+   "mira": [
+    "Santa Fe",
+    "Hernandarias",
+    "Santa Elena",
+    "Esquina",
+    "Goya",
+    "Puerto Pilcomayo"
+   ],
    "puntos": [
     {
      "fecha": "2026-12-25",
@@ -1576,6 +1694,14 @@
    "dato": "2026-12-24",
    "altura": 5.69,
    "sube": true,
+   "mira": [
+    "Paraná",
+    "Santa Fe",
+    "Hernandarias",
+    "La Paz",
+    "Reconquista",
+    "Puerto Pilcomayo"
+   ],
    "puntos": [
     {
      "fecha": "2026-12-25",
@@ -1674,6 +1800,14 @@
    "dato": "2026-12-24",
    "altura": 5.15,
    "sube": false,
+   "mira": [
+    "Diamante",
+    "Paraná",
+    "Santa Fe",
+    "Santa Elena",
+    "Esquina",
+    "Puerto Pilcomayo"
+   ],
    "puntos": [
     {
      "fecha": "2026-12-25",
@@ -1772,6 +1906,14 @@
    "dato": "2026-12-24",
    "altura": 4.95,
    "sube": false,
+   "mira": [
+    "San Lorenzo / Pto. Gral. San Martín",
+    "Victoria",
+    "Diamante",
+    "Santa Fe",
+    "Santa Elena",
+    "Puerto Pilcomayo"
+   ],
    "puntos": [
     {
      "fecha": "2026-12-25",
@@ -1870,6 +2012,14 @@
    "dato": "2026-12-24",
    "altura": 4.15,
    "sube": false,
+   "mira": [
+    "Rosario",
+    "San Lorenzo / Pto. Gral. San Martín",
+    "Victoria",
+    "Paraná",
+    "Hernandarias",
+    "Puerto Pilcomayo"
+   ],
    "puntos": [
     {
      "fecha": "2026-12-25",
@@ -1968,6 +2118,14 @@
    "dato": "2026-12-24",
    "altura": 3.84,
    "sube": false,
+   "mira": [
+    "Villa Constitución",
+    "Rosario",
+    "San Lorenzo / Pto. Gral. San Martín",
+    "Diamante",
+    "Santa Fe",
+    "Puerto Pilcomayo"
+   ],
    "puntos": [
     {
      "fecha": "2026-12-25",
@@ -2066,6 +2224,14 @@
    "dato": "2026-12-24",
    "altura": 3.5,
    "sube": false,
+   "mira": [
+    "San Nicolás",
+    "Villa Constitución",
+    "Rosario",
+    "Victoria",
+    "Paraná",
+    "Puerto Pilcomayo"
+   ],
    "puntos": [
     {
      "fecha": "2026-12-25",
@@ -2164,6 +2330,14 @@
    "dato": "2026-12-24",
    "altura": 2.91,
    "sube": false,
+   "mira": [
+    "Ramallo",
+    "San Nicolás",
+    "Villa Constitución",
+    "San Lorenzo / Pto. Gral. San Martín",
+    "Diamante",
+    "Puerto Pilcomayo"
+   ],
    "puntos": [
     {
      "fecha": "2026-12-25",
@@ -2262,6 +2436,14 @@
    "dato": "2026-12-24",
    "altura": 2.68,
    "sube": false,
+   "mira": [
+    "San Pedro",
+    "Ramallo",
+    "San Nicolás",
+    "Rosario",
+    "Victoria",
+    "Puerto Pilcomayo"
+   ],
    "puntos": [
     {
      "fecha": "2026-12-25",

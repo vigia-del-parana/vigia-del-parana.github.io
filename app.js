@@ -134,7 +134,27 @@ function entradasTxt(M, estId){
   if(!nom.length) return "este mismo puerto";
   return nom.length>1? nom.slice(0,-1).join(", ")+" y "+nom[nom.length-1] : nom[0];
 }
+// Proyección ya calculada en el servidor (data/proyeccion.json, método nuevo). Vale si se hizo con el dato de hoy
+// o con un día de diferencia; si falta o quedó vieja, devuelve null y se usa el cálculo de modelo.json.
+function proyServidor(estId){
+  var P=D.proy&&D.proy.estaciones?D.proy.estaciones[String(estId)]:null;
+  if(!P||!P.puntos||!P.dato) return null;
+  var d=serieMap(estId); if(!d) return null;
+  var t=d.last, h0=d.m[t]; if(h0==null||Math.abs(daysBetween(P.dato,t))>1) return null;
+  var out=[];
+  P.puntos.forEach(function(p){ if(p.fecha>t&&p.central!=null) out.push({h0:h0, fecha:p.fecha, central:p.central, min:p.min, max:p.max, sube:!!P.sube}); });
+  return out.length>=7?out:null;
+}
+// ¿la proyección de este puerto sale del método nuevo?
+function usaProyServidor(estId){ return !!proyServidor(estId); }
+// puertos de aguas arriba que mira el cálculo, en palabras
+function miraTxt(estId){
+  if(usaProyServidor(estId)){ var nom=(D.proy.estaciones[String(estId)].mira||[]).slice();
+    return nom.length>1? nom.slice(0,-1).join(", ")+" y "+nom[nom.length-1] : nom.length?nom[0]:"este mismo puerto"; }
+  return entradasTxt(D.modelo&&D.modelo.estaciones?D.modelo.estaciones[String(estId)]:null, estId);
+}
 function projectStationRaw(estId){
+  var ps=proyServidor(estId); if(ps) return ps;
   var M=D.modelo&&D.modelo.estaciones?D.modelo.estaciones[String(estId)]:null;
   if(!M||!M.w||!M.entradas) return null;
   var d=serieMap(estId); if(!d) return null;
@@ -203,8 +223,9 @@ function load(){
     fetch("data/zonas.geojson"+v,nc).then(function(r){return r.json();}),
     fetch("data/alturas.json"+v,nc).then(function(r){return r.json();}).catch(function(){return null;}),
     fetch("data/contexto.json"+v,nc).then(function(r){return r.json();}).catch(function(){return null;}),
-    fetch("data/modelo.json"+v,nc).then(function(r){return r.json();}).catch(function(){return null;})
-  ]).then(function(r){ D.est=r[0].estaciones; D.zonas=r[1]; D.alturas=r[2]; D.ctx=r[3]; D.modelo=r[4]; });
+    fetch("data/modelo.json"+v,nc).then(function(r){return r.json();}).catch(function(){return null;}),
+    fetch("data/proyeccion.json"+v,nc).then(function(r){return r.json();}).catch(function(){return null;})
+  ]).then(function(r){ D.est=r[0].estaciones; D.zonas=r[1]; D.alturas=r[2]; D.ctx=r[3]; D.modelo=r[4]; D.proy=r[5]; });
 }
 
 /* ---------- ubicación ---------- */
@@ -374,8 +395,8 @@ function render(){
     else if(sl<=-0.005){ lines.push(ritmoTxt(sl)+"El próximo umbral es "+next[0]+" ("+fmt(next[1])+" m)."); }
     else { lines.push("Está estable. El próximo umbral es "+next[0]+" ("+fmt(next[1])+" m), "+Math.round((next[1]-h)*100)+" cm más arriba."); }
   } else lines.push("El río llegó al nivel Salida de tu zona ("+fmt(t.s)+" m).");
-  if(proj){ var M=D.modelo.estaciones[String(z.estacion)], pl=proj[proj.length-1], pk=proj.reduce(function(m,p){return p.central>m.central?p:m;},proj[0]);
-    if(!dv) lines.push("Proyección Vigía a "+proj.length+" días (según cómo viene el río en "+entradasTxt(M,z.estacion)+"): "+fmt(pk.central)+" m hacia el "+dateLabel(pk.fecha)+(pk.max!=null?" (entre "+fmt(pk.min)+" y "+fmt(pk.max)+")":"")+"."); }
+  if(proj){ var pl=proj[proj.length-1], pk=proj.reduce(function(m,p){return p.central>m.central?p:m;},proj[0]);
+    if(!dv) lines.push("Proyección Vigía a "+proj.length+" días (según cómo viene el río en "+miraTxt(z.estacion)+"): "+fmt(pk.central)+" m hacia el "+dateLabel(pk.fecha)+(pk.max!=null?" (entre "+fmt(pk.min)+" y "+fmt(pk.max)+")":"")+"."); }
   if(dv) lines.push(porQueDifiere(dv)+" Por eso esta semana la Proyección Vigía se muestra en gris: guiate por el INA.");
   lines.push("Niveles oficiales en "+e.nombre+": alerta "+fmt(e.alerta)+" m · evacuación "+fmt(e.evac)+" m."+(e.evac_nota?" "+e.evac_nota:""));
   if(fcFuture.length){ var fp=fcFuture[fcFuture.length-1]; lines.push("Pronóstico del INA para el "+dateLabel(fp.fecha)+": "+fmt(fp.central)+" m"+(fp.max!=null?" (hasta "+fmt(fp.max)+" m)":"")+"."); }
@@ -409,14 +430,14 @@ function renderProj(proj,dv,z,e){
   var box=$("projCard");
   if(!proj){ box.hidden=true; return; }
   box.hidden=false; box.className="projcard"+(dv?" apagado":"");
-  var M=D.modelo.estaciones[String(z.estacion)];
   var pk=puntoDestacado(proj,dv);
   $("projVal").innerHTML=""; $("projVal").appendChild(document.createTextNode(fmt(pk.central)+" m"));
   var sm=document.createElement("small"); sm.textContent="hacia el "+dateLabel(pk.fecha); $("projVal").appendChild(sm);
   $("projRango").textContent= pk.max!=null ? "Con su margen de error, entre "+fmt(pk.min)+" y "+fmt(pk.max)+" m." : "";
   $("projCmp").textContent=CMP_INA; $("projCmp").hidden=!CMP_INA;
   $("projComo").textContent= dv ? porQueDifiere(dv)+" Por eso esta semana se muestra en gris: guiate por el INA."
-    : "Mira cuánto subió o bajó el río en las últimas dos semanas en "+entradasTxt(M,z.estacion)+" y, con lo que pasó "+(D.modelo.desde?"desde "+D.modelo.desde.slice(0,4):"en los últimos "+(D.modelo.anios||3)+" años")+", estima cómo sigue en el puerto de "+e.nombre+". No es un pronóstico oficial: cuando el INA publica, vale el del INA.";
+    : usaProyServidor(z.estacion) ? "Mira cuánto subió o bajó el río en las últimas semanas en "+e.nombre+" y aguas arriba ("+miraTxt(z.estacion)+"), busca los días parecidos a hoy "+(D.proy.desde?"desde "+D.proy.desde.slice(0,4):"de las últimas décadas")+" y, con lo que hizo el río después, estima cómo sigue en el puerto de "+e.nombre+". No es un pronóstico oficial: cuando el INA publica, vale el del INA."
+    : "Mira cuánto subió o bajó el río en las últimas dos semanas en "+miraTxt(z.estacion)+" y, con lo que pasó "+(D.modelo&&D.modelo.desde?"desde "+D.modelo.desde.slice(0,4):"en los últimos "+((D.modelo&&D.modelo.anios)||3)+" años")+", estima cómo sigue en el puerto de "+e.nombre+". No es un pronóstico oficial: cuando el INA publica, vale el del INA.";
 }
 function renderDamsMini(){
   var box=$("damsMiniList"); box.textContent=""; var list=(D.ctx&&D.ctx.represas)||[];

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Proyección Vigía, método nuevo (propuesta de diciembre de 2026, todavía sin publicar).
+"""Proyección Vigía, método nuevo (diciembre de 2026).
 
 Qué hace
   Para cada puerto del Paraná estima cuánto va a cambiar su altura en los próximos 1 a 15 días.
@@ -14,9 +14,11 @@ Qué hace
   desbordó al valle; por eso sigue mejor los saltos de una crecida.
 
 Por qué se calcula acá y no en el celular
-  El modelo ocupa demasiado para mandarlo a cada celular. Este programa corre una vez por día
-  en GitHub (el INA publica un dato por día), y deja en data/proyeccion.json solo los números
-  ya calculados. Si ese archivo falta o queda viejo, la app sigue usando data/modelo.json.
+  El modelo ocupa demasiado para mandarlo a cada celular. Este programa corre en GitHub
+  (.github/workflows/proyeccion.yml) y deja en data/proyeccion.json solo los números ya
+  calculados. Se lo llama seguido, pero si el INA no publicó un dato nuevo termina en
+  «sin cambios» sin recalcular. Si ese archivo falta o queda viejo, la app sigue usando
+  data/modelo.json.
 
 Modos
   python scripts/proyectar.py            calcula la proyección de hoy  -> data/proyeccion.json
@@ -156,7 +158,9 @@ def proyectar(est, S, d0):
     par = sorted([e for e in est if e.get("rio", "").startswith("Paraná")], key=lambda e: e["orden"])
     pil = next((e["id"] for e in est if e["nombre"] == "Puerto Pilcomayo"), None)
     errs = json.load(open(os.path.join(ROOT, "data/proyeccion_error.json"), encoding="utf-8"))["estaciones"]
-    out = {}
+    ruta = os.path.join(ROOT, "data/proyeccion.json")
+    nombre = {x["id"]: x["nombre"] for x in est}
+    todo = []
     for e in par:
         info = errs.get(str(e["id"]))
         if not info or not info.get("usar"):
@@ -167,6 +171,19 @@ def proyectar(est, S, d0):
         t = int(ult[-1]); fecha_t = d0 + dt.timedelta(days=t)
         if (dt.date.today() - fecha_t).days > 3 or np.isnan(hd[t - 7]):
             continue                      # sin dato reciente no se proyecta
+        todo.append((e, info, hd, t, fecha_t))
+    # si el INA no publicó nada nuevo desde la última corrida, no hace falta recalcular
+    try:
+        previo = json.load(open(ruta, encoding="utf-8"))["estaciones"]
+    except Exception:
+        previo = None
+    if previo is not None and len(sys.argv) < 2 and set(previo) == {str(x[0]["id"]) for x in todo} and all(
+            previo[str(e["id"])].get("dato") == f.isoformat() and previo[str(e["id"])].get("altura") == round(float(hd[t]), 2)
+            and "mira" in previo[str(e["id"])] for e, _, hd, t, f in todo):
+        print("sin cambios: el INA no publicó datos nuevos", file=sys.stderr)
+        return
+    out = {}
+    for e, info, hd, t, fecha_t in todo:
         T, X, Y, _ = tabla(S, e, par, pil)
         x0 = entradas(S, e, par, pil, np.array([t]))
         sube = bool(hd[t] - hd[t - 7] > SUBE_7D)
@@ -178,12 +195,13 @@ def proyectar(est, S, d0):
             c = float(hd[t] + g.predict(x0)[0]); er = interp(tab, k)
             pts.append({"fecha": (fecha_t + dt.timedelta(days=k)).isoformat(), "central": round(c, 2),
                         "min": round(c - er, 2) if er is not None else None, "max": round(c + er, 2) if er is not None else None})
-        out[str(e["id"])] = {"nombre": e["nombre"], "dato": fecha_t.isoformat(), "altura": round(float(hd[t]), 2), "sube": sube, "puntos": pts}
+        mira = [nombre[i] for i in grupo(e, par, pil)[0] if i != e["id"] and i in nombre]
+        out[str(e["id"])] = {"nombre": e["nombre"], "dato": fecha_t.isoformat(), "altura": round(float(hd[t]), 2), "sube": sube, "mira": mira, "puntos": pts}
         print(f'{e["nombre"]:24s} hoy {hd[t]:.2f} -> 7 días {pts[6]["central"]:.2f} | 15 días {pts[14]["central"]:.2f}', file=sys.stderr, flush=True)
     doc = {"generado": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"), "metodo": "árboles (gradient boosting) sobre alturas del INA desde 1970",
-           "nota": "Proyección Vigía ya calculada, por puerto: 'puntos' trae la altura estimada (central) y su banda (min, max) para cada uno de los próximos 15 días a partir de 'dato'. Solo figuran los puertos donde este método le gana al de modelo.json al probarlo contra el pasado; en el resto la app sigue con modelo.json.",
-           "estaciones": out}
-    json.dump(doc, open(os.path.join(ROOT, "data/proyeccion.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+           "nota": "Proyección Vigía ya calculada, por puerto: 'puntos' trae la altura estimada (central) y su banda (min, max) para cada uno de los próximos 15 días a partir de 'dato'; 'mira' son los puertos de aguas arriba que entran al cálculo. Solo figuran los puertos donde este método le gana al de modelo.json al probarlo contra el pasado; en el resto la app sigue con modelo.json.",
+           "desde": d0.isoformat(), "estaciones": out}
+    json.dump(doc, open(ruta, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("proyeccion.json escrito:", len(out), "puertos", file=sys.stderr)
 
 
