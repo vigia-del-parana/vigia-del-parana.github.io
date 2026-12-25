@@ -26,11 +26,13 @@ jobs:
       - run: pip install numpy scikit-learn
       - name: Calcular la proyección con las alturas del INA
         run: python scripts/proyectar.py
+      - name: Anotar en el registro interno lo estimado y lo que pasó de verdad
+        run: python scripts/registro.py
       - name: Publicar
         run: |
           git config user.name "vigia-bot"
           git config user.email "vigia-bot@users.noreply.github.com"
-          git add data/proyeccion.json
+          git add data/proyeccion.json data/registro_proyeccion.json data/registro_resumen.json
           git diff --cached --quiet && echo "sin cambios" && exit 0
           git commit -m "datos: proyección $(date -u +'%Y-%m-%d %H:%M') UTC"
           git pull --rebase origin main
