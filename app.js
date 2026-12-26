@@ -81,6 +81,34 @@ function estimadoDe(id,last){
   if(isNaN(t) || Date.now()-t>30*3600000) return null;
   return es;
 }
+<<<<<<< HEAD
+=======
+/* Al abrir la app, el celular le pide la última lectura al sensor automático del INA, para que el
+   número principal esté al día aunque la actualización programada se haya atrasado. Si no hay
+   conexión o el INA no responde, queda el estimado que ya venía en los datos. */
+var SENS_TRY={};
+function refrescarSensor(id,last){
+  if(!D.alturas||typeof fetch!=="function") return;
+  var it=null; D.alturas.estaciones.forEach(function(x){ if(x.id===id) it=x; });
+  var sn=it&&it.sensor; if(!sn||sn.base_fecha!==last[0]||last[0]>=todayStr()) return;
+  if(SENS_TRY[id] && Date.now()-SENS_TRY[id]<10*60000) return;
+  SENS_TRY[id]=Date.now();
+  var dia=function(ms){ return new Date(ms).toISOString().slice(0,10); };
+  var u="https://alerta.ina.gob.ar/a5/getObservaciones?tipo=puntual&series_id="+sn.serie_id+"&timestart="+dia(Date.now()-36*3600000)+"&timeend="+dia(Date.now()+24*3600000)+"&format=csvless&no_id=true";
+  fetch(u,{cache:"no-store"}).then(function(r){ if(!r.ok) throw new Error("ina"); return r.text(); }).then(function(txt){
+    var obs=[]; txt.split("\n").forEach(function(l){ var p=l.trim().split(","), t=Date.parse(p[0]), v=parseFloat(p[2]); if(!isNaN(t)&&!isNaN(v)) obs.push([t,v]); });
+    if(!obs.length) return;
+    obs.sort(function(a,b){return a[0]-b[0];});
+    var t=obs[obs.length-1][0], ult=obs.slice(-3).map(function(o){return o[1];}).sort(function(a,b){return a-b;}), v=ult[Math.floor(ult.length/2)];
+    var baseT=Date.parse(sn.base_fecha+"T03:00:00Z"), cambio=Math.round((v-sn.base_sensor)*100)/100;
+    if(t-baseT<6*3600000 || Date.now()-t>12*3600000 || t>Date.now()+3600000 || Math.abs(cambio)>1) return;
+    var loc=new Date(t-3*3600000).toISOString(), fecha=loc.slice(0,10), hora=loc.slice(11,16);
+    var prev=it.estimado; if(prev && prev.base_fecha===sn.base_fecha && (prev.fecha+" "+prev.hora)>=(fecha+" "+hora)) return;
+    it.estimado={valor:Math.round((sn.base_valor+cambio)*100)/100,cambio:cambio,fecha:fecha,hora:hora,base_fecha:sn.base_fecha,base_valor:sn.base_valor,sensor:sn.nombre};
+    render();
+  }).catch(function(){});
+}
+>>>>>>> main
 function serieOf(id){ if(!D.alturas) return null; for(var i=0;i<D.alturas.estaciones.length;i++){ if(D.alturas.estaciones[i].id===id) return D.alturas.estaciones[i].serie; } return null; }
 function cityZone(e){ // zona genérica de una ciudad a partir de niveles oficiales
   var a=e.alerta, ev=e.evac;
@@ -363,6 +391,7 @@ function render(){
   }
   var last=serie[serie.length-1], hOf=last[1], estim=estimadoDe(z.estacion,last), h=estim?estim.valor:hOf, sl=slope(serie,8), d1=valueDaysAgo(serie,1), d7=valueDaysAgo(serie,7);
   var lvlNow=levelOf(h,t);
+  refrescarSensor(z.estacion,last);
   var fc=(D.ctx&&D.ctx.pronosticos&&D.ctx.pronosticos[String(z.estacion)])||null;
   var today=todayStr();
   var fcFuture=(fc&&fc.puntos?fc.puntos:[]).filter(function(p){return p.fecha>=today;});
