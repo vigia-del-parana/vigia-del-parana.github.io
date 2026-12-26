@@ -37,12 +37,8 @@ def fetch(serie_id, start, end, marea=False):
 def estimar(sensor, serie):
     """Cuando el INA todavía no publicó la altura oficial, estima la de ahora con un sensor
     automático cercano (también del INA): último dato oficial + lo que cambió el sensor desde
-<<<<<<< HEAD
-    ese momento. Devuelve None si no se puede calcular con confianza."""
-=======
     ese momento. Devuelve (base, estimado): "base" es lo que necesita el celular para pedirle la
     lectura al sensor al abrir la app; "estimado" es None si no se puede calcular con confianza."""
->>>>>>> main
     ult_fecha, ult_valor = serie[-1]
     base_t = dt.datetime.fromisoformat(ult_fecha + "T03:00:00+00:00")   # 00 h de Argentina
     ahora = dt.datetime.now(dt.timezone.utc)
@@ -61,21 +57,6 @@ def estimar(sensor, serie):
         except (ValueError, IndexError):
             continue
     if not obs:
-<<<<<<< HEAD
-        return None
-    obs.sort()
-    base = min(obs, key=lambda o: abs(o[0] - base_t))
-    t, v = obs[-1]
-    if abs(base[0] - base_t) > dt.timedelta(hours=3):     # el sensor no midió cerca del dato oficial
-        return None
-    if t - base_t < dt.timedelta(hours=6) or ahora - t > dt.timedelta(hours=12) or t > ahora + dt.timedelta(hours=1):
-        return None
-    cambio = round(v - base[1], 2)
-    if abs(cambio) > 1.0:                                  # salto raro: mejor no estimar
-        return None
-    local = t - dt.timedelta(hours=3)
-    return {"valor": round(ult_valor + cambio, 2), "cambio": cambio, "fecha": local.date().isoformat(),
-=======
         return None, None
     obs.sort()
     # se usa la mediana de varias lecturas para que una lectura suelta mal tomada no mueva el número
@@ -96,7 +77,6 @@ def estimar(sensor, serie):
         return info, None
     local = t - dt.timedelta(hours=3)
     return info, {"valor": round(ult_valor + cambio, 2), "cambio": cambio, "fecha": local.date().isoformat(),
->>>>>>> main
             "hora": local.strftime("%H:%M"), "base_fecha": ult_fecha, "base_valor": ult_valor,
             "sensor": sensor["nombre"]}
 
@@ -120,13 +100,9 @@ def main():
             item = {"id": e["id"], "serie": serie, "ok": True}
             if e.get("sensor"):
                 try:
-<<<<<<< HEAD
-                    est_ = estimar(e["sensor"], serie)
-=======
                     info_, est_ = estimar(e["sensor"], serie)
                     if info_:
                         item["sensor"] = info_
->>>>>>> main
                     if est_:
                         item["estimado"] = est_
                 except Exception as ex2:

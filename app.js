@@ -81,8 +81,6 @@ function estimadoDe(id,last){
   if(isNaN(t) || Date.now()-t>30*3600000) return null;
   return es;
 }
-<<<<<<< HEAD
-=======
 /* Al abrir la app, el celular le pide la última lectura al sensor automático del INA, para que el
    número principal esté al día aunque la actualización programada se haya atrasado. Si no hay
    conexión o el INA no responde, queda el estimado que ya venía en los datos. */
@@ -108,7 +106,6 @@ function refrescarSensor(id,last){
     render();
   }).catch(function(){});
 }
->>>>>>> main
 function serieOf(id){ if(!D.alturas) return null; for(var i=0;i<D.alturas.estaciones.length;i++){ if(D.alturas.estaciones[i].id===id) return D.alturas.estaciones[i].serie; } return null; }
 function cityZone(e){ // zona genérica de una ciudad a partir de niveles oficiales
   var a=e.alerta, ev=e.evac;
