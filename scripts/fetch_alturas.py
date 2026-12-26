@@ -34,6 +34,44 @@ def fetch(serie_id, start, end, marea=False):
             serie[fecha] = v
     return sorted(serie.items())
 
+def estimar(sensor, serie):
+    """Cuando el INA todavía no publicó la altura oficial, estima la de ahora con un sensor
+    automático cercano (también del INA): último dato oficial + lo que cambió el sensor desde
+    ese momento. Devuelve None si no se puede calcular con confianza."""
+    ult_fecha, ult_valor = serie[-1]
+    base_t = dt.datetime.fromisoformat(ult_fecha + "T03:00:00+00:00")   # 00 h de Argentina
+    ahora = dt.datetime.now(dt.timezone.utc)
+    q = urllib.parse.urlencode({"tipo": "puntual", "series_id": sensor["serie_id"],
+                                "timestart": (base_t - dt.timedelta(days=1)).date().isoformat(),
+                                "timeend": (ahora + dt.timedelta(days=1)).date().isoformat(),
+                                "format": "csvless", "no_id": "true"})
+    req = urllib.request.Request(BASE + "?" + q, headers={"User-Agent": "VigiaDelParana/1.0 (app comunitaria; github.com)"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        txt = r.read().decode("utf-8", "replace")
+    obs = []
+    for line in txt.splitlines():
+        parts = line.strip().split(",")
+        try:
+            obs.append((dt.datetime.fromisoformat(parts[0].replace("Z", "+00:00")), float(parts[2])))
+        except (ValueError, IndexError):
+            continue
+    if not obs:
+        return None
+    obs.sort()
+    base = min(obs, key=lambda o: abs(o[0] - base_t))
+    t, v = obs[-1]
+    if abs(base[0] - base_t) > dt.timedelta(hours=3):     # el sensor no midió cerca del dato oficial
+        return None
+    if t - base_t < dt.timedelta(hours=6) or ahora - t > dt.timedelta(hours=12) or t > ahora + dt.timedelta(hours=1):
+        return None
+    cambio = round(v - base[1], 2)
+    if abs(cambio) > 1.0:                                  # salto raro: mejor no estimar
+        return None
+    local = t - dt.timedelta(hours=3)
+    return {"valor": round(ult_valor + cambio, 2), "cambio": cambio, "fecha": local.date().isoformat(),
+            "hora": local.strftime("%H:%M"), "base_fecha": ult_fecha, "base_valor": ult_valor,
+            "sensor": sensor["nombre"]}
+
 def main():
     est = json.load(open(os.path.join(ROOT, "data/estaciones.json"), encoding="utf-8"))["estaciones"]
     prev_path = os.path.join(ROOT, "data/alturas.json")
@@ -51,7 +89,15 @@ def main():
             serie = fetch(e["serie_id"], start, end, e.get("marea", False))
             if not serie:
                 raise RuntimeError("sin datos")
-            out.append({"id": e["id"], "serie": serie, "ok": True})
+            item = {"id": e["id"], "serie": serie, "ok": True}
+            if e.get("sensor"):
+                try:
+                    est_ = estimar(e["sensor"], serie)
+                    if est_:
+                        item["estimado"] = est_
+                except Exception as ex2:
+                    print("  sensor", e["nombre"], "sin estimar:", ex2)
+            out.append(item)
         except Exception as ex:
             fallos.append(f'{e["nombre"]}: {ex}')
             p = prev.get(e["id"])

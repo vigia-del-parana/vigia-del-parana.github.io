@@ -69,6 +69,18 @@ function km(a,b){ var dx=(b[1]-a[1])*Math.cos(a[0]*Math.PI/180)*111.32, dy=(b[0]
 function pointInRing(lng,lat,ring){ var inside=false; for(var i=0,j=ring.length-1;i<ring.length;j=i++){ var xi=ring[i][0],yi=ring[i][1],xj=ring[j][0],yj=ring[j][1]; if(((yi>lat)!==(yj>lat)) && (lng < (xj-xi)*(lat-yi)/(yj-yi)+xi)) inside=!inside; } return inside; }
 function pointInFeature(lng,lat,f){ var g=f.geometry, polys=g.type==="Polygon"?[g.coordinates]:g.coordinates; for(var i=0;i<polys.length;i++){ if(pointInRing(lng,lat,polys[i][0])){ var hole=false; for(var h=1;h<polys[i].length;h++){ if(pointInRing(lng,lat,polys[i][h])) hole=true; } if(!hole) return true; } } return false; }
 function estById(id){ for(var i=0;i<D.est.length;i++){ if(D.est[i].id===id) return D.est[i]; } return null; }
+/* Altura estimada con un sensor automático cercano, para cuando el INA todavía no publicó la oficial.
+   Vale mientras el último dato oficial no sea el de hoy y la lectura del sensor tenga menos de
+   30 horas: así el número principal no queda viejo. Apenas el INA publica, vuelve el oficial. */
+function estimadoDe(id,last){
+  if(!D.alturas) return null;
+  var it=null; D.alturas.estaciones.forEach(function(x){ if(x.id===id) it=x; });
+  var es=it&&it.estimado; if(!es||es.valor==null||es.base_fecha!==last[0]||!(es.fecha>last[0])) return null;
+  if(last[0]>=todayStr()) return null;
+  var t=new Date(es.fecha+"T"+(es.hora||"00:00")+":00-03:00").getTime();
+  if(isNaN(t) || Date.now()-t>30*3600000) return null;
+  return es;
+}
 function serieOf(id){ if(!D.alturas) return null; for(var i=0;i<D.alturas.estaciones.length;i++){ if(D.alturas.estaciones[i].id===id) return D.alturas.estaciones[i].serie; } return null; }
 function cityZone(e){ // zona genérica de una ciudad a partir de niveles oficiales
   var a=e.alerta, ev=e.evac;
@@ -345,11 +357,11 @@ function render(){
   $("lblPuerto").textContent="Puerto de "+e.nombre+(z.generica?"":" · tu zona: "+z.nombre);
   $("chartLbl").textContent="Puerto de "+e.nombre+(z.generica?"":" · tu zona");
   if(!serie||!serie.length){
-    $("hNow").innerHTML="–<span>m</span>"; $("hDelta").textContent="Todavía no hay mediciones cargadas para este puerto."; $("margen").textContent="";
+    $("hNow").innerHTML="–<span>m</span>"; $("hDelta").textContent="Todavía no hay mediciones cargadas para este puerto."; $("hEstim").hidden=true; $("margen").textContent="";
     $("estado").className="status"; $("lvlName").textContent="Sin datos"; $("lvlTag").textContent="";
     $("lines").textContent=""; $("gaugeSvg").textContent=""; $("gaugeLvls").textContent=""; $("chart").textContent=""; $("projCard").hidden=true; ["t24","t7","tileInaVal","tileVigiaVal"].forEach(function(i){ $(i).textContent="–"; }); $("tileInaSub").textContent=""; $("tileVigiaSub").textContent=""; renderTodo(0,z); renderDamsMini(); renderUp(e); renderDams(); renderFc(z.estacion,e); renderNews(); renderAportes(z,e,null,null); return;
   }
-  var last=serie[serie.length-1], h=last[1], sl=slope(serie,8), d1=valueDaysAgo(serie,1), d7=valueDaysAgo(serie,7);
+  var last=serie[serie.length-1], hOf=last[1], estim=estimadoDe(z.estacion,last), h=estim?estim.valor:hOf, sl=slope(serie,8), d1=valueDaysAgo(serie,1), d7=valueDaysAgo(serie,7);
   var lvlNow=levelOf(h,t);
   var fc=(D.ctx&&D.ctx.pronosticos&&D.ctx.pronosticos[String(z.estacion)])||null;
   var today=todayStr();
@@ -357,17 +369,30 @@ function render(){
   PROJ_MEMO={}; var proj=e.marea?null:projectStation(z.estacion);
   // si se contradice con el INA, la Proyección Vigía se muestra entera pero en gris, y los textos dicen que manda el INA
   var dv=divergenciaINA(proj,fcFuture);
-  CMP_INA=compararINA(proj,fcFuture,fc,serie,h,dv);
+  CMP_INA=compararINA(proj,fcFuture,fc,serie,hOf,dv);
   if(e.marea) sl=0;   // Delta inferior y Río de la Plata: la altura sigue a la marea y al viento, no a una tendencia
   var projPeak=proj?proj.reduce(function(m,p){return Math.max(m,p.central);},-Infinity):-Infinity;
   var peak=Math.max(proj?projPeak:h+Math.max(sl,0)*HORIZONTE, fcFuture.reduce(function(m,p){return Math.max(m,p.central);},-Infinity));
   var lvlOut=levelOf(peak,t);
   $("estado").className="status lvl-"+LVL[lvlNow].id;
   $("lvlName").textContent=LVL[lvlNow].nombre;
-  $("lvlTag").textContent= lvlOut>lvlNow ? "Próximos días: "+LVL[lvlOut].nombre : "Nivel actual";
+  $("lvlTag").textContent= lvlOut>lvlNow ? "Próximos días: "+LVL[lvlOut].nombre : estim ? "Nivel estimado" : "Nivel actual";
   $("hNow").innerHTML=fmt(h)+"<span>m</span>"; $("hNow").className="big num"+(fmt(h).length>4?" largo":"");
-  $("hDelta").textContent="Dato del "+dateLabel(last[0])+" · niveles de tu zona";
-  var dd1=d1!=null?h-d1:null, dd7=d7!=null?h-d7:null;
+  var atrasoDato=daysBetween(last[0],todayStr()), hEst=$("hEstim");
+  if(estim){
+    $("hDelta").textContent="Estimado "+(estim.fecha===todayStr()?"hoy":"el "+dateLabel(estim.fecha))+" a las "+estim.hora.replace(/^0/,"")+" · niveles de tu zona";
+    var cc=Math.round(estim.cambio*100);
+    hEst.textContent="El último dato oficial del INA es del "+dateLabel(last[0])+" ("+fmt(hOf)+" m). Este número es una estimación: el sensor automático "+estim.sensor+" "+(cc>0?"subió "+cc+" cm":cc<0?"bajó "+(-cc)+" cm":"no cambió")+" desde entonces. Puede diferir unos centímetros del dato oficial.";
+    hEst.hidden=false;
+  } else if(atrasoDato>=2){
+    $("hDelta").textContent="Último dato del INA: "+dateLabel(last[0])+" (hace "+atrasoDato+" días) · niveles de tu zona";
+    hEst.textContent="El INA todavía no publicó uno nuevo. La altura de hoy puede ser distinta.";
+    hEst.hidden=false;
+  } else {
+    $("hDelta").textContent="Dato del "+dateLabel(last[0])+" · niveles de tu zona";
+    hEst.hidden=true; hEst.textContent="";
+  }
+  var dd1=d1!=null?hOf-d1:null, dd7=d7!=null?hOf-d7:null;
   $("t24").textContent=cm(dd1); $("t24").className="t-val num"+(dd1>0.005?" up":dd1<-0.005?" down":"");
   $("t7").textContent=cm(dd7); $("t7").className="t-val num"+(dd7>0.005?" up":dd7<-0.005?" down":"");
   var lines=[];
@@ -409,7 +434,7 @@ function render(){
     sig.textContent = bc>=0.3 ? "Aguas arriba viene agua: "+best.nombre+(best.rio!==e.rio?" (río "+best.rio+")":"")+" subió "+Math.round(bc*100)+" cm en 7 días. Ese pulso llega a tu ciudad días después." : "Aguas arriba sin cambios grandes: el puerto que más varió fue "+best.nombre+(best.rio!==e.rio?" (río "+best.rio+")":"")+", "+cm(bc)+" en 7 días."; box.appendChild(sig); }
   drawGauge(h,t,e,lvlNow,next); CHART_ARGS=[serie,fc,t,e.marea?null:sl,proj,dv]; drawChart.apply(null,CHART_ARGS);
   renderTiles(fcFuture,proj,dv,e,z); renderProj(proj,dv,z,e);
-  renderTodo(lvlNow,z); renderDamsMini(); renderUp(e); renderDams(); renderFc(z.estacion,e); renderNews(); renderAportes(z,e,h,last[0]);
+  renderTodo(lvlNow,z); renderDamsMini(); renderUp(e); renderDams(); renderFc(z.estacion,e); renderNews(); renderAportes(z,e,hOf,last[0]);
 }
 var CHART_ARGS=null, CMP_INA="";
 function renderTiles(fcFuture,proj,dv,e,z){

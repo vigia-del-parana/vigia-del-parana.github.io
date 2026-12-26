@@ -322,7 +322,8 @@
    "provincia": "Santa Fe",
    "orden": 19.0,
    "fuente": "INA / Prefectura Naval Argentina",
-   "serie_id": 30
+   "serie_id": 30,
+   "sensor": {"serie_id": 34093, "nombre": "de la laguna Setúbal (La Guardia)"}
   },
   {
    "id": 29,
@@ -336,7 +337,8 @@
    "provincia": "Entre Ríos",
    "orden": 19.5,
    "fuente": "INA / Prefectura Naval Argentina",
-   "serie_id": 29
+   "serie_id": 29,
+   "sensor": {"serie_id": 29440, "nombre": "del Túnel Subfluvial"}
   },
   {
    "id": 31,
