@@ -1,0 +1,33 @@
+name: Prueba de lectura de Prefectura (solo diagnóstico)
+
+# Solo corre en la rama de trabajo. No toca la app ni los datos publicados.
+on:
+  push:
+    branches: ["claude/project-thread-6uk77l"]
+    paths: [".github/workflows/prueba-prefectura.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bajar la página de alturas de Prefectura
+        run: |
+          mkdir -p diagnostico
+          for u in "https://contenidosweb.prefecturanaval.gob.ar/alturas/" "http://contenidosweb.prefecturanaval.gob.ar/alturas/"; do
+            echo "== $u" >> diagnostico/prefectura.log
+            curl -sS -L -m 60 -A "Mozilla/5.0 (X11; Linux x86_64)" -o diagnostico/prefectura.html \
+              -w 'codigo %{http_code} bytes %{size_download} tipo %{content_type} ip %{remote_ip}\n' "$u" >> diagnostico/prefectura.log 2>&1 && break || true
+          done
+          cat diagnostico/prefectura.log
+      - name: Guardar el resultado en la rama de trabajo
+        run: |
+          git config user.name "vigia-bot"
+          git config user.email "vigia-bot@users.noreply.github.com"
+          git add diagnostico
+          git commit -m "diagnóstico: lectura de Prefectura desde GitHub" || exit 0
+          git push
