@@ -1,6 +1,0 @@
-== https://contenidosweb.prefecturanaval.gob.ar/alturas/
-curl: (28) Connection timed out after 60000 milliseconds
-codigo 000 bytes 0 tipo  ip 
-== http://contenidosweb.prefecturanaval.gob.ar/alturas/
-curl: (28) Connection timed out after 60002 milliseconds
-codigo 000 bytes 0 tipo  ip 

@@ -101,6 +101,7 @@ details.sub>summary{cursor:pointer;color:var(--water);font-weight:600;min-height
 .lvl-normal .st-foot{background:var(--ok-bg)} .lvl-atencion .st-foot{background:var(--warn-bg)} .lvl-preparacion .st-foot{background:var(--alarm-bg)} .lvl-salida .st-foot{background:var(--crit-bg)}
 .margen{font-weight:600;font-size:15.5px;line-height:1.3;min-width:0}
 .hdelta{text-align:center}
+.hestim{margin:10px 0 0;padding:10px 12px;border-radius:14px;background:var(--bg);color:var(--muted);text-align:left;line-height:1.4}
 
 /* Tarjetas chicas */
 .tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
