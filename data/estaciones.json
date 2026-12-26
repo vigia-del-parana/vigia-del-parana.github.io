@@ -126,7 +126,8 @@
    "provincia": "Corrientes",
    "orden": 9.0,
    "fuente": "INA / Prefectura Naval Argentina",
-   "serie_id": 17
+   "serie_id": 17,
+   "sensor": {"serie_id": 6711, "nombre": "de Itatí"}
   },
   {
    "id": 18,
@@ -154,7 +155,8 @@
    "provincia": "Formosa",
    "orden": 10.1,
    "fuente": "INA / Prefectura Naval Argentina",
-   "serie_id": 55
+   "serie_id": 55,
+   "sensor": {"serie_id": 6950, "nombre": "de Puerto Pilcomayo"}
   },
   {
    "id": 57,
@@ -168,7 +170,8 @@
    "provincia": "Formosa",
    "orden": 10.2,
    "fuente": "INA / Prefectura Naval Argentina",
-   "serie_id": 57
+   "serie_id": 57,
+   "sensor": {"serie_id": 6951, "nombre": "del puerto de Formosa"}
   },
   {
    "id": 19,
@@ -238,7 +241,8 @@
    "provincia": "Corrientes",
    "orden": 14.0,
    "fuente": "INA / Prefectura Naval Argentina",
-   "serie_id": 23
+   "serie_id": 23,
+   "sensor": {"serie_id": 32710, "nombre": "de Goya"}
   },
   {
    "id": 24,
@@ -280,7 +284,8 @@
    "provincia": "Entre Ríos",
    "orden": 16.0,
    "fuente": "INA / Prefectura Naval Argentina",
-   "serie_id": 26
+   "serie_id": 26,
+   "sensor": {"serie_id": 32631, "nombre": "de La Paz"}
   },
   {
    "id": 27,
@@ -352,7 +357,8 @@
    "provincia": "Entre Ríos",
    "orden": 20.0,
    "fuente": "INA / Prefectura Naval Argentina",
-   "serie_id": 31
+   "serie_id": 31,
+   "sensor": {"serie_id": 29439, "nombre": "de Diamante"}
   },
   {
    "id": 32,
@@ -367,7 +373,8 @@
    "provincia": "Entre Ríos",
    "orden": 21.0,
    "fuente": "INA / Prefectura Naval Argentina",
-   "serie_id": 32
+   "serie_id": 32,
+   "sensor": {"serie_id": 29438, "nombre": "del riacho Victoria"}
   },
   {
    "id": 33,
@@ -395,7 +402,8 @@
    "provincia": "Santa Fe",
    "orden": 23.0,
    "fuente": "INA / Prefectura Naval Argentina",
-   "serie_id": 34
+   "serie_id": 34,
+   "sensor": {"serie_id": 29435, "nombre": "de Rosario"}
   },
   {
    "id": 35,
@@ -409,7 +417,8 @@
    "provincia": "Santa Fe",
    "orden": 24.0,
    "fuente": "INA / Prefectura Naval Argentina",
-   "serie_id": 35
+   "serie_id": 35,
+   "sensor": {"serie_id": 29436, "nombre": "de Villa Constitución"}
   },
   {
    "id": 36,
@@ -423,7 +432,8 @@
    "provincia": "Buenos Aires",
    "orden": 25.0,
    "fuente": "INA / Prefectura Naval Argentina",
-   "serie_id": 36
+   "serie_id": 36,
+   "sensor": {"serie_id": 29436, "nombre": "de Villa Constitución"}
   },
   {
    "id": 37,
