@@ -235,6 +235,16 @@ function divergenciaINA(proj, fcFuture){
     if(fuera>0.05 && (!peor||fuera>peor.fuera)) peor={fuera:fuera, ina:f, vigia:p}; });
   return peor;
 }
+// ¿El pronóstico del INA quedó atrasado? Tiene 2 días o más y el río ya pasó lo que el INA esperaba para su próxima fecha
+// (subiendo si esperaba suba, bajando si esperaba baja). Devuelve ese punto del INA, o null.
+function inaSuperado(fc, fcFuture, serie, h){
+  if(!fc||!fc.emitido||!fcFuture||!fcFuture.length||daysBetween(fc.emitido,todayStr())<2) return null;
+  var he=null; serie.forEach(function(x){ if(x[0]<=fc.emitido) he=x[1]; });
+  var f=fcFuture[0]; if(he==null||f.central==null) return null;
+  if(f.central>he+0.05 && h>f.central+0.02) return f;
+  if(f.central<he-0.05 && h<f.central-0.02) return f;
+  return null;
+}
 // frase que compara la Proyección Vigía con el INA y dice de qué fecha es el pronóstico del INA
 function compararINA(proj, fcFuture, fc, serie, h, dv){
   if(!proj||!fcFuture||!fcFuture.length) return "";
@@ -246,7 +256,9 @@ function compararINA(proj, fcFuture, fc, serie, h, dv){
   if(fc&&fc.emitido&&daysBetween(fc.emitido,todayStr())>=2){
     var he=null; serie.forEach(function(x){ if(x[0]<=fc.emitido) he=x[1]; });
     var dc=he!=null?Math.round((h-he)*100):0;
-    s+=(s?" ":"")+"El pronóstico del INA es del "+dateLabel(fc.emitido)+(Math.abs(dc)>=3?" y desde ese día el río "+(dc>0?"subió ":"bajó ")+Math.abs(dc)+" cm":"")+"; cuando salga el nuevo, vale ese.";
+    var sup=inaSuperado(fc,fcFuture,serie,h);
+    s+=(s?" ":"")+"El pronóstico del INA es del "+dateLabel(fc.emitido)+(Math.abs(dc)>=3?" y desde ese día el río "+(dc>0?"subió ":"bajó ")+Math.abs(dc)+" cm":"")
+      +(sup?". El río ya "+(h>sup.central?"pasó":"quedó por debajo de")+" lo que el INA esperaba para el "+dateLabel(sup.fecha)+" ("+fmt(sup.central)+" m), así que ese pronóstico quedó atrasado. Cuando el INA publique el nuevo, vale ese.":"; cuando salga el nuevo, vale ese.");
   }
   return s;
 }
@@ -395,6 +407,8 @@ function render(){
   PROJ_MEMO={}; var proj=e.marea?null:projectStation(z.estacion);
   // si se contradice con el INA, la Proyección Vigía se muestra entera pero en gris, y los textos dicen que manda el INA
   var dv=divergenciaINA(proj,fcFuture);
+  // si el pronóstico del INA quedó atrasado (el río ya lo superó), no se pone la Proyección Vigía en gris: se avisa en el texto
+  if(dv && inaSuperado(fc,fcFuture,serie,hOf)) dv=null;
   CMP_INA=compararINA(proj,fcFuture,fc,serie,hOf,dv);
   if(e.marea) sl=0;   // Delta inferior y Río de la Plata: la altura sigue a la marea y al viento, no a una tendencia
   var projPeak=proj?proj.reduce(function(m,p){return Math.max(m,p.central);},-Infinity):-Infinity;
