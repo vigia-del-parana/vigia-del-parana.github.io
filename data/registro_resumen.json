@@ -1,46 +1,46 @@
 {
- "actualizado": "2026-12-27T18:30+00:00",
+ "actualizado": "2026-12-28T16:55+00:00",
  "desde": "2026-10-13",
  "nota": "Resumen del registro interno de la Proyección Vigía. Errores en centímetros: estimado menos real (sesgo negativo = se quedó corta). 'sin_cambio' es suponer que el río queda como estaba. Se separa por método: 'arboles' es el nuevo (desde el 25/12/2026) y 'lineal' el anterior. Los avisos son solo del método que hoy usa cada puerto, y con menos de 8 casos por horizonte no se emiten.",
  "avisos": [
-  "Libertad a 4 días: erra más (226 cm) que suponer que el río no cambia (222 cm).",
-  "Libertad a 7 días: el error real (338 cm) supera bastante a la banda (210 cm). La banda queda chica.",
-  "Libertad a 7 días: erra más (338 cm) que suponer que el río no cambia (332 cm).",
-  "Libertad a 10 días: el error real (436 cm) supera bastante a la banda (247 cm). La banda queda chica.",
-  "Libertad a 10 días: erra más (436 cm) que suponer que el río no cambia (431 cm).",
+  "Libertad a 4 días: erra más (225 cm) que suponer que el río no cambia (223 cm).",
+  "Libertad a 7 días: el error real (335 cm) supera bastante a la banda (210 cm). La banda queda chica.",
+  "Libertad a 7 días: erra más (335 cm) que suponer que el río no cambia (331 cm).",
+  "Libertad a 10 días: el error real (432 cm) supera bastante a la banda (248 cm). La banda queda chica.",
+  "Libertad a 10 días: erra más (432 cm) que suponer que el río no cambia (427 cm).",
   "Libertad a 15 días: el error real (524 cm) supera bastante a la banda (261 cm). La banda queda chica.",
   "Libertad a 15 días: erra más (524 cm) que suponer que el río no cambia (523 cm).",
   "Eldorado a 1 días: el error real (102 cm) supera bastante a la banda (61 cm). La banda queda chica.",
-  "Eldorado a 4 días: el error real (202 cm) supera bastante a la banda (132 cm). La banda queda chica.",
-  "Eldorado a 4 días: erra más (202 cm) que suponer que el río no cambia (194 cm).",
-  "Eldorado a 7 días: el error real (278 cm) supera bastante a la banda (156 cm). La banda queda chica.",
-  "Eldorado a 7 días: erra más (278 cm) que suponer que el río no cambia (271 cm).",
-  "Eldorado a 10 días: el error real (368 cm) supera bastante a la banda (180 cm). La banda queda chica.",
-  "Eldorado a 10 días: erra más (368 cm) que suponer que el río no cambia (364 cm).",
+  "Eldorado a 4 días: el error real (201 cm) supera bastante a la banda (133 cm). La banda queda chica.",
+  "Eldorado a 4 días: erra más (201 cm) que suponer que el río no cambia (195 cm).",
+  "Eldorado a 7 días: el error real (276 cm) supera bastante a la banda (157 cm). La banda queda chica.",
+  "Eldorado a 7 días: erra más (276 cm) que suponer que el río no cambia (271 cm).",
+  "Eldorado a 10 días: el error real (365 cm) supera bastante a la banda (181 cm). La banda queda chica.",
+  "Eldorado a 10 días: erra más (365 cm) que suponer que el río no cambia (361 cm).",
   "Eldorado a 15 días: el error real (428 cm) supera bastante a la banda (193 cm). La banda queda chica.",
-  "Puerto Libertador a 1 días: erra más (78 cm) que suponer que el río no cambia (39 cm).",
-  "Puerto Libertador a 4 días: erra más (152 cm) que suponer que el río no cambia (130 cm).",
-  "Puerto Libertador a 7 días: erra más (220 cm) que suponer que el río no cambia (207 cm).",
-  "Puerto Libertador a 10 días: erra más (270 cm) que suponer que el río no cambia (268 cm).",
-  "Santa Ana a 4 días: el error real (39 cm) supera bastante a la banda (25 cm). La banda queda chica.",
+  "Puerto Libertador a 1 días: erra más (77 cm) que suponer que el río no cambia (40 cm).",
+  "Puerto Libertador a 4 días: erra más (151 cm) que suponer que el río no cambia (131 cm).",
+  "Puerto Libertador a 7 días: erra más (218 cm) que suponer que el río no cambia (206 cm).",
+  "Puerto Libertador a 10 días: erra más (268 cm) que suponer que el río no cambia (266 cm).",
+  "Santa Ana a 4 días: el error real (38 cm) supera bastante a la banda (25 cm). La banda queda chica.",
   "Santa Ana a 7 días: el error real (56 cm) supera bastante a la banda (31 cm). La banda queda chica.",
-  "Santa Ana a 10 días: el error real (68 cm) supera bastante a la banda (33 cm). La banda queda chica.",
+  "Santa Ana a 10 días: el error real (68 cm) supera bastante a la banda (34 cm). La banda queda chica.",
   "Santa Ana a 15 días: el error real (83 cm) supera bastante a la banda (34 cm). La banda queda chica.",
   "Posadas a 1 días: erra más (13 cm) que suponer que el río no cambia (10 cm).",
-  "Posadas a 10 días: erra más (21 cm) que suponer que el río no cambia (19 cm).",
+  "Posadas a 10 días: erra más (21 cm) que suponer que el río no cambia (20 cm).",
   "Ituzaingó a 1 días: erra más (29 cm) que suponer que el río no cambia (22 cm).",
-  "Ituzaingó a 4 días: erra más (62 cm) que suponer que el río no cambia (59 cm).",
-  "Ituzaingó a 7 días: el error real (91 cm) supera bastante a la banda (54 cm). La banda queda chica.",
-  "Ituzaingó a 10 días: el error real (114 cm) supera bastante a la banda (70 cm). La banda queda chica.",
+  "Ituzaingó a 4 días: erra más (61 cm) que suponer que el río no cambia (59 cm).",
+  "Ituzaingó a 7 días: el error real (90 cm) supera bastante a la banda (54 cm). La banda queda chica.",
+  "Ituzaingó a 10 días: el error real (113 cm) supera bastante a la banda (70 cm). La banda queda chica.",
   "Ituzaingó a 15 días: el error real (129 cm) supera bastante a la banda (69 cm). La banda queda chica.",
   "Ituzaingó a 15 días: erra más (129 cm) que suponer que el río no cambia (127 cm).",
   "Puerto Pilcomayo a 1 días: el error real (11 cm) supera bastante a la banda (7 cm). La banda queda chica.",
   "Puerto Pilcomayo a 4 días: el error real (39 cm) supera bastante a la banda (23 cm). La banda queda chica.",
-  "Puerto Pilcomayo a 7 días: el error real (80 cm) supera bastante a la banda (38 cm). La banda queda chica.",
-  "Puerto Pilcomayo a 10 días: el error real (129 cm) supera bastante a la banda (51 cm). La banda queda chica.",
+  "Puerto Pilcomayo a 7 días: el error real (79 cm) supera bastante a la banda (38 cm). La banda queda chica.",
+  "Puerto Pilcomayo a 10 días: el error real (128 cm) supera bastante a la banda (51 cm). La banda queda chica.",
   "Puerto Pilcomayo a 15 días: el error real (212 cm) supera bastante a la banda (67 cm). La banda queda chica.",
   "Puerto Pilcomayo a 15 días: se viene quedando corta en promedio 128 cm.",
-  "Formosa a 10 días: el error real (92 cm) supera bastante a la banda (52 cm). La banda queda chica.",
+  "Formosa a 10 días: el error real (91 cm) supera bastante a la banda (52 cm). La banda queda chica.",
   "Formosa a 15 días: el error real (157 cm) supera bastante a la banda (75 cm). La banda queda chica.",
   "San Lorenzo / Pto. Gral. San Martín a 15 días: se viene quedando corta en promedio 23 cm."
  ],
@@ -51,16 +51,28 @@
    "metodos": {
     "arboles": {
      "1": {
-      "casos": 2,
-      "error_tipico_cm": 97,
-      "sesgo_cm": 90,
+      "casos": 3,
+      "error_tipico_cm": 80,
+      "sesgo_cm": 65,
+      "dentro_de_la_banda": 2,
+      "sin_cambio": {
+       "casos": 3,
+       "error_tipico_cm": 129,
+       "sesgo_cm": 128
+      },
+      "banda_media_cm": 100
+     },
+     "4": {
+      "casos": 1,
+      "error_tipico_cm": 144,
+      "sesgo_cm": 144,
       "dentro_de_la_banda": 1,
       "sin_cambio": {
-       "casos": 2,
-       "error_tipico_cm": 133,
-       "sesgo_cm": 133
+       "casos": 1,
+       "error_tipico_cm": 380,
+       "sesgo_cm": 380
       },
-      "banda_media_cm": 101
+      "banda_media_cm": 214
      }
     },
     "lineal": {
@@ -77,40 +89,40 @@
       "banda_media_cm": 105
      },
      "4": {
-      "casos": 59,
-      "error_tipico_cm": 253,
-      "sesgo_cm": -25,
+      "casos": 60,
+      "error_tipico_cm": 252,
+      "sesgo_cm": -20,
       "dentro_de_la_banda": 35,
       "sin_cambio": {
-       "casos": 59,
-       "error_tipico_cm": 238,
-       "sesgo_cm": -23
+       "casos": 60,
+       "error_tipico_cm": 241,
+       "sesgo_cm": -17
       },
       "banda_media_cm": 208
      },
      "7": {
-      "casos": 56,
-      "error_tipico_cm": 376,
-      "sesgo_cm": -49,
-      "dentro_de_la_banda": 25,
+      "casos": 57,
+      "error_tipico_cm": 373,
+      "sesgo_cm": -46,
+      "dentro_de_la_banda": 26,
       "sin_cambio": {
-       "casos": 56,
+       "casos": 57,
        "error_tipico_cm": 363,
-       "sesgo_cm": -52
+       "sesgo_cm": -44
       },
       "banda_media_cm": 223
      },
      "10": {
-      "casos": 53,
-      "error_tipico_cm": 478,
+      "casos": 54,
+      "error_tipico_cm": 474,
       "sesgo_cm": -55,
-      "dentro_de_la_banda": 25,
+      "dentro_de_la_banda": 26,
       "sin_cambio": {
-       "casos": 53,
-       "error_tipico_cm": 470,
-       "sesgo_cm": -66
+       "casos": 54,
+       "error_tipico_cm": 467,
+       "sesgo_cm": -61
       },
-      "banda_media_cm": 269
+      "banda_media_cm": 270
      },
      "15": {
       "casos": 49,
@@ -134,52 +146,52 @@
    "metodos": {
     "lineal": {
      "1": {
-      "casos": 61,
-      "error_tipico_cm": 71,
+      "casos": 62,
+      "error_tipico_cm": 70,
       "sesgo_cm": 2,
-      "dentro_de_la_banda": 50,
+      "dentro_de_la_banda": 51,
       "sin_cambio": {
-       "casos": 61,
+       "casos": 62,
        "error_tipico_cm": 75,
-       "sesgo_cm": -3
+       "sesgo_cm": -2
       },
       "banda_media_cm": 93
      },
      "4": {
-      "casos": 59,
-      "error_tipico_cm": 226,
-      "sesgo_cm": -14,
-      "dentro_de_la_banda": 34,
+      "casos": 60,
+      "error_tipico_cm": 225,
+      "sesgo_cm": -11,
+      "dentro_de_la_banda": 35,
       "sin_cambio": {
-       "casos": 59,
-       "error_tipico_cm": 222,
-       "sesgo_cm": -18
+       "casos": 60,
+       "error_tipico_cm": 223,
+       "sesgo_cm": -14
       },
       "banda_media_cm": 186
      },
      "7": {
-      "casos": 56,
-      "error_tipico_cm": 338,
-      "sesgo_cm": -44,
-      "dentro_de_la_banda": 27,
+      "casos": 57,
+      "error_tipico_cm": 335,
+      "sesgo_cm": -42,
+      "dentro_de_la_banda": 28,
       "sin_cambio": {
-       "casos": 56,
-       "error_tipico_cm": 332,
-       "sesgo_cm": -51
+       "casos": 57,
+       "error_tipico_cm": 331,
+       "sesgo_cm": -46
       },
       "banda_media_cm": 210
      },
      "10": {
-      "casos": 53,
-      "error_tipico_cm": 436,
-      "sesgo_cm": -41,
-      "dentro_de_la_banda": 24,
+      "casos": 54,
+      "error_tipico_cm": 432,
+      "sesgo_cm": -43,
+      "dentro_de_la_banda": 25,
       "sin_cambio": {
-       "casos": 53,
-       "error_tipico_cm": 431,
-       "sesgo_cm": -59
+       "casos": 54,
+       "error_tipico_cm": 427,
+       "sesgo_cm": -56
       },
-      "banda_media_cm": 247
+      "banda_media_cm": 248
      },
      "15": {
       "casos": 49,
@@ -203,52 +215,52 @@
    "metodos": {
     "lineal": {
      "1": {
-      "casos": 61,
+      "casos": 62,
       "error_tipico_cm": 102,
-      "sesgo_cm": 4,
+      "sesgo_cm": 5,
       "dentro_de_la_banda": 44,
       "sin_cambio": {
-       "casos": 61,
+       "casos": 62,
        "error_tipico_cm": 102,
-       "sesgo_cm": 3
+       "sesgo_cm": 5
       },
       "banda_media_cm": 61
      },
      "4": {
-      "casos": 59,
-      "error_tipico_cm": 202,
-      "sesgo_cm": -5,
+      "casos": 60,
+      "error_tipico_cm": 201,
+      "sesgo_cm": -3,
       "dentro_de_la_banda": 32,
       "sin_cambio": {
-       "casos": 59,
-       "error_tipico_cm": 194,
-       "sesgo_cm": -6
+       "casos": 60,
+       "error_tipico_cm": 195,
+       "sesgo_cm": -3
       },
-      "banda_media_cm": 132
+      "banda_media_cm": 133
      },
      "7": {
-      "casos": 56,
-      "error_tipico_cm": 278,
-      "sesgo_cm": -28,
-      "dentro_de_la_banda": 25,
+      "casos": 57,
+      "error_tipico_cm": 276,
+      "sesgo_cm": -26,
+      "dentro_de_la_banda": 26,
       "sin_cambio": {
-       "casos": 56,
+       "casos": 57,
        "error_tipico_cm": 271,
-       "sesgo_cm": -30
+       "sesgo_cm": -25
       },
-      "banda_media_cm": 156
+      "banda_media_cm": 157
      },
      "10": {
-      "casos": 53,
-      "error_tipico_cm": 368,
+      "casos": 54,
+      "error_tipico_cm": 365,
       "sesgo_cm": -20,
-      "dentro_de_la_banda": 19,
+      "dentro_de_la_banda": 20,
       "sin_cambio": {
-       "casos": 53,
-       "error_tipico_cm": 364,
-       "sesgo_cm": -26
+       "casos": 54,
+       "error_tipico_cm": 361,
+       "sesgo_cm": -23
       },
-      "banda_media_cm": 180
+      "banda_media_cm": 181
      },
      "15": {
       "casos": 49,
@@ -272,52 +284,52 @@
    "metodos": {
     "lineal": {
      "1": {
-      "casos": 61,
-      "error_tipico_cm": 78,
+      "casos": 62,
+      "error_tipico_cm": 77,
       "sesgo_cm": -10,
-      "dentro_de_la_banda": 61,
+      "dentro_de_la_banda": 62,
       "sin_cambio": {
-       "casos": 61,
-       "error_tipico_cm": 39,
-       "sesgo_cm": -3
+       "casos": 62,
+       "error_tipico_cm": 40,
+       "sesgo_cm": -2
       },
-      "banda_media_cm": 305
+      "banda_media_cm": 302
      },
      "4": {
-      "casos": 59,
-      "error_tipico_cm": 152,
-      "sesgo_cm": -21,
-      "dentro_de_la_banda": 53,
+      "casos": 60,
+      "error_tipico_cm": 151,
+      "sesgo_cm": -19,
+      "dentro_de_la_banda": 54,
       "sin_cambio": {
-       "casos": 59,
-       "error_tipico_cm": 130,
-       "sesgo_cm": -15
+       "casos": 60,
+       "error_tipico_cm": 131,
+       "sesgo_cm": -12
       },
-      "banda_media_cm": 301
+      "banda_media_cm": 299
      },
      "7": {
-      "casos": 56,
-      "error_tipico_cm": 220,
-      "sesgo_cm": -29,
-      "dentro_de_la_banda": 42,
+      "casos": 57,
+      "error_tipico_cm": 218,
+      "sesgo_cm": -28,
+      "dentro_de_la_banda": 43,
       "sin_cambio": {
-       "casos": 56,
-       "error_tipico_cm": 207,
-       "sesgo_cm": -31
+       "casos": 57,
+       "error_tipico_cm": 206,
+       "sesgo_cm": -27
       },
-      "banda_media_cm": 271
+      "banda_media_cm": 269
      },
      "10": {
-      "casos": 53,
-      "error_tipico_cm": 270,
-      "sesgo_cm": -36,
-      "dentro_de_la_banda": 37,
+      "casos": 54,
+      "error_tipico_cm": 268,
+      "sesgo_cm": -38,
+      "dentro_de_la_banda": 38,
       "sin_cambio": {
-       "casos": 53,
-       "error_tipico_cm": 268,
-       "sesgo_cm": -37
+       "casos": 54,
+       "error_tipico_cm": 266,
+       "sesgo_cm": -36
       },
-      "banda_media_cm": 335
+      "banda_media_cm": 333
      },
      "15": {
       "casos": 49,
@@ -341,52 +353,52 @@
    "metodos": {
     "lineal": {
      "1": {
-      "casos": 61,
+      "casos": 62,
       "error_tipico_cm": 18,
       "sesgo_cm": -3,
-      "dentro_de_la_banda": 44,
+      "dentro_de_la_banda": 45,
       "sin_cambio": {
-       "casos": 61,
+       "casos": 62,
        "error_tipico_cm": 20,
-       "sesgo_cm": -2
+       "sesgo_cm": -1
       },
       "banda_media_cm": 12
      },
      "4": {
-      "casos": 59,
-      "error_tipico_cm": 39,
+      "casos": 60,
+      "error_tipico_cm": 38,
       "sesgo_cm": -3,
-      "dentro_de_la_banda": 32,
+      "dentro_de_la_banda": 33,
       "sin_cambio": {
-       "casos": 59,
-       "error_tipico_cm": 40,
+       "casos": 60,
+       "error_tipico_cm": 39,
        "sesgo_cm": -4
       },
       "banda_media_cm": 25
      },
      "7": {
-      "casos": 56,
+      "casos": 57,
       "error_tipico_cm": 56,
       "sesgo_cm": -7,
       "dentro_de_la_banda": 24,
       "sin_cambio": {
-       "casos": 56,
-       "error_tipico_cm": 57,
+       "casos": 57,
+       "error_tipico_cm": 56,
        "sesgo_cm": -9
       },
       "banda_media_cm": 31
      },
      "10": {
-      "casos": 53,
+      "casos": 54,
       "error_tipico_cm": 68,
-      "sesgo_cm": -7,
+      "sesgo_cm": -8,
       "dentro_de_la_banda": 16,
       "sin_cambio": {
-       "casos": 53,
+       "casos": 54,
        "error_tipico_cm": 71,
-       "sesgo_cm": -11
+       "sesgo_cm": -12
       },
-      "banda_media_cm": 33
+      "banda_media_cm": 34
      },
      "15": {
       "casos": 49,
@@ -410,50 +422,50 @@
    "metodos": {
     "lineal": {
      "1": {
-      "casos": 61,
+      "casos": 62,
       "error_tipico_cm": 13,
       "sesgo_cm": -1,
-      "dentro_de_la_banda": 57,
+      "dentro_de_la_banda": 58,
       "sin_cambio": {
-       "casos": 61,
+       "casos": 62,
        "error_tipico_cm": 10,
        "sesgo_cm": 0
       },
       "banda_media_cm": 26
      },
      "4": {
-      "casos": 59,
+      "casos": 60,
       "error_tipico_cm": 19,
       "sesgo_cm": -1,
-      "dentro_de_la_banda": 51,
+      "dentro_de_la_banda": 52,
       "sin_cambio": {
-       "casos": 59,
+       "casos": 60,
        "error_tipico_cm": 20,
        "sesgo_cm": -2
       },
       "banda_media_cm": 27
      },
      "7": {
-      "casos": 56,
+      "casos": 57,
       "error_tipico_cm": 20,
-      "sesgo_cm": -1,
-      "dentro_de_la_banda": 45,
+      "sesgo_cm": -2,
+      "dentro_de_la_banda": 46,
       "sin_cambio": {
-       "casos": 56,
+       "casos": 57,
        "error_tipico_cm": 20,
-       "sesgo_cm": -2
+       "sesgo_cm": -3
       },
       "banda_media_cm": 27
      },
      "10": {
-      "casos": 53,
+      "casos": 54,
       "error_tipico_cm": 21,
-      "sesgo_cm": -1,
-      "dentro_de_la_banda": 45,
+      "sesgo_cm": -2,
+      "dentro_de_la_banda": 46,
       "sin_cambio": {
-       "casos": 53,
-       "error_tipico_cm": 19,
-       "sesgo_cm": -1
+       "casos": 54,
+       "error_tipico_cm": 20,
+       "sesgo_cm": -2
       },
       "banda_media_cm": 28
      },
@@ -479,50 +491,50 @@
    "metodos": {
     "lineal": {
      "1": {
-      "casos": 61,
+      "casos": 62,
       "error_tipico_cm": 29,
       "sesgo_cm": -1,
-      "dentro_de_la_banda": 54,
+      "dentro_de_la_banda": 55,
       "sin_cambio": {
-       "casos": 61,
+       "casos": 62,
        "error_tipico_cm": 22,
        "sesgo_cm": -1
       },
       "banda_media_cm": 45
      },
      "4": {
-      "casos": 59,
-      "error_tipico_cm": 62,
+      "casos": 60,
+      "error_tipico_cm": 61,
       "sesgo_cm": -4,
-      "dentro_de_la_banda": 44,
+      "dentro_de_la_banda": 45,
       "sin_cambio": {
-       "casos": 59,
+       "casos": 60,
        "error_tipico_cm": 59,
        "sesgo_cm": -1
       },
       "banda_media_cm": 59
      },
      "7": {
-      "casos": 56,
-      "error_tipico_cm": 91,
-      "sesgo_cm": -9,
-      "dentro_de_la_banda": 26,
+      "casos": 57,
+      "error_tipico_cm": 90,
+      "sesgo_cm": -10,
+      "dentro_de_la_banda": 27,
       "sin_cambio": {
-       "casos": 56,
-       "error_tipico_cm": 91,
+       "casos": 57,
+       "error_tipico_cm": 90,
        "sesgo_cm": -5
       },
       "banda_media_cm": 54
      },
      "10": {
-      "casos": 53,
-      "error_tipico_cm": 114,
-      "sesgo_cm": -11,
-      "dentro_de_la_banda": 23,
+      "casos": 54,
+      "error_tipico_cm": 113,
+      "sesgo_cm": -12,
+      "dentro_de_la_banda": 24,
       "sin_cambio": {
-       "casos": 53,
-       "error_tipico_cm": 114,
-       "sesgo_cm": -10
+       "casos": 54,
+       "error_tipico_cm": 113,
+       "sesgo_cm": -9
       },
       "banda_media_cm": 70
      },
@@ -548,16 +560,28 @@
    "metodos": {
     "arboles": {
      "1": {
-      "casos": 2,
+      "casos": 3,
       "error_tipico_cm": 8,
-      "sesgo_cm": 2,
-      "dentro_de_la_banda": 2,
+      "sesgo_cm": 4,
+      "dentro_de_la_banda": 3,
       "sin_cambio": {
-       "casos": 2,
+       "casos": 3,
        "error_tipico_cm": 7,
-       "sesgo_cm": -5
+       "sesgo_cm": -1
       },
       "banda_media_cm": 21
+     },
+     "4": {
+      "casos": 1,
+      "error_tipico_cm": 20,
+      "sesgo_cm": 20,
+      "dentro_de_la_banda": 1,
+      "sin_cambio": {
+       "casos": 1,
+       "error_tipico_cm": 2,
+       "sesgo_cm": -2
+      },
+      "banda_media_cm": 44
      }
     },
     "lineal": {
@@ -574,37 +598,37 @@
       "banda_media_cm": 26
      },
      "4": {
-      "casos": 59,
+      "casos": 60,
       "error_tipico_cm": 47,
-      "sesgo_cm": -3,
-      "dentro_de_la_banda": 40,
+      "sesgo_cm": -2,
+      "dentro_de_la_banda": 41,
       "sin_cambio": {
-       "casos": 59,
+       "casos": 60,
        "error_tipico_cm": 53,
        "sesgo_cm": -2
       },
       "banda_media_cm": 52
      },
      "7": {
-      "casos": 56,
-      "error_tipico_cm": 76,
+      "casos": 57,
+      "error_tipico_cm": 75,
       "sesgo_cm": -8,
-      "dentro_de_la_banda": 31,
+      "dentro_de_la_banda": 32,
       "sin_cambio": {
-       "casos": 56,
-       "error_tipico_cm": 83,
-       "sesgo_cm": -6
+       "casos": 57,
+       "error_tipico_cm": 82,
+       "sesgo_cm": -5
       },
       "banda_media_cm": 57
      },
      "10": {
-      "casos": 53,
-      "error_tipico_cm": 102,
+      "casos": 54,
+      "error_tipico_cm": 101,
       "sesgo_cm": -12,
-      "dentro_de_la_banda": 28,
+      "dentro_de_la_banda": 29,
       "sin_cambio": {
-       "casos": 53,
-       "error_tipico_cm": 107,
+       "casos": 54,
+       "error_tipico_cm": 106,
        "sesgo_cm": -10
       },
       "banda_media_cm": 75
@@ -631,16 +655,28 @@
    "metodos": {
     "arboles": {
      "1": {
-      "casos": 2,
-      "error_tipico_cm": 5,
-      "sesgo_cm": -4,
-      "dentro_de_la_banda": 2,
+      "casos": 3,
+      "error_tipico_cm": 4,
+      "sesgo_cm": -3,
+      "dentro_de_la_banda": 3,
       "sin_cambio": {
-       "casos": 2,
-       "error_tipico_cm": 9,
+       "casos": 3,
+       "error_tipico_cm": 8,
        "sesgo_cm": -5
       },
       "banda_media_cm": 12
+     },
+     "4": {
+      "casos": 1,
+      "error_tipico_cm": 8,
+      "sesgo_cm": -8,
+      "dentro_de_la_banda": 1,
+      "sin_cambio": {
+       "casos": 1,
+       "error_tipico_cm": 12,
+       "sesgo_cm": -12
+      },
+      "banda_media_cm": 35
      }
     },
     "lineal": {
@@ -657,38 +693,38 @@
       "banda_media_cm": 21
      },
      "4": {
-      "casos": 59,
+      "casos": 60,
       "error_tipico_cm": 40,
-      "sesgo_cm": -5,
+      "sesgo_cm": -4,
       "dentro_de_la_banda": 46,
       "sin_cambio": {
-       "casos": 59,
+       "casos": 60,
        "error_tipico_cm": 56,
        "sesgo_cm": -3
       },
       "banda_media_cm": 46
      },
      "7": {
-      "casos": 56,
+      "casos": 57,
       "error_tipico_cm": 71,
-      "sesgo_cm": -13,
-      "dentro_de_la_banda": 33,
+      "sesgo_cm": -12,
+      "dentro_de_la_banda": 34,
       "sin_cambio": {
-       "casos": 56,
-       "error_tipico_cm": 88,
+       "casos": 57,
+       "error_tipico_cm": 87,
        "sesgo_cm": -7
       },
       "banda_media_cm": 54
      },
      "10": {
-      "casos": 53,
-      "error_tipico_cm": 105,
+      "casos": 54,
+      "error_tipico_cm": 104,
       "sesgo_cm": -19,
-      "dentro_de_la_banda": 27,
+      "dentro_de_la_banda": 28,
       "sin_cambio": {
-       "casos": 53,
-       "error_tipico_cm": 115,
-       "sesgo_cm": -12
+       "casos": 54,
+       "error_tipico_cm": 114,
+       "sesgo_cm": -13
       },
       "banda_media_cm": 75
      },
@@ -714,16 +750,28 @@
    "metodos": {
     "arboles": {
      "1": {
-      "casos": 2,
-      "error_tipico_cm": 13,
-      "sesgo_cm": -12,
-      "dentro_de_la_banda": 2,
+      "casos": 3,
+      "error_tipico_cm": 14,
+      "sesgo_cm": -14,
+      "dentro_de_la_banda": 3,
       "sin_cambio": {
-       "casos": 2,
-       "error_tipico_cm": 5,
+       "casos": 3,
+       "error_tipico_cm": 6,
        "sesgo_cm": -5
       },
       "banda_media_cm": 19
+     },
+     "4": {
+      "casos": 1,
+      "error_tipico_cm": 6,
+      "sesgo_cm": -6,
+      "dentro_de_la_banda": 1,
+      "sin_cambio": {
+       "casos": 1,
+       "error_tipico_cm": 18,
+       "sesgo_cm": -18
+      },
+      "banda_media_cm": 35
      }
     },
     "lineal": {
@@ -740,38 +788,38 @@
       "banda_media_cm": 18
      },
      "4": {
-      "casos": 59,
+      "casos": 60,
       "error_tipico_cm": 37,
       "sesgo_cm": -9,
-      "dentro_de_la_banda": 44,
+      "dentro_de_la_banda": 45,
       "sin_cambio": {
-       "casos": 59,
-       "error_tipico_cm": 48,
+       "casos": 60,
+       "error_tipico_cm": 47,
        "sesgo_cm": -5
       },
       "banda_media_cm": 39
      },
      "7": {
-      "casos": 56,
-      "error_tipico_cm": 67,
-      "sesgo_cm": -20,
-      "dentro_de_la_banda": 33,
+      "casos": 57,
+      "error_tipico_cm": 66,
+      "sesgo_cm": -19,
+      "dentro_de_la_banda": 34,
       "sin_cambio": {
-       "casos": 56,
-       "error_tipico_cm": 77,
+       "casos": 57,
+       "error_tipico_cm": 76,
        "sesgo_cm": -10
       },
       "banda_media_cm": 49
      },
      "10": {
-      "casos": 53,
+      "casos": 54,
       "error_tipico_cm": 97,
       "sesgo_cm": -27,
-      "dentro_de_la_banda": 30,
+      "dentro_de_la_banda": 31,
       "sin_cambio": {
-       "casos": 53,
+       "casos": 54,
        "error_tipico_cm": 102,
-       "sesgo_cm": -14
+       "sesgo_cm": -16
       },
       "banda_media_cm": 67
      },
@@ -797,50 +845,50 @@
    "metodos": {
     "lineal": {
      "1": {
-      "casos": 61,
+      "casos": 62,
       "error_tipico_cm": 11,
       "sesgo_cm": -3,
-      "dentro_de_la_banda": 40,
+      "dentro_de_la_banda": 41,
       "sin_cambio": {
-       "casos": 61,
+       "casos": 62,
        "error_tipico_cm": 18,
        "sesgo_cm": -9
       },
       "banda_media_cm": 7
      },
      "4": {
-      "casos": 59,
+      "casos": 60,
       "error_tipico_cm": 39,
-      "sesgo_cm": -18,
-      "dentro_de_la_banda": 28,
+      "sesgo_cm": -17,
+      "dentro_de_la_banda": 29,
       "sin_cambio": {
-       "casos": 59,
+       "casos": 60,
        "error_tipico_cm": 62,
        "sesgo_cm": -35
       },
       "banda_media_cm": 23
      },
      "7": {
-      "casos": 56,
-      "error_tipico_cm": 80,
-      "sesgo_cm": -42,
-      "dentro_de_la_banda": 18,
+      "casos": 57,
+      "error_tipico_cm": 79,
+      "sesgo_cm": -41,
+      "dentro_de_la_banda": 19,
       "sin_cambio": {
-       "casos": 56,
+       "casos": 57,
        "error_tipico_cm": 108,
        "sesgo_cm": -63
       },
       "banda_media_cm": 38
      },
      "10": {
-      "casos": 53,
-      "error_tipico_cm": 129,
-      "sesgo_cm": -72,
-      "dentro_de_la_banda": 18,
+      "casos": 54,
+      "error_tipico_cm": 128,
+      "sesgo_cm": -71,
+      "dentro_de_la_banda": 19,
       "sin_cambio": {
-       "casos": 53,
+       "casos": 54,
        "error_tipico_cm": 154,
-       "sesgo_cm": -90
+       "sesgo_cm": -91
       },
       "banda_media_cm": 51
      },
@@ -866,50 +914,50 @@
    "metodos": {
     "lineal": {
      "1": {
-      "casos": 61,
+      "casos": 62,
       "error_tipico_cm": 6,
       "sesgo_cm": -2,
-      "dentro_de_la_banda": 48,
+      "dentro_de_la_banda": 49,
       "sin_cambio": {
-       "casos": 61,
+       "casos": 62,
        "error_tipico_cm": 14,
        "sesgo_cm": -8
       },
       "banda_media_cm": 6
      },
      "4": {
-      "casos": 59,
+      "casos": 60,
       "error_tipico_cm": 24,
       "sesgo_cm": -11,
-      "dentro_de_la_banda": 39,
+      "dentro_de_la_banda": 40,
       "sin_cambio": {
-       "casos": 59,
+       "casos": 60,
        "error_tipico_cm": 54,
-       "sesgo_cm": -30
+       "sesgo_cm": -31
       },
       "banda_media_cm": 21
      },
      "7": {
-      "casos": 56,
+      "casos": 57,
       "error_tipico_cm": 54,
-      "sesgo_cm": -26,
-      "dentro_de_la_banda": 33,
+      "sesgo_cm": -25,
+      "dentro_de_la_banda": 34,
       "sin_cambio": {
-       "casos": 56,
-       "error_tipico_cm": 91,
-       "sesgo_cm": -50
+       "casos": 57,
+       "error_tipico_cm": 92,
+       "sesgo_cm": -52
       },
       "banda_media_cm": 36
      },
      "10": {
-      "casos": 53,
-      "error_tipico_cm": 92,
+      "casos": 54,
+      "error_tipico_cm": 91,
       "sesgo_cm": -44,
-      "dentro_de_la_banda": 24,
+      "dentro_de_la_banda": 25,
       "sin_cambio": {
-       "casos": 53,
-       "error_tipico_cm": 125,
-       "sesgo_cm": -67
+       "casos": 54,
+       "error_tipico_cm": 128,
+       "sesgo_cm": -70
       },
       "banda_media_cm": 52
      },
@@ -935,16 +983,28 @@
    "metodos": {
     "arboles": {
      "1": {
-      "casos": 2,
-      "error_tipico_cm": 5,
-      "sesgo_cm": -5,
-      "dentro_de_la_banda": 2,
+      "casos": 3,
+      "error_tipico_cm": 4,
+      "sesgo_cm": -4,
+      "dentro_de_la_banda": 3,
       "sin_cambio": {
-       "casos": 2,
+       "casos": 3,
        "error_tipico_cm": 5,
        "sesgo_cm": -4
       },
       "banda_media_cm": 8
+     },
+     "4": {
+      "casos": 1,
+      "error_tipico_cm": 12,
+      "sesgo_cm": -12,
+      "dentro_de_la_banda": 1,
+      "sin_cambio": {
+       "casos": 1,
+       "error_tipico_cm": 14,
+       "sesgo_cm": -14
+      },
+      "banda_media_cm": 27
      }
     },
     "lineal": {
@@ -961,38 +1021,38 @@
       "banda_media_cm": 15
      },
      "4": {
-      "casos": 59,
+      "casos": 60,
       "error_tipico_cm": 33,
-      "sesgo_cm": -3,
+      "sesgo_cm": -2,
       "dentro_de_la_banda": 44,
       "sin_cambio": {
-       "casos": 59,
+       "casos": 60,
        "error_tipico_cm": 39,
        "sesgo_cm": -4
       },
-      "banda_media_cm": 37
+      "banda_media_cm": 36
      },
      "7": {
-      "casos": 56,
+      "casos": 57,
       "error_tipico_cm": 54,
-      "sesgo_cm": -11,
+      "sesgo_cm": -9,
       "dentro_de_la_banda": 34,
       "sin_cambio": {
-       "casos": 56,
-       "error_tipico_cm": 64,
-       "sesgo_cm": -8
+       "casos": 57,
+       "error_tipico_cm": 63,
+       "sesgo_cm": -9
       },
       "banda_media_cm": 48
      },
      "10": {
-      "casos": 53,
+      "casos": 54,
       "error_tipico_cm": 77,
-      "sesgo_cm": -20,
-      "dentro_de_la_banda": 35,
+      "sesgo_cm": -19,
+      "dentro_de_la_banda": 36,
       "sin_cambio": {
-       "casos": 53,
-       "error_tipico_cm": 85,
-       "sesgo_cm": -12
+       "casos": 54,
+       "error_tipico_cm": 84,
+       "sesgo_cm": -13
       },
       "banda_media_cm": 66
      },
@@ -1029,16 +1089,28 @@
    "metodos": {
     "arboles": {
      "1": {
-      "casos": 2,
+      "casos": 3,
       "error_tipico_cm": 3,
-      "sesgo_cm": -3,
-      "dentro_de_la_banda": 2,
+      "sesgo_cm": -1,
+      "dentro_de_la_banda": 3,
       "sin_cambio": {
-       "casos": 2,
-       "error_tipico_cm": 4,
+       "casos": 3,
+       "error_tipico_cm": 3,
        "sesgo_cm": -3
       },
       "banda_media_cm": 10
+     },
+     "4": {
+      "casos": 1,
+      "error_tipico_cm": 23,
+      "sesgo_cm": -23,
+      "dentro_de_la_banda": 1,
+      "sin_cambio": {
+       "casos": 1,
+       "error_tipico_cm": 13,
+       "sesgo_cm": -13
+      },
+      "banda_media_cm": 30
      }
     },
     "lineal": {
@@ -1055,38 +1127,38 @@
       "banda_media_cm": 16
      },
      "4": {
-      "casos": 59,
+      "casos": 60,
       "error_tipico_cm": 33,
       "sesgo_cm": -6,
-      "dentro_de_la_banda": 48,
+      "dentro_de_la_banda": 49,
       "sin_cambio": {
-       "casos": 59,
+       "casos": 60,
        "error_tipico_cm": 37,
-       "sesgo_cm": -3
+       "sesgo_cm": -4
       },
       "banda_media_cm": 39
      },
      "7": {
-      "casos": 56,
+      "casos": 57,
       "error_tipico_cm": 57,
-      "sesgo_cm": -13,
+      "sesgo_cm": -12,
       "dentro_de_la_banda": 38,
       "sin_cambio": {
-       "casos": 56,
+       "casos": 57,
        "error_tipico_cm": 60,
-       "sesgo_cm": -7
+       "sesgo_cm": -8
       },
       "banda_media_cm": 49
      },
      "10": {
-      "casos": 53,
+      "casos": 54,
       "error_tipico_cm": 78,
-      "sesgo_cm": -20,
-      "dentro_de_la_banda": 37,
+      "sesgo_cm": -19,
+      "dentro_de_la_banda": 38,
       "sin_cambio": {
-       "casos": 53,
+       "casos": 54,
        "error_tipico_cm": 80,
-       "sesgo_cm": -10
+       "sesgo_cm": -11
       },
       "banda_media_cm": 66
      },
@@ -1123,16 +1195,28 @@
    "metodos": {
     "arboles": {
      "1": {
-      "casos": 2,
-      "error_tipico_cm": 13,
-      "sesgo_cm": -12,
-      "dentro_de_la_banda": 2,
+      "casos": 3,
+      "error_tipico_cm": 11,
+      "sesgo_cm": -10,
+      "dentro_de_la_banda": 3,
       "sin_cambio": {
-       "casos": 2,
-       "error_tipico_cm": 5,
-       "sesgo_cm": -5
+       "casos": 3,
+       "error_tipico_cm": 4,
+       "sesgo_cm": -4
       },
       "banda_media_cm": 40
+     },
+     "4": {
+      "casos": 1,
+      "error_tipico_cm": 12,
+      "sesgo_cm": -12,
+      "dentro_de_la_banda": 1,
+      "sin_cambio": {
+       "casos": 1,
+       "error_tipico_cm": 13,
+       "sesgo_cm": -13
+      },
+      "banda_media_cm": 46
      }
     },
     "lineal": {
@@ -1149,40 +1233,40 @@
       "banda_media_cm": 68
      },
      "4": {
-      "casos": 59,
+      "casos": 60,
       "error_tipico_cm": 22,
       "sesgo_cm": 1,
-      "dentro_de_la_banda": 55,
+      "dentro_de_la_banda": 56,
       "sin_cambio": {
-       "casos": 59,
+       "casos": 60,
        "error_tipico_cm": 24,
        "sesgo_cm": -3
       },
       "banda_media_cm": 76
      },
      "7": {
-      "casos": 56,
+      "casos": 57,
       "error_tipico_cm": 31,
-      "sesgo_cm": -5,
-      "dentro_de_la_banda": 56,
+      "sesgo_cm": -4,
+      "dentro_de_la_banda": 57,
       "sin_cambio": {
-       "casos": 56,
+       "casos": 57,
        "error_tipico_cm": 39,
-       "sesgo_cm": -5
+       "sesgo_cm": -6
       },
       "banda_media_cm": 87
      },
      "10": {
-      "casos": 53,
+      "casos": 54,
       "error_tipico_cm": 43,
-      "sesgo_cm": -13,
-      "dentro_de_la_banda": 52,
+      "sesgo_cm": -12,
+      "dentro_de_la_banda": 53,
       "sin_cambio": {
-       "casos": 53,
+       "casos": 54,
        "error_tipico_cm": 50,
-       "sesgo_cm": -6
+       "sesgo_cm": -7
       },
-      "banda_media_cm": 98
+      "banda_media_cm": 97
      },
      "15": {
       "casos": 49,
@@ -1206,16 +1290,28 @@
    "metodos": {
     "arboles": {
      "1": {
-      "casos": 2,
-      "error_tipico_cm": 8,
-      "sesgo_cm": -6,
+      "casos": 3,
+      "error_tipico_cm": 9,
+      "sesgo_cm": -8,
       "dentro_de_la_banda": 1,
       "sin_cambio": {
-       "casos": 2,
-       "error_tipico_cm": 9,
-       "sesgo_cm": -8
+       "casos": 3,
+       "error_tipico_cm": 11,
+       "sesgo_cm": -9
       },
       "banda_media_cm": 8
+     },
+     "4": {
+      "casos": 1,
+      "error_tipico_cm": 26,
+      "sesgo_cm": -26,
+      "dentro_de_la_banda": 0,
+      "sin_cambio": {
+       "casos": 1,
+       "error_tipico_cm": 28,
+       "sesgo_cm": -28
+      },
+      "banda_media_cm": 19
      }
     },
     "lineal": {
@@ -1232,40 +1328,40 @@
       "banda_media_cm": 12
      },
      "4": {
-      "casos": 59,
-      "error_tipico_cm": 26,
+      "casos": 60,
+      "error_tipico_cm": 25,
       "sesgo_cm": 0,
-      "dentro_de_la_banda": 47,
+      "dentro_de_la_banda": 48,
       "sin_cambio": {
-       "casos": 59,
+       "casos": 60,
        "error_tipico_cm": 20,
-       "sesgo_cm": -4
+       "sesgo_cm": -5
       },
       "banda_media_cm": 30
      },
      "7": {
-      "casos": 56,
-      "error_tipico_cm": 29,
-      "sesgo_cm": -6,
+      "casos": 57,
+      "error_tipico_cm": 30,
+      "sesgo_cm": -4,
       "dentro_de_la_banda": 47,
       "sin_cambio": {
-       "casos": 56,
-       "error_tipico_cm": 31,
-       "sesgo_cm": -5
+       "casos": 57,
+       "error_tipico_cm": 33,
+       "sesgo_cm": -6
       },
       "banda_media_cm": 42
      },
      "10": {
-      "casos": 53,
-      "error_tipico_cm": 30,
-      "sesgo_cm": -12,
-      "dentro_de_la_banda": 50,
+      "casos": 54,
+      "error_tipico_cm": 31,
+      "sesgo_cm": -10,
+      "dentro_de_la_banda": 51,
       "sin_cambio": {
-       "casos": 53,
-       "error_tipico_cm": 38,
-       "sesgo_cm": -4
+       "casos": 54,
+       "error_tipico_cm": 40,
+       "sesgo_cm": -6
       },
-      "banda_media_cm": 61
+      "banda_media_cm": 60
      },
      "15": {
       "casos": 49,
@@ -1289,16 +1385,28 @@
    "metodos": {
     "arboles": {
      "1": {
-      "casos": 2,
-      "error_tipico_cm": 17,
-      "sesgo_cm": -17,
-      "dentro_de_la_banda": 0,
+      "casos": 3,
+      "error_tipico_cm": 15,
+      "sesgo_cm": -13,
+      "dentro_de_la_banda": 1,
       "sin_cambio": {
-       "casos": 2,
-       "error_tipico_cm": 21,
-       "sesgo_cm": -19
+       "casos": 3,
+       "error_tipico_cm": 18,
+       "sesgo_cm": -16
       },
       "banda_media_cm": 9
+     },
+     "4": {
+      "casos": 1,
+      "error_tipico_cm": 36,
+      "sesgo_cm": -36,
+      "dentro_de_la_banda": 0,
+      "sin_cambio": {
+       "casos": 1,
+       "error_tipico_cm": 52,
+       "sesgo_cm": -52
+      },
+      "banda_media_cm": 15
      }
     },
     "lineal": {
@@ -1315,38 +1423,38 @@
       "banda_media_cm": 9
      },
      "4": {
-      "casos": 59,
+      "casos": 60,
       "error_tipico_cm": 24,
       "sesgo_cm": -1,
       "dentro_de_la_banda": 45,
       "sin_cambio": {
-       "casos": 59,
+       "casos": 60,
        "error_tipico_cm": 22,
-       "sesgo_cm": -5
+       "sesgo_cm": -6
       },
       "banda_media_cm": 23
      },
      "7": {
-      "casos": 56,
+      "casos": 57,
       "error_tipico_cm": 22,
       "sesgo_cm": -2,
-      "dentro_de_la_banda": 51,
+      "dentro_de_la_banda": 52,
       "sin_cambio": {
-       "casos": 56,
-       "error_tipico_cm": 30,
-       "sesgo_cm": -6
+       "casos": 57,
+       "error_tipico_cm": 32,
+       "sesgo_cm": -8
       },
       "banda_media_cm": 35
      },
      "10": {
-      "casos": 53,
+      "casos": 54,
       "error_tipico_cm": 19,
       "sesgo_cm": -6,
-      "dentro_de_la_banda": 53,
+      "dentro_de_la_banda": 54,
       "sin_cambio": {
-       "casos": 53,
-       "error_tipico_cm": 36,
-       "sesgo_cm": -6
+       "casos": 54,
+       "error_tipico_cm": 39,
+       "sesgo_cm": -8
       },
       "banda_media_cm": 50
      },
@@ -1383,16 +1491,28 @@
    "metodos": {
     "arboles": {
      "1": {
-      "casos": 2,
-      "error_tipico_cm": 8,
-      "sesgo_cm": -8,
+      "casos": 3,
+      "error_tipico_cm": 7,
+      "sesgo_cm": -6,
+      "dentro_de_la_banda": 1,
+      "sin_cambio": {
+       "casos": 3,
+       "error_tipico_cm": 16,
+       "sesgo_cm": -15
+      },
+      "banda_media_cm": 6
+     },
+     "4": {
+      "casos": 1,
+      "error_tipico_cm": 19,
+      "sesgo_cm": -19,
       "dentro_de_la_banda": 0,
       "sin_cambio": {
-       "casos": 2,
-       "error_tipico_cm": 18,
-       "sesgo_cm": -18
+       "casos": 1,
+       "error_tipico_cm": 53,
+       "sesgo_cm": -53
       },
-      "banda_media_cm": 5
+      "banda_media_cm": 13
      }
     },
     "lineal": {
@@ -1409,38 +1529,38 @@
       "banda_media_cm": 8
      },
      "4": {
-      "casos": 59,
-      "error_tipico_cm": 23,
-      "sesgo_cm": 1,
-      "dentro_de_la_banda": 39,
+      "casos": 60,
+      "error_tipico_cm": 22,
+      "sesgo_cm": 0,
+      "dentro_de_la_banda": 40,
       "sin_cambio": {
-       "casos": 59,
-       "error_tipico_cm": 23,
-       "sesgo_cm": -6
+       "casos": 60,
+       "error_tipico_cm": 24,
+       "sesgo_cm": -7
       },
       "banda_media_cm": 19
      },
      "7": {
-      "casos": 56,
+      "casos": 57,
       "error_tipico_cm": 22,
       "sesgo_cm": 0,
-      "dentro_de_la_banda": 44,
+      "dentro_de_la_banda": 45,
       "sin_cambio": {
-       "casos": 56,
-       "error_tipico_cm": 33,
-       "sesgo_cm": -7
+       "casos": 57,
+       "error_tipico_cm": 35,
+       "sesgo_cm": -9
       },
       "banda_media_cm": 29
      },
      "10": {
-      "casos": 53,
+      "casos": 54,
       "error_tipico_cm": 20,
-      "sesgo_cm": -3,
-      "dentro_de_la_banda": 51,
+      "sesgo_cm": -2,
+      "dentro_de_la_banda": 52,
       "sin_cambio": {
-       "casos": 53,
-       "error_tipico_cm": 40,
-       "sesgo_cm": -6
+       "casos": 54,
+       "error_tipico_cm": 42,
+       "sesgo_cm": -8
       },
       "banda_media_cm": 43
      },
@@ -1477,16 +1597,28 @@
    "metodos": {
     "arboles": {
      "1": {
-      "casos": 2,
-      "error_tipico_cm": 7,
-      "sesgo_cm": -7,
-      "dentro_de_la_banda": 2,
+      "casos": 3,
+      "error_tipico_cm": 6,
+      "sesgo_cm": -5,
+      "dentro_de_la_banda": 3,
       "sin_cambio": {
-       "casos": 2,
-       "error_tipico_cm": 18,
-       "sesgo_cm": -17
+       "casos": 3,
+       "error_tipico_cm": 15,
+       "sesgo_cm": -15
       },
       "banda_media_cm": 9
+     },
+     "4": {
+      "casos": 1,
+      "error_tipico_cm": 18,
+      "sesgo_cm": -18,
+      "dentro_de_la_banda": 0,
+      "sin_cambio": {
+       "casos": 1,
+       "error_tipico_cm": 51,
+       "sesgo_cm": -51
+      },
+      "banda_media_cm": 12
      }
     },
     "lineal": {
@@ -1503,40 +1635,40 @@
       "banda_media_cm": 8
      },
      "4": {
-      "casos": 59,
-      "error_tipico_cm": 23,
-      "sesgo_cm": -1,
-      "dentro_de_la_banda": 33,
+      "casos": 60,
+      "error_tipico_cm": 22,
+      "sesgo_cm": -2,
+      "dentro_de_la_banda": 34,
       "sin_cambio": {
-       "casos": 59,
-       "error_tipico_cm": 16,
-       "sesgo_cm": -5
+       "casos": 60,
+       "error_tipico_cm": 17,
+       "sesgo_cm": -6
       },
       "banda_media_cm": 18
      },
      "7": {
-      "casos": 56,
+      "casos": 57,
       "error_tipico_cm": 30,
       "sesgo_cm": -5,
       "dentro_de_la_banda": 33,
       "sin_cambio": {
-       "casos": 56,
-       "error_tipico_cm": 23,
-       "sesgo_cm": -7
+       "casos": 57,
+       "error_tipico_cm": 24,
+       "sesgo_cm": -8
       },
       "banda_media_cm": 25
      },
      "10": {
-      "casos": 53,
-      "error_tipico_cm": 28,
-      "sesgo_cm": -13,
+      "casos": 54,
+      "error_tipico_cm": 29,
+      "sesgo_cm": -12,
       "dentro_de_la_banda": 42,
       "sin_cambio": {
-       "casos": 53,
-       "error_tipico_cm": 29,
-       "sesgo_cm": -7
+       "casos": 54,
+       "error_tipico_cm": 30,
+       "sesgo_cm": -8
       },
-      "banda_media_cm": 39
+      "banda_media_cm": 38
      },
      "15": {
       "casos": 49,
@@ -1560,16 +1692,28 @@
    "metodos": {
     "arboles": {
      "1": {
-      "casos": 2,
-      "error_tipico_cm": 3,
-      "sesgo_cm": 2,
-      "dentro_de_la_banda": 2,
+      "casos": 3,
+      "error_tipico_cm": 2,
+      "sesgo_cm": 1,
+      "dentro_de_la_banda": 3,
       "sin_cambio": {
-       "casos": 2,
-       "error_tipico_cm": 7,
-       "sesgo_cm": -6
+       "casos": 3,
+       "error_tipico_cm": 8,
+       "sesgo_cm": -8
       },
       "banda_media_cm": 4
+     },
+     "4": {
+      "casos": 1,
+      "error_tipico_cm": 6,
+      "sesgo_cm": 6,
+      "dentro_de_la_banda": 1,
+      "sin_cambio": {
+       "casos": 1,
+       "error_tipico_cm": 22,
+       "sesgo_cm": -22
+      },
+      "banda_media_cm": 10
      }
     },
     "lineal": {
@@ -1586,36 +1730,36 @@
       "banda_media_cm": 7
      },
      "4": {
-      "casos": 59,
-      "error_tipico_cm": 27,
+      "casos": 60,
+      "error_tipico_cm": 26,
       "sesgo_cm": 1,
-      "dentro_de_la_banda": 28,
+      "dentro_de_la_banda": 29,
       "sin_cambio": {
-       "casos": 59,
+       "casos": 60,
        "error_tipico_cm": 12,
        "sesgo_cm": -5
       },
       "banda_media_cm": 19
      },
      "7": {
-      "casos": 56,
-      "error_tipico_cm": 39,
-      "sesgo_cm": -2,
+      "casos": 57,
+      "error_tipico_cm": 40,
+      "sesgo_cm": -1,
       "dentro_de_la_banda": 27,
       "sin_cambio": {
-       "casos": 56,
-       "error_tipico_cm": 18,
+       "casos": 57,
+       "error_tipico_cm": 19,
        "sesgo_cm": -7
       },
       "banda_media_cm": 26
      },
      "10": {
-      "casos": 53,
-      "error_tipico_cm": 37,
-      "sesgo_cm": -9,
+      "casos": 54,
+      "error_tipico_cm": 39,
+      "sesgo_cm": -7,
       "dentro_de_la_banda": 40,
       "sin_cambio": {
-       "casos": 53,
+       "casos": 54,
        "error_tipico_cm": 25,
        "sesgo_cm": -9
       },
@@ -1654,16 +1798,28 @@
    "metodos": {
     "arboles": {
      "1": {
-      "casos": 2,
+      "casos": 3,
       "error_tipico_cm": 2,
       "sesgo_cm": -2,
-      "dentro_de_la_banda": 2,
+      "dentro_de_la_banda": 3,
       "sin_cambio": {
-       "casos": 2,
+       "casos": 3,
        "error_tipico_cm": 9,
        "sesgo_cm": -9
       },
       "banda_media_cm": 6
+     },
+     "4": {
+      "casos": 1,
+      "error_tipico_cm": 1,
+      "sesgo_cm": 1,
+      "dentro_de_la_banda": 1,
+      "sin_cambio": {
+       "casos": 1,
+       "error_tipico_cm": 27,
+       "sesgo_cm": -27
+      },
+      "banda_media_cm": 10
      }
     },
     "lineal": {
@@ -1680,38 +1836,38 @@
       "banda_media_cm": 7
      },
      "4": {
-      "casos": 59,
+      "casos": 60,
       "error_tipico_cm": 25,
       "sesgo_cm": -1,
-      "dentro_de_la_banda": 30,
+      "dentro_de_la_banda": 31,
       "sin_cambio": {
-       "casos": 59,
+       "casos": 60,
        "error_tipico_cm": 18,
        "sesgo_cm": -6
       },
       "banda_media_cm": 17
      },
      "7": {
-      "casos": 56,
+      "casos": 57,
       "error_tipico_cm": 36,
       "sesgo_cm": -4,
       "dentro_de_la_banda": 30,
       "sin_cambio": {
-       "casos": 56,
+       "casos": 57,
        "error_tipico_cm": 30,
-       "sesgo_cm": -9
+       "sesgo_cm": -10
       },
       "banda_media_cm": 25
      },
      "10": {
-      "casos": 53,
+      "casos": 54,
       "error_tipico_cm": 43,
-      "sesgo_cm": -11,
+      "sesgo_cm": -10,
       "dentro_de_la_banda": 34,
       "sin_cambio": {
-       "casos": 53,
+       "casos": 54,
        "error_tipico_cm": 41,
-       "sesgo_cm": -12
+       "sesgo_cm": -13
       },
       "banda_media_cm": 39
      },
@@ -1737,16 +1893,28 @@
    "metodos": {
     "arboles": {
      "1": {
-      "casos": 2,
+      "casos": 3,
       "error_tipico_cm": 5,
-      "sesgo_cm": 0,
-      "dentro_de_la_banda": 2,
+      "sesgo_cm": -2,
+      "dentro_de_la_banda": 3,
       "sin_cambio": {
-       "casos": 2,
+       "casos": 3,
        "error_tipico_cm": 11,
-       "sesgo_cm": -10
+       "sesgo_cm": -11
       },
       "banda_media_cm": 11
+     },
+     "4": {
+      "casos": 1,
+      "error_tipico_cm": 13,
+      "sesgo_cm": -13,
+      "dentro_de_la_banda": 1,
+      "sin_cambio": {
+       "casos": 1,
+       "error_tipico_cm": 36,
+       "sesgo_cm": -36
+      },
+      "banda_media_cm": 22
      }
     },
     "lineal": {
@@ -1763,38 +1931,38 @@
       "banda_media_cm": 9
      },
      "4": {
-      "casos": 50,
-      "error_tipico_cm": 25,
+      "casos": 51,
+      "error_tipico_cm": 24,
       "sesgo_cm": 3,
-      "dentro_de_la_banda": 32,
+      "dentro_de_la_banda": 33,
       "sin_cambio": {
-       "casos": 50,
-       "error_tipico_cm": 21,
-       "sesgo_cm": -4
+       "casos": 51,
+       "error_tipico_cm": 22,
+       "sesgo_cm": -5
       },
       "banda_media_cm": 18
      },
      "7": {
-      "casos": 46,
+      "casos": 47,
       "error_tipico_cm": 35,
       "sesgo_cm": 3,
-      "dentro_de_la_banda": 30,
+      "dentro_de_la_banda": 31,
       "sin_cambio": {
-       "casos": 46,
+       "casos": 47,
        "error_tipico_cm": 34,
-       "sesgo_cm": -4
+       "sesgo_cm": -5
       },
       "banda_media_cm": 24
      },
      "10": {
-      "casos": 43,
+      "casos": 44,
       "error_tipico_cm": 47,
       "sesgo_cm": -7,
-      "dentro_de_la_banda": 29,
+      "dentro_de_la_banda": 30,
       "sin_cambio": {
-       "casos": 43,
-       "error_tipico_cm": 50,
-       "sesgo_cm": -5
+       "casos": 44,
+       "error_tipico_cm": 51,
+       "sesgo_cm": -6
       },
       "banda_media_cm": 36
      },
@@ -1820,16 +1988,28 @@
    "metodos": {
     "arboles": {
      "1": {
-      "casos": 2,
+      "casos": 3,
       "error_tipico_cm": 5,
-      "sesgo_cm": -5,
-      "dentro_de_la_banda": 1,
+      "sesgo_cm": -2,
+      "dentro_de_la_banda": 2,
       "sin_cambio": {
-       "casos": 2,
-       "error_tipico_cm": 10,
-       "sesgo_cm": -10
+       "casos": 3,
+       "error_tipico_cm": 9,
+       "sesgo_cm": -8
       },
       "banda_media_cm": 5
+     },
+     "4": {
+      "casos": 1,
+      "error_tipico_cm": 2,
+      "sesgo_cm": -2,
+      "dentro_de_la_banda": 1,
+      "sin_cambio": {
+       "casos": 1,
+       "error_tipico_cm": 26,
+       "sesgo_cm": -26
+      },
+      "banda_media_cm": 10
      }
     },
     "lineal": {
@@ -1846,38 +2026,38 @@
       "banda_media_cm": 6
      },
      "4": {
-      "casos": 53,
+      "casos": 54,
       "error_tipico_cm": 15,
       "sesgo_cm": -3,
-      "dentro_de_la_banda": 42,
+      "dentro_de_la_banda": 43,
       "sin_cambio": {
-       "casos": 53,
+       "casos": 54,
        "error_tipico_cm": 21,
        "sesgo_cm": -8
       },
       "banda_media_cm": 12
      },
      "7": {
-      "casos": 50,
+      "casos": 51,
       "error_tipico_cm": 28,
       "sesgo_cm": -6,
       "dentro_de_la_banda": 30,
       "sin_cambio": {
-       "casos": 50,
-       "error_tipico_cm": 34,
-       "sesgo_cm": -12
+       "casos": 51,
+       "error_tipico_cm": 35,
+       "sesgo_cm": -13
       },
       "banda_media_cm": 18
      },
      "10": {
-      "casos": 47,
+      "casos": 48,
       "error_tipico_cm": 41,
-      "sesgo_cm": -10,
-      "dentro_de_la_banda": 27,
+      "sesgo_cm": -11,
+      "dentro_de_la_banda": 28,
       "sin_cambio": {
-       "casos": 47,
+       "casos": 48,
        "error_tipico_cm": 49,
-       "sesgo_cm": -17
+       "sesgo_cm": -18
       },
       "banda_media_cm": 26
      },
@@ -1914,16 +2094,28 @@
    "metodos": {
     "arboles": {
      "1": {
-      "casos": 2,
-      "error_tipico_cm": 2,
-      "sesgo_cm": -2,
+      "casos": 3,
+      "error_tipico_cm": 3,
+      "sesgo_cm": 0,
       "dentro_de_la_banda": 2,
       "sin_cambio": {
-       "casos": 2,
-       "error_tipico_cm": 8,
-       "sesgo_cm": -8
+       "casos": 3,
+       "error_tipico_cm": 6,
+       "sesgo_cm": -6
       },
       "banda_media_cm": 4
+     },
+     "4": {
+      "casos": 1,
+      "error_tipico_cm": 11,
+      "sesgo_cm": 11,
+      "dentro_de_la_banda": 0,
+      "sin_cambio": {
+       "casos": 1,
+       "error_tipico_cm": 20,
+       "sesgo_cm": -20
+      },
+      "banda_media_cm": 10
      }
     },
     "lineal": {
@@ -1940,36 +2132,36 @@
       "banda_media_cm": 6
      },
      "4": {
-      "casos": 53,
+      "casos": 54,
       "error_tipico_cm": 24,
       "sesgo_cm": -2,
-      "dentro_de_la_banda": 39,
+      "dentro_de_la_banda": 40,
       "sin_cambio": {
-       "casos": 53,
+       "casos": 54,
        "error_tipico_cm": 26,
-       "sesgo_cm": -7
+       "sesgo_cm": -8
       },
       "banda_media_cm": 13
      },
      "7": {
-      "casos": 50,
-      "error_tipico_cm": 36,
+      "casos": 51,
+      "error_tipico_cm": 35,
       "sesgo_cm": -5,
-      "dentro_de_la_banda": 32,
+      "dentro_de_la_banda": 33,
       "sin_cambio": {
-       "casos": 50,
+       "casos": 51,
        "error_tipico_cm": 38,
-       "sesgo_cm": -12
+       "sesgo_cm": -13
       },
       "banda_media_cm": 20
      },
      "10": {
-      "casos": 47,
-      "error_tipico_cm": 52,
-      "sesgo_cm": -12,
-      "dentro_de_la_banda": 30,
+      "casos": 48,
+      "error_tipico_cm": 51,
+      "sesgo_cm": -11,
+      "dentro_de_la_banda": 31,
       "sin_cambio": {
-       "casos": 47,
+       "casos": 48,
        "error_tipico_cm": 54,
        "sesgo_cm": -18
       },
@@ -2008,16 +2200,28 @@
    "metodos": {
     "arboles": {
      "1": {
-      "casos": 2,
+      "casos": 3,
       "error_tipico_cm": 2,
       "sesgo_cm": 2,
-      "dentro_de_la_banda": 2,
+      "dentro_de_la_banda": 3,
       "sin_cambio": {
-       "casos": 2,
+       "casos": 3,
        "error_tipico_cm": 3,
-       "sesgo_cm": -2
+       "sesgo_cm": -3
       },
       "banda_media_cm": 4
+     },
+     "4": {
+      "casos": 1,
+      "error_tipico_cm": 10,
+      "sesgo_cm": 10,
+      "dentro_de_la_banda": 1,
+      "sin_cambio": {
+       "casos": 1,
+       "error_tipico_cm": 11,
+       "sesgo_cm": -11
+      },
+      "banda_media_cm": 10
      }
     },
     "lineal": {
@@ -2034,40 +2238,40 @@
       "banda_media_cm": 6
      },
      "4": {
-      "casos": 53,
+      "casos": 54,
       "error_tipico_cm": 13,
-      "sesgo_cm": -2,
+      "sesgo_cm": -1,
       "dentro_de_la_banda": 45,
       "sin_cambio": {
-       "casos": 53,
-       "error_tipico_cm": 17,
+       "casos": 54,
+       "error_tipico_cm": 16,
        "sesgo_cm": -7
       },
       "banda_media_cm": 13
      },
      "7": {
-      "casos": 50,
+      "casos": 51,
       "error_tipico_cm": 21,
       "sesgo_cm": -4,
-      "dentro_de_la_banda": 40,
+      "dentro_de_la_banda": 41,
       "sin_cambio": {
-       "casos": 50,
+       "casos": 51,
        "error_tipico_cm": 27,
-       "sesgo_cm": -11
+       "sesgo_cm": -12
       },
       "banda_media_cm": 20
      },
      "10": {
-      "casos": 47,
+      "casos": 48,
       "error_tipico_cm": 29,
       "sesgo_cm": -9,
-      "dentro_de_la_banda": 39,
+      "dentro_de_la_banda": 40,
       "sin_cambio": {
-       "casos": 47,
+       "casos": 48,
        "error_tipico_cm": 39,
        "sesgo_cm": -17
       },
-      "banda_media_cm": 31
+      "banda_media_cm": 30
      },
      "15": {
       "casos": 43,
@@ -2091,16 +2295,28 @@
    "metodos": {
     "arboles": {
      "1": {
-      "casos": 2,
-      "error_tipico_cm": 21,
-      "sesgo_cm": 14,
-      "dentro_de_la_banda": 1,
+      "casos": 3,
+      "error_tipico_cm": 17,
+      "sesgo_cm": 9,
+      "dentro_de_la_banda": 2,
       "sin_cambio": {
-       "casos": 2,
-       "error_tipico_cm": 33,
-       "sesgo_cm": 22
+       "casos": 3,
+       "error_tipico_cm": 27,
+       "sesgo_cm": 13
       },
       "banda_media_cm": 13
+     },
+     "4": {
+      "casos": 1,
+      "error_tipico_cm": 9,
+      "sesgo_cm": -9,
+      "dentro_de_la_banda": 1,
+      "sin_cambio": {
+       "casos": 1,
+       "error_tipico_cm": 19,
+       "sesgo_cm": -19
+      },
+      "banda_media_cm": 19
      }
     },
     "lineal": {
@@ -2117,36 +2333,36 @@
       "banda_media_cm": 7
      },
      "4": {
-      "casos": 59,
+      "casos": 60,
       "error_tipico_cm": 13,
       "sesgo_cm": -4,
-      "dentro_de_la_banda": 48,
+      "dentro_de_la_banda": 49,
       "sin_cambio": {
-       "casos": 59,
+       "casos": 60,
        "error_tipico_cm": 19,
        "sesgo_cm": -10
       },
       "banda_media_cm": 13
      },
      "7": {
-      "casos": 56,
+      "casos": 57,
       "error_tipico_cm": 18,
       "sesgo_cm": -7,
-      "dentro_de_la_banda": 46,
+      "dentro_de_la_banda": 47,
       "sin_cambio": {
-       "casos": 56,
+       "casos": 57,
        "error_tipico_cm": 30,
        "sesgo_cm": -16
       },
       "banda_media_cm": 18
      },
      "10": {
-      "casos": 53,
+      "casos": 54,
       "error_tipico_cm": 24,
       "sesgo_cm": -11,
-      "dentro_de_la_banda": 41,
+      "dentro_de_la_banda": 42,
       "sin_cambio": {
-       "casos": 53,
+       "casos": 54,
        "error_tipico_cm": 40,
        "sesgo_cm": -23
       },
@@ -2174,49 +2390,49 @@
    "metodos": {
     "lineal": {
      "1": {
-      "casos": 61,
+      "casos": 62,
       "error_tipico_cm": 4,
       "sesgo_cm": -1,
-      "dentro_de_la_banda": 59,
+      "dentro_de_la_banda": 60,
       "sin_cambio": {
-       "casos": 61,
+       "casos": 62,
        "error_tipico_cm": 5,
        "sesgo_cm": -2
       },
       "banda_media_cm": 8
      },
      "4": {
-      "casos": 59,
+      "casos": 60,
       "error_tipico_cm": 11,
       "sesgo_cm": -3,
-      "dentro_de_la_banda": 51,
+      "dentro_de_la_banda": 52,
       "sin_cambio": {
-       "casos": 59,
+       "casos": 60,
        "error_tipico_cm": 16,
        "sesgo_cm": -9
       },
       "banda_media_cm": 15
      },
      "7": {
-      "casos": 56,
+      "casos": 57,
       "error_tipico_cm": 20,
       "sesgo_cm": -6,
-      "dentro_de_la_banda": 42,
+      "dentro_de_la_banda": 43,
       "sin_cambio": {
-       "casos": 56,
+       "casos": 57,
        "error_tipico_cm": 27,
        "sesgo_cm": -16
       },
-      "banda_media_cm": 20
+      "banda_media_cm": 21
      },
      "10": {
-      "casos": 53,
+      "casos": 54,
       "error_tipico_cm": 25,
-      "sesgo_cm": -11,
-      "dentro_de_la_banda": 42,
+      "sesgo_cm": -10,
+      "dentro_de_la_banda": 43,
       "sin_cambio": {
-       "casos": 53,
-       "error_tipico_cm": 38,
+       "casos": 54,
+       "error_tipico_cm": 37,
        "sesgo_cm": -22
       },
       "banda_media_cm": 29
@@ -2243,16 +2459,28 @@
    "metodos": {
     "arboles": {
      "1": {
-      "casos": 2,
-      "error_tipico_cm": 4,
-      "sesgo_cm": 2,
-      "dentro_de_la_banda": 2,
+      "casos": 3,
+      "error_tipico_cm": 3,
+      "sesgo_cm": 1,
+      "dentro_de_la_banda": 3,
       "sin_cambio": {
-       "casos": 2,
-       "error_tipico_cm": 4,
-       "sesgo_cm": -2
+       "casos": 3,
+       "error_tipico_cm": 5,
+       "sesgo_cm": -3
       },
       "banda_media_cm": 6
+     },
+     "4": {
+      "casos": 1,
+      "error_tipico_cm": 3,
+      "sesgo_cm": 3,
+      "dentro_de_la_banda": 1,
+      "sin_cambio": {
+       "casos": 1,
+       "error_tipico_cm": 10,
+       "sesgo_cm": -10
+      },
+      "banda_media_cm": 12
      }
     },
     "lineal": {
@@ -2269,36 +2497,36 @@
       "banda_media_cm": 7
      },
      "4": {
-      "casos": 56,
+      "casos": 57,
       "error_tipico_cm": 9,
       "sesgo_cm": -4,
-      "dentro_de_la_banda": 47,
+      "dentro_de_la_banda": 48,
       "sin_cambio": {
-       "casos": 56,
+       "casos": 57,
        "error_tipico_cm": 12,
        "sesgo_cm": -8
       },
       "banda_media_cm": 14
      },
      "7": {
-      "casos": 53,
+      "casos": 54,
       "error_tipico_cm": 16,
       "sesgo_cm": -6,
-      "dentro_de_la_banda": 45,
+      "dentro_de_la_banda": 46,
       "sin_cambio": {
-       "casos": 53,
+       "casos": 54,
        "error_tipico_cm": 23,
        "sesgo_cm": -14
       },
       "banda_media_cm": 19
      },
      "10": {
-      "casos": 50,
-      "error_tipico_cm": 21,
-      "sesgo_cm": -10,
-      "dentro_de_la_banda": 44,
+      "casos": 51,
+      "error_tipico_cm": 20,
+      "sesgo_cm": -9,
+      "dentro_de_la_banda": 45,
       "sin_cambio": {
-       "casos": 50,
+       "casos": 51,
        "error_tipico_cm": 33,
        "sesgo_cm": -21
       },
@@ -2337,16 +2565,28 @@
    "metodos": {
     "arboles": {
      "1": {
-      "casos": 2,
-      "error_tipico_cm": 3,
+      "casos": 3,
+      "error_tipico_cm": 2,
       "sesgo_cm": 2,
-      "dentro_de_la_banda": 2,
+      "dentro_de_la_banda": 3,
       "sin_cambio": {
-       "casos": 2,
-       "error_tipico_cm": 0,
-       "sesgo_cm": 0
+       "casos": 3,
+       "error_tipico_cm": 2,
+       "sesgo_cm": -1
       },
       "banda_media_cm": 10
+     },
+     "4": {
+      "casos": 1,
+      "error_tipico_cm": 7,
+      "sesgo_cm": 7,
+      "dentro_de_la_banda": 1,
+      "sin_cambio": {
+       "casos": 1,
+       "error_tipico_cm": 5,
+       "sesgo_cm": -5
+      },
+      "banda_media_cm": 17
      }
     },
     "lineal": {
@@ -2363,36 +2603,36 @@
       "banda_media_cm": 11
      },
      "4": {
-      "casos": 59,
+      "casos": 60,
       "error_tipico_cm": 13,
       "sesgo_cm": -7,
-      "dentro_de_la_banda": 46,
+      "dentro_de_la_banda": 47,
       "sin_cambio": {
-       "casos": 59,
+       "casos": 60,
        "error_tipico_cm": 12,
        "sesgo_cm": -9
       },
       "banda_media_cm": 17
      },
      "7": {
-      "casos": 56,
+      "casos": 57,
       "error_tipico_cm": 18,
       "sesgo_cm": -11,
-      "dentro_de_la_banda": 39,
+      "dentro_de_la_banda": 40,
       "sin_cambio": {
-       "casos": 56,
+       "casos": 57,
        "error_tipico_cm": 19,
        "sesgo_cm": -14
       },
       "banda_media_cm": 21
      },
      "10": {
-      "casos": 53,
-      "error_tipico_cm": 22,
+      "casos": 54,
+      "error_tipico_cm": 21,
       "sesgo_cm": -16,
-      "dentro_de_la_banda": 40,
+      "dentro_de_la_banda": 41,
       "sin_cambio": {
-       "casos": 53,
+       "casos": 54,
        "error_tipico_cm": 27,
        "sesgo_cm": -21
       },
@@ -2420,16 +2660,28 @@
    "metodos": {
     "arboles": {
      "1": {
-      "casos": 2,
+      "casos": 3,
       "error_tipico_cm": 4,
-      "sesgo_cm": 1,
-      "dentro_de_la_banda": 2,
+      "sesgo_cm": -1,
+      "dentro_de_la_banda": 3,
       "sin_cambio": {
-       "casos": 2,
-       "error_tipico_cm": 4,
-       "sesgo_cm": -2
+       "casos": 3,
+       "error_tipico_cm": 5,
+       "sesgo_cm": -3
       },
       "banda_media_cm": 11
+     },
+     "4": {
+      "casos": 1,
+      "error_tipico_cm": 0,
+      "sesgo_cm": 0,
+      "dentro_de_la_banda": 1,
+      "sin_cambio": {
+       "casos": 1,
+       "error_tipico_cm": 8,
+       "sesgo_cm": -8
+      },
+      "banda_media_cm": 17
      }
     },
     "lineal": {
@@ -2446,37 +2698,37 @@
       "banda_media_cm": 13
      },
      "4": {
-      "casos": 59,
+      "casos": 60,
       "error_tipico_cm": 20,
       "sesgo_cm": -6,
-      "dentro_de_la_banda": 46,
+      "dentro_de_la_banda": 47,
       "sin_cambio": {
-       "casos": 59,
+       "casos": 60,
        "error_tipico_cm": 22,
        "sesgo_cm": -8
       },
       "banda_media_cm": 19
      },
      "7": {
-      "casos": 56,
+      "casos": 57,
       "error_tipico_cm": 24,
       "sesgo_cm": -10,
-      "dentro_de_la_banda": 43,
+      "dentro_de_la_banda": 44,
       "sin_cambio": {
-       "casos": 56,
+       "casos": 57,
        "error_tipico_cm": 26,
        "sesgo_cm": -14
       },
       "banda_media_cm": 23
      },
      "10": {
-      "casos": 53,
-      "error_tipico_cm": 27,
+      "casos": 54,
+      "error_tipico_cm": 26,
       "sesgo_cm": -14,
-      "dentro_de_la_banda": 39,
+      "dentro_de_la_banda": 40,
       "sin_cambio": {
-       "casos": 53,
-       "error_tipico_cm": 33,
+       "casos": 54,
+       "error_tipico_cm": 32,
        "sesgo_cm": -20
       },
       "banda_media_cm": 27
@@ -2509,16 +2761,28 @@
    "metodos": {
     "arboles": {
      "1": {
-      "casos": 2,
-      "error_tipico_cm": 4,
-      "sesgo_cm": 3,
-      "dentro_de_la_banda": 2,
+      "casos": 3,
+      "error_tipico_cm": 3,
+      "sesgo_cm": 1,
+      "dentro_de_la_banda": 3,
       "sin_cambio": {
-       "casos": 2,
-       "error_tipico_cm": 2,
-       "sesgo_cm": -1
+       "casos": 3,
+       "error_tipico_cm": 4,
+       "sesgo_cm": -3
       },
       "banda_media_cm": 14
+     },
+     "4": {
+      "casos": 1,
+      "error_tipico_cm": 1,
+      "sesgo_cm": -1,
+      "dentro_de_la_banda": 1,
+      "sin_cambio": {
+       "casos": 1,
+       "error_tipico_cm": 11,
+       "sesgo_cm": -11
+      },
+      "banda_media_cm": 20
      }
     },
     "lineal": {
@@ -2535,36 +2799,36 @@
       "banda_media_cm": 16
      },
      "4": {
-      "casos": 50,
-      "error_tipico_cm": 24,
+      "casos": 51,
+      "error_tipico_cm": 23,
       "sesgo_cm": -10,
-      "dentro_de_la_banda": 35,
+      "dentro_de_la_banda": 36,
       "sin_cambio": {
-       "casos": 50,
+       "casos": 51,
        "error_tipico_cm": 10,
        "sesgo_cm": -7
       },
       "banda_media_cm": 22
      },
      "7": {
-      "casos": 47,
+      "casos": 48,
       "error_tipico_cm": 31,
       "sesgo_cm": -15,
-      "dentro_de_la_banda": 30,
+      "dentro_de_la_banda": 31,
       "sin_cambio": {
-       "casos": 47,
+       "casos": 48,
        "error_tipico_cm": 16,
        "sesgo_cm": -12
       },
       "banda_media_cm": 26
      },
      "10": {
-      "casos": 44,
+      "casos": 45,
       "error_tipico_cm": 33,
       "sesgo_cm": -19,
-      "dentro_de_la_banda": 28,
+      "dentro_de_la_banda": 29,
       "sin_cambio": {
-       "casos": 44,
+       "casos": 45,
        "error_tipico_cm": 22,
        "sesgo_cm": -18
       },
@@ -2598,16 +2862,28 @@
    "metodos": {
     "arboles": {
      "1": {
-      "casos": 2,
-      "error_tipico_cm": 4,
-      "sesgo_cm": -3,
-      "dentro_de_la_banda": 2,
+      "casos": 3,
+      "error_tipico_cm": 7,
+      "sesgo_cm": -6,
+      "dentro_de_la_banda": 3,
       "sin_cambio": {
-       "casos": 2,
-       "error_tipico_cm": 6,
-       "sesgo_cm": -4
+       "casos": 3,
+       "error_tipico_cm": 8,
+       "sesgo_cm": -7
       },
       "banda_media_cm": 22
+     },
+     "4": {
+      "casos": 1,
+      "error_tipico_cm": 12,
+      "sesgo_cm": -12,
+      "dentro_de_la_banda": 1,
+      "sin_cambio": {
+       "casos": 1,
+       "error_tipico_cm": 21,
+       "sesgo_cm": -21
+      },
+      "banda_media_cm": 26
      }
     },
     "lineal": {
@@ -2624,36 +2900,36 @@
       "banda_media_cm": 25
      },
      "4": {
-      "casos": 59,
+      "casos": 60,
       "error_tipico_cm": 20,
       "sesgo_cm": -7,
-      "dentro_de_la_banda": 53,
+      "dentro_de_la_banda": 54,
       "sin_cambio": {
-       "casos": 59,
+       "casos": 60,
        "error_tipico_cm": 15,
        "sesgo_cm": -8
       },
       "banda_media_cm": 31
      },
      "7": {
-      "casos": 56,
+      "casos": 57,
       "error_tipico_cm": 25,
       "sesgo_cm": -10,
       "dentro_de_la_banda": 45,
       "sin_cambio": {
-       "casos": 56,
-       "error_tipico_cm": 18,
+       "casos": 57,
+       "error_tipico_cm": 19,
        "sesgo_cm": -12
       },
       "banda_media_cm": 34
      },
      "10": {
-      "casos": 53,
+      "casos": 54,
       "error_tipico_cm": 27,
       "sesgo_cm": -14,
       "dentro_de_la_banda": 44,
       "sin_cambio": {
-       "casos": 53,
+       "casos": 54,
        "error_tipico_cm": 23,
        "sesgo_cm": -17
       },
@@ -2681,16 +2957,28 @@
    "metodos": {
     "arboles": {
      "1": {
-      "casos": 2,
-      "error_tipico_cm": 1,
-      "sesgo_cm": 0,
-      "dentro_de_la_banda": 2,
+      "casos": 3,
+      "error_tipico_cm": 4,
+      "sesgo_cm": -2,
+      "dentro_de_la_banda": 3,
       "sin_cambio": {
-       "casos": 2,
-       "error_tipico_cm": 2,
-       "sesgo_cm": -2
+       "casos": 3,
+       "error_tipico_cm": 6,
+       "sesgo_cm": -4
       },
       "banda_media_cm": 24
+     },
+     "4": {
+      "casos": 1,
+      "error_tipico_cm": 13,
+      "sesgo_cm": -13,
+      "dentro_de_la_banda": 1,
+      "sin_cambio": {
+       "casos": 1,
+       "error_tipico_cm": 21,
+       "sesgo_cm": -21
+      },
+      "banda_media_cm": 29
      }
     },
     "lineal": {
@@ -2707,36 +2995,36 @@
       "banda_media_cm": 29
      },
      "4": {
-      "casos": 59,
+      "casos": 60,
       "error_tipico_cm": 23,
       "sesgo_cm": -6,
-      "dentro_de_la_banda": 53,
+      "dentro_de_la_banda": 54,
       "sin_cambio": {
-       "casos": 59,
+       "casos": 60,
        "error_tipico_cm": 17,
        "sesgo_cm": -6
       },
       "banda_media_cm": 34
      },
      "7": {
-      "casos": 56,
+      "casos": 57,
       "error_tipico_cm": 28,
       "sesgo_cm": -9,
-      "dentro_de_la_banda": 46,
+      "dentro_de_la_banda": 47,
       "sin_cambio": {
-       "casos": 56,
+       "casos": 57,
        "error_tipico_cm": 20,
        "sesgo_cm": -10
       },
       "banda_media_cm": 38
      },
      "10": {
-      "casos": 53,
+      "casos": 54,
       "error_tipico_cm": 29,
-      "sesgo_cm": -13,
+      "sesgo_cm": -14,
       "dentro_de_la_banda": 43,
       "sin_cambio": {
-       "casos": 53,
+       "casos": 54,
        "error_tipico_cm": 24,
        "sesgo_cm": -15
       },
