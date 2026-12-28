@@ -162,9 +162,14 @@ function cambioEntrada(id, t, desde, hasta){
   return null;
 }
 var PROJ_MEMO={};
+// En el río Paraguay (Puerto Pilcomayo y Formosa) la proyección se muestra solo hasta VIGIA_DIAS_PARAGUAY días: la app no tiene
+// puertos de más arriba (Asunción, Concepción) y, al medirla contra lo que pasó, a 7-15 días se quedaba corta por más de un metro.
+var VIGIA_DIAS_PARAGUAY=4;
+function vigiaCorta(estId){ var e=estById(+estId); return !!(e&&e.rio==="Paraguay"); }
 function projectStation(estId){
   if(PROJ_MEMO.hasOwnProperty(estId)) return PROJ_MEMO[estId];
-  var r=projectStationRaw(estId); PROJ_MEMO[estId]=r; return r;
+  var r=projectStationRaw(estId); if(r&&vigiaCorta(estId)) r=r.slice(0,VIGIA_DIAS_PARAGUAY);
+  PROJ_MEMO[estId]=r; return r;
 }
 function entradasTxt(M, estId){
   var nom=[]; (M&&M.entradas||[]).forEach(function(x){ if(x.id!==estId && nom.indexOf(x.nombre)<0) nom.push(x.nombre); });
@@ -503,6 +508,7 @@ function renderProj(proj,dv,z,e){
   $("projComo").textContent= dv ? porQueDifiere(dv)+" Por eso esta semana se muestra en gris: guiate por el INA."
     : usaProyServidor(z.estacion) ? "Mira cuánto subió o bajó el río en las últimas semanas en "+e.nombre+" y aguas arriba ("+miraTxt(z.estacion)+"), busca los días parecidos a hoy "+(D.proy.desde?"desde "+D.proy.desde.slice(0,4):"de las últimas décadas")+" y, con lo que hizo el río después, estima cómo sigue en el puerto de "+e.nombre+". No es un pronóstico oficial: cuando el INA publica, vale el del INA."
     : "Mira cuánto subió o bajó el río en las últimas dos semanas en "+miraTxt(z.estacion)+" y, con lo que pasó "+(D.modelo&&D.modelo.desde?"desde "+D.modelo.desde.slice(0,4):"en los últimos "+((D.modelo&&D.modelo.anios)||3)+" años")+", estima cómo sigue en el puerto de "+e.nombre+". No es un pronóstico oficial: cuando el INA publica, vale el del INA.";
+  if(vigiaCorta(z.estacion)) $("projComo").textContent+=" En este puerto se muestra solo hasta "+VIGIA_DIAS_PARAGUAY+" días: el río Paraguay puede subir mucho por agua que viene de más arriba, donde esta app no tiene puertos, y a más días la estimación se quedaba corta. Para más adelante, seguí los partes del INA.";
 }
 function renderDamsMini(){
   var box=$("damsMiniList"); box.textContent=""; var list=(D.ctx&&D.ctx.represas)||[];
