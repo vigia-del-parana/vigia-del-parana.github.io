@@ -70,15 +70,16 @@ function pointInRing(lng,lat,ring){ var inside=false; for(var i=0,j=ring.length-
 function pointInFeature(lng,lat,f){ var g=f.geometry, polys=g.type==="Polygon"?[g.coordinates]:g.coordinates; for(var i=0;i<polys.length;i++){ if(pointInRing(lng,lat,polys[i][0])){ var hole=false; for(var h=1;h<polys[i].length;h++){ if(pointInRing(lng,lat,polys[i][h])) hole=true; } if(!hole) return true; } } return false; }
 function estById(id){ for(var i=0;i<D.est.length;i++){ if(D.est[i].id===id) return D.est[i]; } return null; }
 /* Altura estimada con un sensor automático cercano, para cuando el INA todavía no publicó la oficial.
-   Vale mientras el último dato oficial no sea el de hoy y la lectura del sensor tenga menos de
-   30 horas: así el número principal no queda viejo. Apenas el INA publica, vuelve el oficial. */
+   Vale mientras la lectura del sensor tenga menos de 30 horas y sea bien posterior al último dato
+   oficial: 6 horas si el oficial es de un día anterior, y 10 horas si el oficial es de hoy
+   (así durante el día el número principal sigue al río y no queda viejo). */
 function estimadoDe(id,last){
   if(!D.alturas) return null;
   var it=null; D.alturas.estaciones.forEach(function(x){ if(x.id===id) it=x; });
-  var es=it&&it.estimado; if(!es||es.valor==null||es.base_fecha!==last[0]||!(es.fecha>last[0])) return null;
-  if(last[0]>=todayStr()) return null;
-  var t=new Date(es.fecha+"T"+(es.hora||"00:00")+":00-03:00").getTime();
+  var es=it&&it.estimado; if(!es||es.valor==null||es.base_fecha!==last[0]) return null;
+  var t=new Date(es.fecha+"T"+(es.hora||"00:00")+":00-03:00").getTime(), baseT=Date.parse(last[0]+"T03:00:00Z");
   if(isNaN(t) || Date.now()-t>30*3600000) return null;
+  if(t-baseT < (last[0]>=todayStr()?10:6)*3600000) return null;
   return es;
 }
 /* Al abrir la app, el celular le pide la última lectura al sensor automático del INA, para que el
@@ -88,7 +89,7 @@ var SENS_TRY={};
 function refrescarSensor(id,last){
   if(!D.alturas||typeof fetch!=="function") return;
   var it=null; D.alturas.estaciones.forEach(function(x){ if(x.id===id) it=x; });
-  var sn=it&&it.sensor; if(!sn||sn.base_fecha!==last[0]||last[0]>=todayStr()) return;
+  var sn=it&&it.sensor; if(!sn||sn.base_fecha!==last[0]) return;
   if(SENS_TRY[id] && Date.now()-SENS_TRY[id]<10*60000) return;
   SENS_TRY[id]=Date.now();
   var dia=function(ms){ return new Date(ms).toISOString().slice(0,10); };
@@ -430,7 +431,7 @@ function render(){
   if(estim){
     $("hDelta").textContent="Estimado "+(estim.fecha===todayStr()?"hoy":"el "+dateLabel(estim.fecha))+" a las "+estim.hora.replace(/^0/,"")+" · niveles de tu zona";
     var cc=Math.round(estim.cambio*100);
-    hEst.textContent="El último dato oficial del INA es del "+dateLabel(last[0])+" ("+fmt(hOf)+" m). Este número es una estimación: el sensor automático "+estim.sensor+" "+(cc>0?"subió "+cc+" cm":cc<0?"bajó "+(-cc)+" cm":"no cambió")+" desde entonces. Puede diferir unos centímetros del dato oficial.";
+    hEst.textContent="El último dato oficial del INA es "+(last[0]===todayStr()?"de hoy":"del "+dateLabel(last[0]))+" ("+fmt(hOf)+" m). Este número es una estimación: el sensor automático "+estim.sensor+" "+(cc>0?"subió "+cc+" cm":cc<0?"bajó "+(-cc)+" cm":"no cambió")+" desde entonces. Puede diferir unos centímetros del dato oficial.";
     hEst.hidden=false;
   } else if(atrasoDato>=2){
     $("hDelta").textContent="Último dato del INA: "+dateLabel(last[0])+" (hace "+atrasoDato+" días) · niveles de tu zona";
