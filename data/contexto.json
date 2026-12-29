@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-26T07:58:15-03:00",
-  "resumen": "Sábado 26 de diciembre: el Paraná sigue en suba lenta, pero en Corrientes el avance empieza a desacelerarse (8,15 m, a 24 cm del récord de 1998), mientras Goya, Reconquista, Paraná y casi todos los puertos correntinos siguen por encima de su nivel de evacuación. Yacyretá mantiene abiertos el vertedero principal y Aña Cuá y la EBY prevé que el río siga subiendo hasta el 27/12; Itaipú sigue con el vertedero abierto, sin cifras nuevas. En Santa Fe el puerto marcó 5,64 m (5 cm más que ayer): está a 6 cm del nivel de evacuación (5,70 m), con unas 330 personas asistidas en Alto Verde y Colastiné Sur. El INA todavía no publicó una tabla nueva y sigue vigente la del 22/12: 5,63 m para el 29/12 y 6,01 m para el 5/01 en Santa Fe.",
+  "actualizado": "2026-12-29T07:48:21-03:00",
+  "resumen": "Martes 29 de diciembre, a la mañana: el Paraná sigue subiendo, más despacio, en el tramo medio y bajo. Yacyretá prevé que el ingreso baje de unos 36.000 a 29.000 m³/s en los próximos días si no hay lluvias fuertes, e Itaipú sigue vertiendo sin cifra nueva. Corrientes (8,27 m), Goya (6,63 m), Reconquista (6,35 m), La Paz (6,30 m) y Paraná (5,59 m) están sobre su nivel de evacuación, y Rosario (5,09 m) supera la alerta y está a 21 cm de la evacuación. En Santa Fe el puerto marcó 5,82 m a las 6 de hoy (apenas 1 cm más que el lunes), 12 cm sobre la evacuación y a 6 cm del pico de 5,88 m de la primera crecida, con unas 400 personas asistidas en tres centros. Para el miércoles 30 hay alerta naranja por tormentas fuertes en La Capital (50 a 120 mm), que exigirá al sistema de bombeo; el INA todavía no publicó la tabla de hoy.",
   "represas": [
     {
       "nombre": "Itaipú",
@@ -8,21 +8,21 @@
       "valor": "≈ 17.000",
       "unidad": "m³/s",
       "valorNota": "Caudal por el vertedero previsto para el 16/12 (RDN, BAE Negocios); desde entonces no se encontró una cifra nueva, solo que la descarga sigue en aumento y que el nivel en Ciudad del Este se estabiliza cerca de 120,3 m.",
-      "detalle": "Itaipú sigue con el vertedero abierto y la descarga en aumento; no se encontró una cifra nueva de caudal. El 24/12 Infobae contó que el Paraná en Puerto Iguazú se estabilizó en unos 33 m, condicionado por lo que libera Itaipú. En Ciudad del Este el río llegó a 120,22 m el 22/12 y había unas 171 familias en albergues, según La Nación (Paraguay).",
+      "detalle": "Itaipú sigue con el vertedero abierto y no se encontró una cifra nueva de caudal desde el 19/12. Aguas abajo hay señales de alivio: Puerto Iguazú ya bajó a unos 29,2 m (28/12) y Libertad y Eldorado descienden, según Prefectura. En Ciudad del Este el río llegó a 120,22 m el 22/12, con unas 171 familias en albergues (La Nación, Paraguay).",
       "fecha": "2026-12-19",
       "fuente": "ABC Color 19/12 (boletín de Itaipú del 18/12); Itaipú Binacional 16/12",
       "url": "https://www.abc.com.py/este/2026/12/19/asistencia-de-itaipu-llega-a-ciudad-del-este-pero-no-alcanza-a-los-evacuados-de-presidente-franco/"
     },
     {
       "nombre": "Yacyretá",
-      "estado": "Vertedero principal y Aña Cuá abiertos",
-      "valor": "≈ 21.700",
+      "estado": "Vertedero principal y Aña Cuá abiertos (último parte del 21/12); descenso gradual previsto",
+      "valor": "≈ 36.000",
       "unidad": "m³/s",
-      "valorNota": "Suma de los dos brazos del vertedero en el Resumen Ejecutivo N° 6179 de la EBY del 21/12: 10.800 m³/s por el brazo principal y 10.900 m³/s por Aña Cuá. El ingreso al embalse se pronosticaba en 39.800 m³/s para el 21/12 y 38.700 m³/s para el 22/12; Ayolas marcaba 6,55 m.",
-      "detalle": "Yacyretá vierte menos que el 18/12 (unos 25.400 m³/s), pero el ingreso sigue muy por encima. Ituzaingó marcaba 4,98 m el 21/12 y 4,86 m el 26/12 (según Diario Época) (evacuación: 4,00 m) y la EBY prevé 4,5 a 4,9 m en los próximos días. El 22/12 la entidad explicó que opera primero el vertedero principal y que no puede almacenar agua; el paso Yacyretá (Ayolas–Ituzaingó) quedó habilitado para vehículos livianos de 9 a 19 h por el cierre de Clorinda. El director de la EBY dijo el 22/12 que las compuertas siguen abiertas y que el río podría seguir subiendo hasta el 27/12 para después bajar de a poco si no hay lluvias fuertes aguas arriba.",
-      "fecha": "2026-12-21",
-      "fuente": "EBY, Resumen Ejecutivo N° 6179 (21/12)",
-      "url": "https://www.eby.gov.py/cota-82-35-msnm-resumen-ejecutivo-n-6179-21-12-2026/"
+      "valorNota": "Caudal afluente al embalse estimado por la EBY para el 27/12 (es el ingreso, no el vertido). Para los próximos días prevé entre 34.000 y 29.000 m³/s. El último vertido informado es del 21/12: unos 21.700 m³/s (10.800 por el principal y 10.900 por Aña Cuá).",
+      "detalle": "En su alerta hidrológico del 27/12 la EBY anticipa un descenso gradual aguas abajo: Ituzaingó pasaría de 4,83 m a entre 4,60 y 3,80 m (evacuación: 4,00 m) y Ayolas de unos 6,4 m a entre 6,30 y 5,40 m. Aclara que depende de las represas de arriba y de nuevas lluvias, y que el trimestre diciembre–febrero tiene alta probabilidad de aguas altas por El Niño. El 28/12 Prefectura midió Ituzaingó en 4,70 m.",
+      "fecha": "2026-12-27",
+      "fuente": "EBY, alerta hidrológico del 27/12 (vía Primera Edición y ABC Color)",
+      "url": "https://www.primeraedicion.com.ar/nota/101172523/yacyreta-informo-que-durante-diciembre-el-caudal-del-rio-parana-supero-un-113-el-promedio-historico/"
     }
   ],
   "pronosticos": {
@@ -43,7 +43,7 @@
           "max": 8.4
         }
       ],
-      "nota": "Tabla oficial del INA del 22/12 (tendencias en valores medios diarios al 29/12 y al 05/01); central con rango mínimo-máximo. Nivel el 22/12 según la tabla: Corrientes 8,08 m (alerta 6,50 m, evacuación 7,00 m). Al 26/12 a la mañana todavía no se encontró la tabla nueva del INA (se esperaba la del viernes); mientras tanto sigue vigente la del 22/12. Al 24/12 ya había llegado a 8,13 m; el 26/12 marcó 8,15 m y el avance se desacelera."
+      "nota": "Tabla oficial del INA del 22/12 (tendencias en valores medios diarios al 29/12 y al 05/01); central con rango mínimo-máximo. Nivel el 22/12 según la tabla: Corrientes 8,08 m (alerta 6,50 m, evacuación 7,00 m). Sigue vigente: el INA no publicó tabla nueva (a las 8 del martes 29/12 todavía no estaba la de hoy). Última lectura: el 28/12 a las 18 marcó 8,28 m, todavía por debajo del central del 29/12 (8,35 m)."
     },
     "20": {
       "emitido": "2026-12-22",
@@ -62,7 +62,7 @@
           "max": 8.4
         }
       ],
-      "nota": "Tabla oficial del INA del 22/12 (tendencias en valores medios diarios al 29/12 y al 05/01); central con rango mínimo-máximo. Nivel el 22/12 según la tabla: Barranqueras 7,85 m (alerta 6,00 m, evacuación 6,50 m). Al 26/12 a la mañana todavía no se encontró la tabla nueva del INA (se esperaba la del viernes); mientras tanto sigue vigente la del 22/12."
+      "nota": "Tabla oficial del INA del 22/12 (tendencias en valores medios diarios al 29/12 y al 05/01); central con rango mínimo-máximo. Nivel el 22/12 según la tabla: Barranqueras 7,85 m (alerta 6,00 m, evacuación 6,50 m). Sigue vigente: el INA no publicó tabla nueva (a las 8 del martes 29/12 todavía no estaba la de hoy). El 28/12 a las 6 marcó 8,04 m (+9 cm respecto del dato anterior), 1,54 m sobre el nivel de evacuación; el 27/12 había tenido una baja puntual."
     },
     "23": {
       "emitido": "2026-12-22",
@@ -81,7 +81,7 @@
           "max": 6.5
         }
       ],
-      "nota": "Tabla oficial del INA del 22/12 (tendencias en valores medios diarios al 29/12 y al 05/01); central con rango mínimo-máximo. Nivel el 22/12 según la tabla: Goya 5,74 m (alerta 5,20 m, evacuación 5,70 m). Al 26/12 a la mañana todavía no se encontró la tabla nueva del INA (se esperaba la del viernes); mientras tanto sigue vigente la del 22/12."
+      "nota": "Tabla oficial del INA del 22/12 (tendencias en valores medios diarios al 29/12 y al 05/01); central con rango mínimo-máximo. Nivel el 22/12 según la tabla: Goya 5,74 m (alerta 5,20 m, evacuación 5,70 m). Sigue vigente: el INA no publicó tabla nueva (a las 8 del martes 29/12 todavía no estaba la de hoy). Última lectura: el 28/12 a las 18 marcó 6,65 m y seguía subiendo, por encima del máximo de la tabla para el 29/12 (6,30 m)."
     },
     "24": {
       "emitido": "2026-12-22",
@@ -100,7 +100,7 @@
           "max": 6.4
         }
       ],
-      "nota": "Tabla oficial del INA del 22/12 (tendencias en valores medios diarios al 29/12 y al 05/01); central con rango mínimo-máximo. Nivel el 22/12 según la tabla: Reconquista 5,45 m (alerta 5,10 m, evacuación 5,30 m). Al 26/12 a la mañana todavía no se encontró la tabla nueva del INA (se esperaba la del viernes); mientras tanto sigue vigente la del 22/12."
+      "nota": "Tabla oficial del INA del 22/12 (tendencias en valores medios diarios al 29/12 y al 05/01); central con rango mínimo-máximo. Nivel el 22/12 según la tabla: Reconquista 5,45 m (alerta 5,10 m, evacuación 5,30 m). Sigue vigente: el INA no publicó tabla nueva (a las 8 del martes 29/12 todavía no estaba la de hoy). Última lectura: el 28/12 marcó 6,35 m, por encima del máximo de la tabla para el 29/12 (6,20 m)."
     },
     "26": {
       "emitido": "2026-12-22",
@@ -119,7 +119,7 @@
           "max": 6.7
         }
       ],
-      "nota": "Tabla oficial del INA del 22/12 (tendencias en valores medios diarios al 29/12 y al 05/01); central con rango mínimo-máximo. Nivel el 22/12 según la tabla: La Paz 6,00 m (alerta 5,80 m, evacuación 6,150 m). Al 26/12 a la mañana todavía no se encontró la tabla nueva del INA (se esperaba la del viernes); mientras tanto sigue vigente la del 22/12."
+      "nota": "Tabla oficial del INA del 22/12 (tendencias en valores medios diarios al 29/12 y al 05/01); central con rango mínimo-máximo. Nivel el 22/12 según la tabla: La Paz 6,00 m (alerta 5,80 m, evacuación 6,15 m). Sigue vigente: el INA no publicó tabla nueva (a las 8 del martes 29/12 todavía no estaba la de hoy). El 28/12 a las 6 marcó 6,30 m (+10 cm), dentro del rango de la tabla para el 29/12 y 15 cm sobre la evacuación."
     },
     "29": {
       "emitido": "2026-12-22",
@@ -138,7 +138,7 @@
           "max": 6.2
         }
       ],
-      "nota": "Tabla oficial del INA del 22/12 (tendencias en valores medios diarios al 29/12 y al 05/01); central con rango mínimo-máximo. Nivel el 22/12 según la tabla: Paraná 5,27 m (alerta 4,70 m, evacuación 5,00 m). Al 26/12 a la mañana todavía no se encontró la tabla nueva del INA (se esperaba la del viernes); mientras tanto sigue vigente la del 22/12."
+      "nota": "Tabla oficial del INA del 22/12 (tendencias en valores medios diarios al 29/12 y al 05/01); central con rango mínimo-máximo. Nivel el 22/12 según la tabla: Paraná 5,27 m (alerta 4,70 m, evacuación 5,00 m). Sigue vigente: el INA no publicó tabla nueva (a las 8 del martes 29/12 todavía no estaba la de hoy). Última lectura: el 28/12 marcó 5,65 m y seguía subiendo, dentro del rango de la tabla para el 29/12 (5,30–5,80 m)."
     },
     "30": {
       "emitido": "2026-12-22",
@@ -157,7 +157,7 @@
           "max": 6.2
         }
       ],
-      "nota": "Tabla oficial del INA del 22/12 (tendencias en valores medios diarios al 29/12 y al 05/01); central con rango mínimo-máximo. Nivel el 22/12 según la tabla: Santa Fe 5,31 m (alerta 5,30 m, evacuación 5,70 m). Hoy 26/12 el puerto marcó 5,64 m (Prefectura). Al 26/12 a la mañana todavía no se encontró la tabla nueva del INA (se esperaba la del viernes); mientras tanto sigue vigente la del 22/12."
+      "nota": "Tabla oficial del INA del 22/12 (tendencias en valores medios diarios al 29/12 y al 05/01); central con rango mínimo-máximo. Nivel el 22/12 según la tabla: Santa Fe 5,31 m (alerta 5,30 m, evacuación 5,70 m). Sigue vigente: a las 8 del martes 29/12 todavía no estaba la tabla nueva. Última lectura: el 29/12 a las 6 el puerto marcó 5,82 m (+1 cm en 24 h), 12 cm sobre la evacuación y por encima del central de la tabla para hoy (5,63 m; máximo 5,90 m). Falta 6 cm para igualar el pico de 5,88 m de la primera crecida."
     },
     "34": {
       "emitido": "2026-12-22",
@@ -176,70 +176,75 @@
           "max": 5.4
         }
       ],
-      "nota": "Tabla oficial del INA del 22/12 (tendencias en valores medios diarios al 29/12 y al 05/01); central con rango mínimo-máximo. Nivel el 22/12 según la tabla: Rosario 4,89 m (alerta 5,00 m, evacuación 5,30 m). Al 26/12 a la mañana todavía no se encontró la tabla nueva del INA (se esperaba la del viernes); mientras tanto sigue vigente la del 22/12."
+      "nota": "Tabla oficial del INA del 22/12 (tendencias en valores medios diarios al 29/12 y al 05/01); central con rango mínimo-máximo. Nivel el 22/12 según la tabla: Rosario 4,89 m (alerta 5,00 m, evacuación 5,30 m). Sigue vigente: el INA no publicó tabla nueva (a las 8 del martes 29/12 todavía no estaba la de hoy). Última lectura: el 28/12 marcó 5,07 m, sobre la alerta (5,00 m) y dentro del rango de la tabla para el 29/12 (4,80–5,20 m)."
     }
   },
   "noticias": [
     {
-      "titulo": "El Paraná en Corrientes llegó a 8,15 m y el avance empieza a frenarse",
-      "fuente": "Diario Época (Corrientes)",
-      "fecha": "2026-12-26",
-      "url": "https://www.diarioepoca.com/1398432-el-rio-volvio-a-crecer-en-la-capital-y-quedo-cerca-del-record-de-1998",
-      "resumen": "El puerto quedó a 24 cm del máximo histórico de 1998 y los reportes indican que la suba se desacelera. Paso de la Patria e Itatí son los puntos más críticos y casi toda la costa correntina supera su nivel de evacuación."
+      "titulo": "El Paraná alcanzó los 5,82 m en Santa Fe y preocupa la llegada de fuertes tormentas",
+      "fuente": "Radio EME",
+      "fecha": "2026-12-29",
+      "url": "https://www.radioeme.com/2026/12/el-parana-alcanzo-los-582-metros-en-santa-fe-y-preocupa-la-llegada-de-fuertes-tormentas/",
+      "resumen": "Esta mañana el puerto subió 1 cm y quedó a 6 cm del pico de la primera crecida; las proyecciones indican que podría pasar los 6 m a comienzos de enero. Para el miércoles hay alerta naranja por tormentas con hasta 120 mm, un desafío para el bombeo de la ciudad."
     },
     {
-      "titulo": "Reconquista: el Paraná pasó los 6 m y se refuerzan las defensas del puerto",
-      "fuente": "ReconquistaHOY",
-      "fecha": "2026-12-26",
-      "url": "https://www.reconquistahoy.com/94924-imparable-el-desborde-del-parana-llego-a-medianoche-a-608-metros-y-empieza-a-ser-una-amenaza-para-la-poblacion-masiva-del-puerto",
-      "resumen": "A medianoche marcó 6,08 m y el INA proyecta 6,40 m para el 6 de enero. Se taparon con arena y silobolsas los portones del puerto comercial y la EPE hace cortes preventivos; son 16 familias afectadas en la ciudad."
+      "titulo": "Crecida del Paraná: superó el nivel de evacuación en Santa Fe, Reconquista y Coronda y Rosario sigue en alerta",
+      "fuente": "TodoNEA",
+      "fecha": "2026-12-29",
+      "url": "https://www.todonea.com/2026/12/29/crecida-del-rio-parana-supero-el-nivel-de-evacuacion-en-santa-fe-reconquista-y-coronda-y-mantiene-en-alerta-a-rosario/",
+      "resumen": "Con datos de Prefectura, repasa las alturas del lunes a la tarde: Reconquista 6,35 m, Coronda 5,71 m y Rosario 5,09 m. En General Obligado hay 108 evacuados y 258 autoevacuados, y ocho estaciones entrerrianas pasaron su nivel de evacuación."
     },
     {
-      "titulo": "Clorinda pide autoevacuarse tras el récord del río Paraguay",
+      "titulo": "Crecida del Paraná: el río llegó a 5,81 m en Santa Fe y ya son 398 los evacuados",
+      "fuente": "UNO Santa Fe",
+      "fecha": "2026-12-28",
+      "url": "https://www.unosantafe.com.ar/santa-fe/crecida-del-parana-instalaron-dos-bombas-colastine-norte-reforzar-el-drenaje-y-ascienden-398-los-evacuados-santa-fe-n10299975.html",
+      "resumen": "A las 18 el puerto de Santa Fe estaba 11 cm sobre la cota de evacuación y hay 398 personas en tres centros. Sumaron dos bombas en Colastiné Norte y hubo bolseo en el terraplén Garello, con las compuertas de la defensa cerradas."
+    },
+    {
+      "titulo": "Preocupación por El Niño: qué ciudades siguen en alerta o evacuación por las crecidas",
       "fuente": "Infobae",
-      "fecha": "2026-12-26",
-      "url": "https://www.infobae.com/sociedad/2026/12/26/luego-de-que-el-rio-paraguay-registrara-una-crecida-historica-pidieron-a-las-familias-de-clorinda-que-se-autoevacuen/",
-      "resumen": "Con 9,32 m el río superó la marca de 1983 y ya hay 1.233 familias evacuadas. La nota repasa también el Paraná: Barranqueras 7,95 m, Goya 6,42 m, Reconquista y Rosario en zona de evacuación y 335 personas alojadas en Santa Fe."
+      "fecha": "2026-12-28",
+      "url": "https://www.infobae.com/sociedad/2026/12/28/preocupacion-por-el-nino-cuales-son-las-ciudades-que-permanecen-en-alerta-de-evacuacion-por-las-fuertes-crecidas/",
+      "resumen": "Repasa los puntos afectados en siete provincias, con Barranqueras en alerta roja, Corrientes y Paso de la Patria muy por encima de la evacuación y Rosario a 23 cm de ese nivel. El INA anticipa lluvias fuertes en Corrientes hasta el 3 de enero."
     },
     {
-      "titulo": "El Paraná volvió a subir en Santa Fe: 5,61 m y a 9 cm de la evacuación",
-      "fuente": "Uno Santa Fe",
-      "fecha": "2026-12-25",
-      "url": "https://www.unosantafe.com.ar/santa-fe/el-parana-volvio-subir-santa-fe-y-llego-561-metros-quedo-9-centimetros-del-nivel-evacuacion-n10299548.html",
-      "resumen": "Siguen 329 personas asistidas en Alto Verde y Colastiné Sur. Terminaron 31 módulos habitacionales en Colastiné Norte y todas las estaciones de bombeo están operativas."
+      "titulo": "Reconquista: el río llegó a 6,34 m y elevan una defensa en el Club Náutico hasta los 7,40 m",
+      "fuente": "ReconquistaHOY",
+      "fecha": "2026-12-28",
+      "url": "https://www.reconquistahoy.com/94972-el-rio-llego-este-lunes-a-634-metros-en-puerto-reconquista-y-elevan-el-acceso-al-club-nautico-y-guarderia-amarras-hasta-los-740-m-para-convertirlo-en-una-defensa-definitiva",
+      "resumen": "El puerto comercial está bajo agua y el municipio contabiliza 19 familias afectadas; sigue el traslado de hacienda desde las islas. La intendencia dice que el sistema de defensas funciona y no ve necesaria una evacuación masiva."
     },
     {
-      "titulo": "Rosario: el Paraná está apenas sobre el nivel de alerta y el INA prevé 5,15 m para el 5 de enero",
-      "fuente": "Cadena 3 Rosario",
-      "fecha": "2026-12-25",
-      "url": "https://cadena3.com/noticia/sociedad/el-parana-se-mantiene-un-centimetro-por-encima-del-nivel-de-alerta-en-rosario_624868",
-      "resumen": "Con 5,01 m a las 8 de la mañana, el puerto quedó a 29 cm de la evacuación. Protección Civil no registra evacuados en el departamento."
-    },
-    {
-      "titulo": "Preocupa en toda la región la crecida del Paraná: Paraná, Diamante y Victoria superan la evacuación",
-      "fuente": "Análisis Digital (Entre Ríos)",
-      "fecha": "2026-12-25",
-      "url": "https://www.analisisdigital.com.ar/provinciales/2026/12/25/preocupa-en-toda-la-region-la-crecida-del-rio-parana-y-las-secuelas-que-provocaria",
-      "resumen": "La nota recorre la situación en Entre Ríos y el Litoral y advierte que nadie puede asegurar que el 5 de enero sea el pico. Cita las proyecciones del INA para Paraná, Santa Fe y La Paz."
+      "titulo": "Corrientes capital: unas mil personas autoevacuadas y corte de luz en La Tosquera",
+      "fuente": "Diario Época (Corrientes)",
+      "fecha": "2026-12-28",
+      "url": "https://www.diarioepoca.com/1398548-inundacion-en-la-ciudad-hay-mil-autoevacuados-y-un-barrio-sin-luz",
+      "resumen": "Unas mil personas están en casas de familiares y unas cien en los dos refugios oficiales. La distribuidora cortó la energía en el barrio La Tosquera por seguridad y dejó una alimentación mínima para la bomba de agua potable."
     }
   ],
   "fuentes_consultadas": [
-    "https://alerta.ina.gob.ar/a5/diario/reporte_diario (reporte del 23/12; sin tabla numérica nueva)",
-    "https://www.ina.gob.ar/archivos/alerta/TabProno20261222.pdf (última tabla del INA con valores, 22/12; no se encontró la del viernes 25/12)",
-    "https://www.ellitoral.com/servicios/clima/altura_rios (Prefectura, Santa Fe 5,64 m al 26/12)",
-    "https://www.eby.org.ar/informe-hidrologico (Alerta Hidrológico N° 8, 21/12)",
-    "https://www.eby.gov.py/cota-82-35-msnm-resumen-ejecutivo-n-6179-21-12-2026/",
-    "https://www.abc.com.py/clima/2026/12/22/eby-mantiene-abiertas-sus-compuertas-y-preve-que-la-riada-siga-hasta-fin-de-mes/",
-    "https://www.itaipu.gov.py/noticias/energia/itaipu-aumenta-la-descarga-por-las-compuertas-del-vertedero-para-regular-nivel-del-embalse-ante-intensas-lluvias",
+    "https://www.ina.gob.ar/alerta/ (portal INA al 28/12 19:45: el único pronóstico del Paraná sigue siendo el del 22/12)",
+    "https://www.ina.gob.ar/archivos/alerta/TabProno_20261222.pdf (tabla del INA del 22/12, de donde salen los pronósticos cargados)",
+    "https://www.ina.gob.ar/archivos/alerta/Cuadro_2026dic27.pdf (informe hidrométrico del 27/12; el del 28/12 todavía no estaba publicado)",
+    "https://www.ellitoral.com/servicios/clima/altura_rios (alturas de Prefectura Naval al 28/12 a las 6 h)",
+    "https://contenidosweb.prefecturanaval.gob.ar/alturas/ (Prefectura Naval, 28/12)",
+    "https://www.primeraedicion.com.ar/nota/101172523/yacyreta-informo-que-durante-diciembre-el-caudal-del-rio-parana-supero-un-113-el-promedio-historico/ (alerta hidrológico de la EBY, 27/12)",
+    "https://www.abc.com.py/clima/2026/12/27/yacyreta-preve-descenso-del-parana-pero-persiste-riesgo-de-inundacion/",
+    "https://www.eby.gov.py/ (sin resumen ejecutivo nuevo posterior al del 21/12)",
     "https://www.abc.com.py/este/2026/12/19/asistencia-de-itaipu-llega-a-ciudad-del-este-pero-no-alcanza-a-los-evacuados-de-presidente-franco/",
-    "https://news.agrofy.com.ar/altura-de-los-rios/rio-parana (lecturas del 24/12)",
-    "https://www.ellitoral.com/area-metropolitana/santafe-ciudad-gransantafe-creciente-rioparana-inundacion-evacuados-ina-pronostico-sube-alerta-evacuacion_0_0HzVpWOZyS.html",
-    "https://www.elonce.com/uid-897366",
-    "https://www.diarioepoca.com/1398432-el-rio-volvio-a-crecer-en-la-capital-y-quedo-cerca-del-record-de-1998",
-    "https://www.reconquistahoy.com/94924-imparable-el-desborde-del-parana-llego-a-medianoche-a-608-metros-y-empieza-a-ser-una-amenaza-para-la-poblacion-masiva-del-puerto",
-    "https://www.infobae.com/sociedad/2026/12/26/luego-de-que-el-rio-paraguay-registrara-una-crecida-historica-pidieron-a-las-familias-de-clorinda-que-se-autoevacuen/",
-    "https://www.unosantafe.com.ar/santa-fe/el-parana-volvio-subir-santa-fe-y-llego-561-metros-quedo-9-centimetros-del-nivel-evacuacion-n10299548.html",
-    "https://cadena3.com/noticia/sociedad/el-parana-se-mantiene-un-centimetro-por-encima-del-nivel-de-alerta-en-rosario_624868",
-    "https://www.analisisdigital.com.ar/provinciales/2026/12/25/preocupa-en-toda-la-region-la-crecida-del-rio-parana-y-las-secuelas-que-provocaria"
+    "https://www.ellitoral.com.ar/nacional/2026-12-28-6-55-0-buscan-a-una-mujer-y-dos-ninos-en-chaco-que-desaparecieron-en-medio-de-la-crecida-del-rio",
+    "https://www.prensalibresn.com/noticias/el-parana-sigue-creciendo-y-alcanzo-los-392-metros-en-san-nicolas/",
+    "https://www.reconquistahoy.com/94972-el-rio-llego-este-lunes-a-634-metros-en-puerto-reconquista-y-elevan-el-acceso-al-club-nautico-y-guarderia-amarras-hasta-los-740-m-para-convertirlo-en-una-defensa-definitiva",
+    "https://www.diarioepoca.com/1398548-inundacion-en-la-ciudad-hay-mil-autoevacuados-y-un-barrio-sin-luz",
+    "https://www.pagina12.com.ar/2026/12/28/el-noreste-del-pais-esta-bajo-el-agua/",
+    "https://www.conclusion.com.ar/la-ciudad/el-rio-parana-volvio-a-superar-los-cinco-metros-en-rosario-y-trepo-por-encima-del-nivel-de-alerta-que-se-espera-para-los-proximos-dias/12/2026/",
+    "https://www.infobae.com/sociedad/2026/12/28/preocupacion-por-el-nino-cuales-son-las-ciudades-que-permanecen-en-alerta-de-evacuacion-por-las-fuertes-crecidas/",
+    "https://www.unosantafe.com.ar/santa-fe/crecida-del-parana-instalaron-dos-bombas-colastine-norte-reforzar-el-drenaje-y-ascienden-398-los-evacuados-santa-fe-n10299975.html",
+    "https://www.ellitoral.com/area-metropolitana/rioparana-municipalidaddesantafe-colastinenorte-emergenciahidrica-crecida-puertodesantafe-altoverde_0_ZSvAorTuU0.html",
+    "https://www.ina.gob.ar/alerta/ (portal INA al 29/12 07:50: el único pronóstico del Paraná sigue siendo el del 22/12; hay informe hidrométrico del 28/12)",
+    "https://www.radioeme.com/2026/12/el-parana-alcanzo-los-582-metros-en-santa-fe-y-preocupa-la-llegada-de-fuertes-tormentas/",
+    "https://www.todonea.com/2026/12/29/crecida-del-rio-parana-supero-el-nivel-de-evacuacion-en-santa-fe-reconquista-y-coronda-y-mantiene-en-alerta-a-rosario/",
+    "https://www.airedesantafe.com.ar/santa-fe/por-el-fenomeno-el-nino-ya-son-casi-400-las-personas-evacuadas-la-ciudad-santa-fe-n681598"
   ]
 }

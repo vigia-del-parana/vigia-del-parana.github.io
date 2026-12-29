@@ -162,9 +162,14 @@ function cambioEntrada(id, t, desde, hasta){
   return null;
 }
 var PROJ_MEMO={};
+// En el río Paraguay (Puerto Pilcomayo y Formosa) la proyección se muestra solo hasta VIGIA_DIAS_PARAGUAY días: la app no tiene
+// puertos de más arriba (Asunción, Concepción) y, al medirla contra lo que pasó, a 7-15 días se quedaba corta por más de un metro.
+var VIGIA_DIAS_PARAGUAY=4;
+function vigiaCorta(estId){ var e=estById(+estId); return !!(e&&e.rio==="Paraguay"); }
 function projectStation(estId){
   if(PROJ_MEMO.hasOwnProperty(estId)) return PROJ_MEMO[estId];
-  var r=projectStationRaw(estId); PROJ_MEMO[estId]=r; return r;
+  var r=projectStationRaw(estId); if(r&&vigiaCorta(estId)) r=r.slice(0,VIGIA_DIAS_PARAGUAY);
+  PROJ_MEMO[estId]=r; return r;
 }
 function entradasTxt(M, estId){
   var nom=[]; (M&&M.entradas||[]).forEach(function(x){ if(x.id!==estId && nom.indexOf(x.nombre)<0) nom.push(x.nombre); });
@@ -235,6 +240,16 @@ function divergenciaINA(proj, fcFuture){
     if(fuera>0.05 && (!peor||fuera>peor.fuera)) peor={fuera:fuera, ina:f, vigia:p}; });
   return peor;
 }
+// ¿El pronóstico del INA quedó atrasado? Tiene 2 días o más y el río ya pasó lo que el INA esperaba para su próxima fecha
+// (subiendo si esperaba suba, bajando si esperaba baja). Devuelve ese punto del INA, o null.
+function inaSuperado(fc, fcFuture, serie, h){
+  if(!fc||!fc.emitido||!fcFuture||!fcFuture.length||daysBetween(fc.emitido,todayStr())<2) return null;
+  var he=null; serie.forEach(function(x){ if(x[0]<=fc.emitido) he=x[1]; });
+  var f=fcFuture[0]; if(he==null||f.central==null) return null;
+  if(f.central>he+0.05 && h>f.central+0.02) return f;
+  if(f.central<he-0.05 && h<f.central-0.02) return f;
+  return null;
+}
 // frase que compara la Proyección Vigía con el INA y dice de qué fecha es el pronóstico del INA
 function compararINA(proj, fcFuture, fc, serie, h, dv){
   if(!proj||!fcFuture||!fcFuture.length) return "";
@@ -246,7 +261,9 @@ function compararINA(proj, fcFuture, fc, serie, h, dv){
   if(fc&&fc.emitido&&daysBetween(fc.emitido,todayStr())>=2){
     var he=null; serie.forEach(function(x){ if(x[0]<=fc.emitido) he=x[1]; });
     var dc=he!=null?Math.round((h-he)*100):0;
-    s+=(s?" ":"")+"El pronóstico del INA es del "+dateLabel(fc.emitido)+(Math.abs(dc)>=3?" y desde ese día el río "+(dc>0?"subió ":"bajó ")+Math.abs(dc)+" cm":"")+"; cuando salga el nuevo, vale ese.";
+    var sup=inaSuperado(fc,fcFuture,serie,h);
+    s+=(s?" ":"")+"El pronóstico del INA es del "+dateLabel(fc.emitido)+(Math.abs(dc)>=3?" y desde ese día el río "+(dc>0?"subió ":"bajó ")+Math.abs(dc)+" cm":"")
+      +(sup?". El río ya "+(h>sup.central?"pasó":"quedó por debajo de")+" lo que el INA esperaba para el "+dateLabel(sup.fecha)+" ("+fmt(sup.central)+" m), así que ese pronóstico quedó atrasado. Cuando el INA publique el nuevo, vale ese.":"; cuando salga el nuevo, vale ese.");
   }
   return s;
 }
@@ -395,6 +412,11 @@ function render(){
   PROJ_MEMO={}; var proj=e.marea?null:projectStation(z.estacion);
   // si se contradice con el INA, la Proyección Vigía se muestra entera pero en gris, y los textos dicen que manda el INA
   var dv=divergenciaINA(proj,fcFuture);
+  // si el pronóstico del INA quedó atrasado (el río ya lo superó), no se pone la Proyección Vigía en gris: se avisa en el texto
+  var supINA=inaSuperado(fc,fcFuture,serie,hOf);
+  if(dv && supINA) dv=null;
+  // para el mosaico de Inicio: fecha en que el INA emitió su último pronóstico
+  INA_NOTA=(fc&&fc.emitido&&fcFuture.length)?dateLabel(fc.emitido):"";
   CMP_INA=compararINA(proj,fcFuture,fc,serie,hOf,dv);
   if(e.marea) sl=0;   // Delta inferior y Río de la Plata: la altura sigue a la marea y al viento, no a una tendencia
   var projPeak=proj?proj.reduce(function(m,p){return Math.max(m,p.central);},-Infinity):-Infinity;
@@ -462,12 +484,12 @@ function render(){
   renderTiles(fcFuture,proj,dv,e,z); renderProj(proj,dv,z,e);
   renderTodo(lvlNow,z); renderDamsMini(); renderUp(e); renderDams(); renderFc(z.estacion,e); renderNews(); renderAportes(z,e,hOf,last[0]);
 }
-var CHART_ARGS=null, CMP_INA="";
+var CHART_ARGS=null, CMP_INA="", INA_NOTA="";
 function renderTiles(fcFuture,proj,dv,e,z){
   var fp=fcFuture.length?fcFuture[fcFuture.length-1]:null;
-  $("tileInaLbl").textContent="Pronóstico INA"+(fp?" · "+dateLabel(fp.fecha):"");
+  $("tileInaLbl").textContent=(fp&&INA_NOTA)?"Último pronóstico del INA ("+INA_NOTA+")":"Pronóstico INA"+(fp?" · "+dateLabel(fp.fecha):"");
   $("tileInaVal").textContent=fp?fmt(fp.central)+" m":"–";
-  $("tileInaSub").textContent=fp?(fp.min!=null&&fp.max!=null?"entre "+fmt(fp.min)+" y "+fmt(fp.max):fp.max!=null?"hasta "+fmt(fp.max):"valor central"):(e.marea?"lo emiten el INA y Hidrografía Naval":"sin pronóstico cargado");
+  $("tileInaSub").textContent=fp?((INA_NOTA?"para el "+dateLabel(fp.fecha)+" · ":"")+(fp.min!=null&&fp.max!=null?"entre "+fmt(fp.min)+" y "+fmt(fp.max):fp.max!=null?"hasta "+fmt(fp.max):"valor central")):(e.marea?"lo emiten el INA y Hidrografía Naval":"sin pronóstico cargado");
   var tv=$("tileVigia");
   if(!proj){ tv.hidden=true; return; }
   tv.hidden=false;
@@ -489,6 +511,7 @@ function renderProj(proj,dv,z,e){
   $("projComo").textContent= dv ? porQueDifiere(dv)+" Por eso esta semana se muestra en gris: guiate por el INA."
     : usaProyServidor(z.estacion) ? "Mira cuánto subió o bajó el río en las últimas semanas en "+e.nombre+" y aguas arriba ("+miraTxt(z.estacion)+"), busca los días parecidos a hoy "+(D.proy.desde?"desde "+D.proy.desde.slice(0,4):"de las últimas décadas")+" y, con lo que hizo el río después, estima cómo sigue en el puerto de "+e.nombre+". No es un pronóstico oficial: cuando el INA publica, vale el del INA."
     : "Mira cuánto subió o bajó el río en las últimas dos semanas en "+miraTxt(z.estacion)+" y, con lo que pasó "+(D.modelo&&D.modelo.desde?"desde "+D.modelo.desde.slice(0,4):"en los últimos "+((D.modelo&&D.modelo.anios)||3)+" años")+", estima cómo sigue en el puerto de "+e.nombre+". No es un pronóstico oficial: cuando el INA publica, vale el del INA.";
+  if(vigiaCorta(z.estacion)) $("projComo").textContent+=" En este puerto se muestra solo hasta "+VIGIA_DIAS_PARAGUAY+" días: el río Paraguay puede subir mucho por agua que viene de más arriba, donde esta app no tiene puertos, y a más días la estimación se quedaba corta. Para más adelante, seguí los partes del INA.";
 }
 function renderDamsMini(){
   var box=$("damsMiniList"); box.textContent=""; var list=(D.ctx&&D.ctx.represas)||[];

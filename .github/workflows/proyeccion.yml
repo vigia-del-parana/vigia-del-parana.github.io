@@ -5,6 +5,10 @@ on:
     # Cada hora, al minuto 41 (después de la actualización de alturas). Si el INA no
     # publicó datos nuevos, el script termina en "sin cambios" en menos de un minuto.
     - cron: "41 * * * *"
+  # además, apenas termina la actualización de alturas (GitHub demora los crons varias horas)
+  workflow_run:
+    workflows: ["Actualizar alturas (INA)"]
+    types: [completed]
   workflow_dispatch:
 
 permissions:
