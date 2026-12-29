@@ -415,8 +415,8 @@ function render(){
   // si el pronóstico del INA quedó atrasado (el río ya lo superó), no se pone la Proyección Vigía en gris: se avisa en el texto
   var supINA=inaSuperado(fc,fcFuture,serie,hOf);
   if(dv && supINA) dv=null;
-  // para el mosaico de Inicio: de qué fecha es el pronóstico del INA cuando ya tiene 2 días o más, y si quedó atrasado
-  INA_NOTA=(fc&&fc.emitido&&fcFuture.length&&daysBetween(fc.emitido,today)>=2)?("es del "+dateLabel(fc.emitido)+(supINA?" y quedó atrasado":"")):"";
+  // para el mosaico de Inicio: fecha en que el INA emitió su último pronóstico
+  INA_NOTA=(fc&&fc.emitido&&fcFuture.length)?dateLabel(fc.emitido):"";
   CMP_INA=compararINA(proj,fcFuture,fc,serie,hOf,dv);
   if(e.marea) sl=0;   // Delta inferior y Río de la Plata: la altura sigue a la marea y al viento, no a una tendencia
   var projPeak=proj?proj.reduce(function(m,p){return Math.max(m,p.central);},-Infinity):-Infinity;
@@ -487,9 +487,9 @@ function render(){
 var CHART_ARGS=null, CMP_INA="", INA_NOTA="";
 function renderTiles(fcFuture,proj,dv,e,z){
   var fp=fcFuture.length?fcFuture[fcFuture.length-1]:null;
-  $("tileInaLbl").textContent="Pronóstico INA"+(fp?" · "+dateLabel(fp.fecha):"");
+  $("tileInaLbl").textContent=(fp&&INA_NOTA)?"Último pronóstico del INA ("+INA_NOTA+")":"Pronóstico INA"+(fp?" · "+dateLabel(fp.fecha):"");
   $("tileInaVal").textContent=fp?fmt(fp.central)+" m":"–";
-  $("tileInaSub").textContent=fp?(fp.min!=null&&fp.max!=null?"entre "+fmt(fp.min)+" y "+fmt(fp.max):fp.max!=null?"hasta "+fmt(fp.max):"valor central")+(INA_NOTA?" · "+INA_NOTA:""):(e.marea?"lo emiten el INA y Hidrografía Naval":"sin pronóstico cargado");
+  $("tileInaSub").textContent=fp?((INA_NOTA?"para el "+dateLabel(fp.fecha)+" · ":"")+(fp.min!=null&&fp.max!=null?"entre "+fmt(fp.min)+" y "+fmt(fp.max):fp.max!=null?"hasta "+fmt(fp.max):"valor central")):(e.marea?"lo emiten el INA y Hidrografía Naval":"sin pronóstico cargado");
   var tv=$("tileVigia");
   if(!proj){ tv.hidden=true; return; }
   tv.hidden=false;
