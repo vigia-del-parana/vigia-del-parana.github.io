@@ -24,6 +24,9 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          # siempre lo último de main: si esta corrida esperó a otra, ve lo que esa ya publicó y termina en "sin cambios"
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -39,5 +42,10 @@ jobs:
           git add data/proyeccion.json data/registro_proyeccion.json data/registro_resumen.json
           git diff --cached --quiet && echo "sin cambios" && exit 0
           git commit -m "datos: proyección $(date -u +'%Y-%m-%d %H:%M') UTC"
-          git pull --rebase origin main
+          # si otra corrida publicó lo mismo mientras tanto, no es una falla: se descarta esta y queda la otra
+          if ! git pull --rebase origin main; then
+            git rebase --abort || true
+            echo "otra corrida ya publicó la proyección; no se publica de nuevo"
+            exit 0
+          fi
           git push
