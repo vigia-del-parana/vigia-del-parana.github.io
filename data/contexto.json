@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-30T08:03:16-03:00",
-  "resumen": "Miércoles 30 de diciembre a la mañana: el INA publicó tabla nueva (emitida el 29/12) y ve al Paraná todavía subiendo hacia mediados de enero: Santa Fe llegaría a 6,43 m el 5/1 y a 6,79 m el 12/1, y Rosario a 5,42 m el 5/1, por encima de su nivel de evacuación (5,30 m). Itaipú empezó a reducir el vertido (llegó a unos 24.000 m³/s el 24/12 y prevé bajar a 5.000–8.000) y Yacyretá espera un descenso gradual, pero ese alivio tarda días en sentirse aguas abajo. Corrientes (8,36 m), Barranqueras (8,10 m), Goya (6,72 m), Reconquista (6,44 m), La Paz (6,43 m), Paraná (5,88 m) y Santa Fe (5,91 m, unos 20 cm sobre la evacuación) siguen sobre su nivel de evacuación y Rosario (5,11 m) está en alerta; en Santa Fe hay 420 personas asistidas, las compuertas de la defensa siguen cerradas y la alerta naranja por tormentas de hoy exigirá al bombeo.",
+  "actualizado": "2026-12-30T19:52:52-03:00",
+  "resumen": "Miércoles 30 de diciembre a la noche: el Paraná sigue subiendo y el INA (tabla del 29/12, se actualiza el 31/12) lo ve llegando a 6,43 m en Santa Fe el 5/1 y a 6,79 m el 12/1; Rosario superaría su evacuación (5,30 m) hacia el 5/1. Itaipú reduce el vertido tras el pico de unos 24.000 m³/s del 24/12 y Yacyretá, según su parte de hoy, descarga unos 19.500 m³/s entre los dos brazos con el caudal afluente en baja (32.800 hoy, 29.500 mañana), pero ese alivio tarda días en llegar aguas abajo. Corrientes, Barranqueras, Goya, Reconquista, La Paz, Paraná y Santa Fe siguen sobre su nivel de evacuación; Rosario (5,11 m) está en alerta. En Santa Fe el puerto marcó 5,99 m a las 15 (29 cm sobre la evacuación), hay 420 personas asistidas, las compuertas de la defensa siguen cerradas y el 28/12 hubo que reparar de urgencia una filtración en el terraplén de Colastiné Norte.",
   "represas": [
     {
       "nombre": "Itaipú",
@@ -15,14 +15,14 @@
     },
     {
       "nombre": "Yacyretá",
-      "estado": "Vertedero principal y Aña Cuá abiertos (último parte del 21/12); descenso gradual previsto",
-      "valor": "≈ 36.000",
+      "estado": "Vertedero principal y Aña Cuá abiertos; descenso gradual previsto",
+      "valor": "≈ 19.500",
       "unidad": "m³/s",
-      "valorNota": "Caudal afluente al embalse estimado por la EBY para el 27/12 (es el ingreso, no el vertido). Para los próximos días prevé entre 34.000 y 29.000 m³/s. El último vertido informado es del 21/12: unos 21.700 m³/s (10.800 por el principal y 10.900 por Aña Cuá).",
-      "detalle": "En su alerta hidrológico del 27/12 la EBY anticipa un descenso gradual aguas abajo: Ituzaingó pasaría de 4,83 m a entre 4,60 y 3,80 m (evacuación: 4,00 m) y Ayolas de unos 6,4 m a entre 6,30 y 5,40 m. Aclara que depende de las represas de arriba y de nuevas lluvias, y que el trimestre diciembre–febrero tiene alta probabilidad de aguas altas por El Niño. Prefectura midió Ituzaingó en 4,70 m el 28/12 y en 4,50 m el 29/12, en línea con el descenso previsto. No hay un parte nuevo de la EBY desde el 27/12.",
-      "fecha": "2026-12-27",
-      "fuente": "EBY, alerta hidrológico del 27/12 (vía Primera Edición y ABC Color)",
-      "url": "https://www.primeraedicion.com.ar/nota/101172523/yacyreta-informo-que-durante-diciembre-el-caudal-del-rio-parana-supero-un-113-el-promedio-historico/"
+      "valorNota": "Suma de los dos brazos del vertedero según el Resumen Ejecutivo N° 6188 de la EBY del 30/12 (principal 9.700 + Aña Cuá 9.800); la suma es cálculo propio, la EBY no publica el total. El caudal afluente al embalse se pronosticó en 32.800 m³/s para hoy y 29.500 para mañana.",
+      "detalle": "Con la cota del embalse estable en 82,86 m, Yacyretá sigue vertiendo por los dos brazos y mide 5,95 m en Ayolas. El caudal que entra al embalse viene bajando, lo que apunta a un descenso gradual aguas abajo, siempre sujeto a lo que haga Itaipú y a nuevas lluvias.",
+      "fecha": "2026-12-30",
+      "fuente": "EBY, Resumen Ejecutivo N° 6188 del 30/12",
+      "url": "https://www.eby.gov.py/cota-82-86-msnm-resumen-ejecutivo-n-6188-30-12-2026/"
     }
   ],
   "pronosticos": {
@@ -157,7 +157,7 @@
           "max": 7.0
         }
       ],
-      "nota": "Tabla oficial del INA emitida el 29/12 (tendencias en valores medios diarios al 05/01 y al 12/01); central con rango mínimo-máximo. Santa Fe: alerta 5,30 m, evacuación 5,70 m; última lectura (30/12 a la mañana) 5,91 m. El INA actualizará los pronósticos el 31/12."
+      "nota": "Tabla oficial del INA emitida el 29/12 (tendencias en valores medios diarios al 05/01 y al 12/01); central con rango mínimo-máximo. Santa Fe: alerta 5,30 m, evacuación 5,70 m; última lectura (30/12 a las 15 h) 5,99 m. El INA actualizará los pronósticos el 31/12."
     },
     "34": {
       "emitido": "2026-12-29",
@@ -181,6 +181,20 @@
   },
   "noticias": [
     {
+      "titulo": "El Paraná llegó a 5,99 metros en Santa Fe y se estanca cerca de los 6 m",
+      "fuente": "UNO Santa Fe",
+      "fecha": "2026-12-30",
+      "url": "https://www.unosantafe.com.ar/santa-fe/el-rio-parana-sigue-subiendo-santa-fe-y-quedo-al-borde-los-6-metros-n10300352.html",
+      "resumen": "A las 15 el puerto marcaba 5,99 m, 29 cm sobre la cota de evacuación. Siguen 420 personas en tres centros de asistencia y todas las compuertas de la defensa permanecen cerradas."
+    },
+    {
+      "titulo": "Emergencia hídrica en el Chaco: ya son 3.570 los evacuados y Puerto Vilelas concentra más de la mitad",
+      "fuente": "Diario Norte",
+      "fecha": "2026-12-30",
+      "url": "https://www.diarionorte.com/339161-emergencia-hidrica-en-el-chaco-ya-son-3570-los-evacuados-y-puerto-vilelas-concentra-mas-de-la-mitad",
+      "resumen": "El parte oficial del Chaco suma 404 evacuados más en 24 horas, además de 540 personas aisladas. Puerto Vilelas y Barranqueras están en alerta roja y el Paraná marcó 8,10 m."
+    },
+    {
       "titulo": "Paso de la Patria: el 85% de la localidad está bajo el agua y podría quedar aislada",
       "fuente": "Canal 26",
       "fecha": "2026-12-30",
@@ -195,48 +209,32 @@
       "resumen": "Con la tabla del INA, el puerto de Santa Fe estaría en 6,43 m el 5 de enero y 6,79 m el 12. En Reconquista rondaría 6,70 m y empezaría a bajar recién en la segunda quincena del mes."
     },
     {
-      "titulo": "El Paraná alcanzó los 5,90 metros en Santa Fe y ya son 420 las personas evacuadas",
-      "fuente": "Radio EME",
-      "fecha": "2026-12-30",
-      "url": "https://www.radioeme.com/2026/12/el-parana-alcanzo-los-590-metros-en-santa-fe-y-ya-son-420-las-personas-evacuadas/",
-      "resumen": "A las 0 del miércoles el puerto marcaba 5,90 m, 20 cm sobre la evacuación y 8 cm más que el mismo horario del martes. Las compuertas de la defensa siguen cerradas y funcionan 35 de los 54 puntos de bombeo."
-    },
-    {
-      "titulo": "Antes de salir de casa este miércoles 30: alerta naranja, desvíos por el puente y precaución en la Ruta 1",
-      "fuente": "El Litoral",
-      "fecha": "2026-12-30",
-      "url": "https://ellitoral.com/area-metropolitana/santafe-serviciometeorologiconacional-puentecarretero-alertanaranja-transito-santotome-autopistasantafe-rosario_0_8Qn5eiWXtk.html",
-      "resumen": "El SMN avisa tormentas fuertes por la mañana, con 70 a 100 % de probabilidad de lluvia. En la Ruta Provincial 1 piden precaución por la crecida y el ganado suelto; siguen los desvíos por la obra del puente Santa Fe-Santo Tomé."
-    },
-    {
-      "titulo": "Itaipú ajustará sus descargas ante la disminución del caudal que ingresa al embalse",
-      "fuente": "ABC Color",
+      "titulo": "Más de 20.000 desplazados por las inundaciones en el Litoral, con localidades bajo agua y ríos en niveles históricos",
+      "fuente": "Perfil",
       "fecha": "2026-12-29",
-      "url": "https://www.abc.com.py/este/2026/12/29/itaipu-ajustara-sus-descargas-ante-la-disminucion-del-caudal-que-ingresa-al-embalse/",
-      "resumen": "La represa bajaría el vertido desde un pico de unos 24.000 m³/s a entre 5.000 y 8.000. Se espera que el río siga descendiendo en el Puente de la Amistad hasta el 5 o 6 de enero."
+      "url": "https://www.perfil.com/sociedad/inundaciones-en-el-litoral-mas-de-20.000-personas-desplazadas-localidades-bajo-agua-y-rios-en-niveles-historicos-adq9s4X63M4m",
+      "resumen": "El relevamiento nacional cuenta 20.359 desplazados en seis provincias; Santa Fe suma 1.352 en siete localidades. Hay 29 pasos fronterizos cerrados y la Ruta Provincial 9 de Corrientes está cubierta por el agua."
     },
     {
-      "titulo": "Crecida del Paraná en Rosario: alcanzó 5,11 metros y está a 19 cm de la evacuación",
-      "fuente": "El Ciudadano",
-      "fecha": "2026-12-29",
-      "url": "https://elciudadanoweb.com/crecida-rio-parana-rosario-511-metros-nivel-alerta-evacuacion/",
-      "resumen": "Al mediodía del martes Prefectura midió 5,11 m, 11 cm sobre la alerta. Hasta ese momento Protección Civil no registraba evacuados en el departamento Rosario, y se monitorean las zonas costeras e insulares."
+      "titulo": "Colastiné Norte: una filtración en la defensa obligó a reparar de urgencia de madrugada",
+      "fuente": "Mirador Provincial",
+      "fecha": "2026-12-28",
+      "url": "https://www.miradorprovincial.com/2026/12/28/colastine-norte-filtracion-en-la-defensa-obligo-a-colocar-bolsas-de-arena-de-urgencia-durante-la-madrugada/",
+      "resumen": "Cuadrillas municipales estabilizaron la base del talud del terraplén cerca de calle Mocoví. La Municipalidad la calificó de filtración normal y la atribuyó al paso de animales sobre la defensa."
     }
   ],
   "fuentes_consultadas": [
-    "https://www.ina.gob.ar/alerta/ (portal INA 30/12 08:00: pronóstico del Paraná actualizado al 29/12; el INA actualizará el 31/12)",
-    "https://www.ina.gob.ar/archivos/alerta/TabProno20261229.pdf (tabla del INA del 29/12, de donde salen los pronósticos cargados)",
-    "https://copernicus.com.ar/rio (alturas de Prefectura Naval, 30/12 07:03)",
+    "https://www.ina.gob.ar/archivos/alerta/TabProno20261229.pdf (tabla del INA del 29/12; sin tabla nueva hasta la actualización del 31/12)",
+    "https://www.eby.gov.py/cota-82-86-msnm-resumen-ejecutivo-n-6188-30-12-2026/",
     "https://www.abc.com.py/este/2026/12/29/itaipu-ajustara-sus-descargas-ante-la-disminucion-del-caudal-que-ingresa-al-embalse/",
     "https://www.hoy.com.py/nacionales/2026/12/29/itaipu-reduce-el-vertido-de-agua-y-preve-que-el-rio-parana-baje-en-los-proximos-dias",
-    "https://www.primeraedicion.com.ar/nota/101172523/yacyreta-informo-que-durante-diciembre-el-caudal-del-rio-parana-supero-un-113-el-promedio-historico/ (alerta hidrológico de la EBY, 27/12; sin parte nuevo)",
+    "https://www.unosantafe.com.ar/santa-fe/el-rio-parana-sigue-subiendo-santa-fe-y-quedo-al-borde-los-6-metros-n10300352.html",
+    "https://www.ellitoral.com/area-metropolitana/elnino-fenomeno-crecida-rioparana-ascenso-inundacion-emergenciahidrica-santafe-ina_0_lJYsq2Qmx2.html",
+    "https://www.diarionorte.com/339161-emergencia-hidrica-en-el-chaco-ya-son-3570-los-evacuados-y-puerto-vilelas-concentra-mas-de-la-mitad",
     "https://www.canal26.com/clima/2026/12/30/inundaciones-en-corrientes-el-85-de-paso-de-la-patria-esta-bajo-el-agua-y-la-localidad-podria-quedar-completamente-aislada/",
-    "https://prensamercosur.org/2026/12/30/paraguay-argentina-la-crecida-del-parana-y-el-paraguay-deja-bajo-el-agua-el-85-de-paso-de-la-patria/",
     "https://www.lt9.com.ar/nuevo-pronostico-del-ina-el-rio-llegaria-679-metros-para-mediados-de-enero/",
-    "https://www.lt9.com.ar/la-crecida-del-parana-ya-afecta-a-420-personas-y-continua-el-traslado-de-familias-en-santa-fe/",
-    "https://www.radioeme.com/2026/12/el-parana-alcanzo-los-590-metros-en-santa-fe-y-ya-son-420-las-personas-evacuadas/",
-    "https://ellitoral.com/area-metropolitana/santafe-serviciometeorologiconacional-puentecarretero-alertanaranja-transito-santotome-autopistasantafe-rosario_0_8Qn5eiWXtk.html",
-    "https://elciudadanoweb.com/crecida-rio-parana-rosario-511-metros-nivel-alerta-evacuacion/",
-    "https://www.santafe.gov.ar/noticias/noticia/288340/ (parte de Protección Civil, General Obligado, 27/12)"
+    "https://www.perfil.com/sociedad/inundaciones-en-el-litoral-mas-de-20.000-personas-desplazadas-localidades-bajo-agua-y-rios-en-niveles-historicos-adq9s4X63M4m",
+    "https://www.miradorprovincial.com/2026/12/28/colastine-norte-filtracion-en-la-defensa-obligo-a-colocar-bolsas-de-arena-de-urgencia-durante-la-madrugada/",
+    "https://www.lacapital.com.ar/la-ciudad/dos-grandes-ondas-crecida-bajan-el-parana-y-amenazan-superar-el-nivel-evacuacion-rosario-n10299925.html"
   ]
 }
