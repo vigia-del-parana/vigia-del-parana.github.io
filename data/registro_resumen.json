@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T16:55+00:00",
+ "actualizado": "2026-12-30T12:37+00:00",
  "desde": "2026-10-13",
  "nota": "Resumen del registro interno de la Proyección Vigía. Errores en centímetros: estimado menos real (sesgo negativo = se quedó corta). 'sin_cambio' es suponer que el río queda como estaba. Se separa por método: 'arboles' es el nuevo (desde el 25/12/2026) y 'lineal' el anterior. Los avisos son solo del método que hoy usa cada puerto, y con menos de 8 casos por horizonte no se emiten.",
  "avisos": [
