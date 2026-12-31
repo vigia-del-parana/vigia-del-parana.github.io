@@ -1,112 +1,112 @@
 {
- "generado": "2026-12-31T13:54+00:00",
+ "generado": "2026-12-31T15:47+00:00",
  "metodo": "árboles (gradient boosting) sobre alturas del INA desde 1970",
  "nota": "Proyección Vigía ya calculada, por puerto: 'puntos' trae la altura estimada (central) y su banda (min, max) para cada uno de los próximos 15 días a partir de 'dato'; 'mira' son los puertos de aguas arriba que entran al cálculo. Solo figuran los puertos donde este método le gana al de modelo.json al probarlo contra el pasado; en el resto la app sigue con modelo.json.",
  "desde": "1970-01-01",
  "estaciones": {
   "9": {
    "nombre": "Puerto Iguazú",
-   "dato": "2026-12-30",
-   "altura": 27.8,
+   "dato": "2026-12-31",
+   "altura": 25.2,
    "sube": false,
    "mira": [],
    "puntos": [
     {
-     "fecha": "2026-12-31",
-     "central": 27.13,
-     "min": 26.16,
-     "max": 28.1
-    },
-    {
      "fecha": "2027-01-01",
-     "central": 26.76,
-     "min": 25.45,
-     "max": 28.07
+     "central": 24.46,
+     "min": 23.49,
+     "max": 25.43
     },
     {
      "fecha": "2027-01-02",
-     "central": 26.6,
-     "min": 24.96,
-     "max": 28.24
+     "central": 23.67,
+     "min": 22.37,
+     "max": 24.98
     },
     {
      "fecha": "2027-01-03",
-     "central": 25.87,
-     "min": 23.9,
-     "max": 27.85
+     "central": 23.43,
+     "min": 21.79,
+     "max": 25.07
     },
     {
      "fecha": "2027-01-04",
-     "central": 25.99,
-     "min": 23.89,
-     "max": 28.08
+     "central": 22.64,
+     "min": 20.66,
+     "max": 24.61
     },
     {
      "fecha": "2027-01-05",
-     "central": 25.9,
-     "min": 23.69,
-     "max": 28.11
+     "central": 22.23,
+     "min": 20.13,
+     "max": 24.32
     },
     {
      "fecha": "2027-01-06",
-     "central": 25.29,
-     "min": 22.96,
-     "max": 27.62
+     "central": 21.92,
+     "min": 19.71,
+     "max": 24.13
     },
     {
      "fecha": "2027-01-07",
-     "central": 24.98,
-     "min": 22.52,
-     "max": 27.45
+     "central": 21.44,
+     "min": 19.11,
+     "max": 23.77
     },
     {
      "fecha": "2027-01-08",
-     "central": 24.72,
-     "min": 22.12,
-     "max": 27.32
+     "central": 22.07,
+     "min": 19.61,
+     "max": 24.54
     },
     {
      "fecha": "2027-01-09",
-     "central": 24.96,
-     "min": 22.23,
-     "max": 27.7
+     "central": 20.99,
+     "min": 18.39,
+     "max": 23.59
     },
     {
      "fecha": "2027-01-10",
-     "central": 24.94,
-     "min": 22.15,
-     "max": 27.72
+     "central": 20.8,
+     "min": 18.07,
+     "max": 23.53
     },
     {
      "fecha": "2027-01-11",
-     "central": 24.73,
-     "min": 21.89,
-     "max": 27.56
+     "central": 21.24,
+     "min": 18.45,
+     "max": 24.02
     },
     {
      "fecha": "2027-01-12",
-     "central": 24.68,
-     "min": 21.8,
-     "max": 27.57
+     "central": 20.1,
+     "min": 17.26,
+     "max": 22.93
     },
     {
      "fecha": "2027-01-13",
-     "central": 24.44,
-     "min": 21.51,
-     "max": 27.38
+     "central": 20.83,
+     "min": 17.95,
+     "max": 23.72
     },
     {
      "fecha": "2027-01-14",
-     "central": 24.46,
-     "min": 21.47,
-     "max": 27.44
+     "central": 20.34,
+     "min": 17.41,
+     "max": 23.27
+    },
+    {
+     "fecha": "2027-01-15",
+     "central": 20.71,
+     "min": 17.73,
+     "max": 23.7
     }
    ]
   },
   "16": {
    "nombre": "Itá Ibaté",
-   "dato": "2026-12-30",
-   "altura": 6.85,
+   "dato": "2026-12-31",
+   "altura": 6.8,
    "sube": false,
    "mira": [
     "Ituzaingó",
@@ -117,101 +117,101 @@
    ],
    "puntos": [
     {
-     "fecha": "2026-12-31",
-     "central": 6.56,
-     "min": 6.36,
-     "max": 6.76
-    },
-    {
      "fecha": "2027-01-01",
-     "central": 6.43,
-     "min": 6.16,
-     "max": 6.7
+     "central": 6.53,
+     "min": 6.33,
+     "max": 6.73
     },
     {
      "fecha": "2027-01-02",
-     "central": 6.22,
-     "min": 5.89,
-     "max": 6.56
+     "central": 6.28,
+     "min": 6.01,
+     "max": 6.55
     },
     {
      "fecha": "2027-01-03",
-     "central": 6.18,
-     "min": 5.78,
-     "max": 6.59
+     "central": 6.0,
+     "min": 5.67,
+     "max": 6.34
     },
     {
      "fecha": "2027-01-04",
-     "central": 6.16,
-     "min": 5.71,
-     "max": 6.61
+     "central": 5.93,
+     "min": 5.53,
+     "max": 6.34
     },
     {
      "fecha": "2027-01-05",
-     "central": 6.08,
-     "min": 5.59,
-     "max": 6.58
+     "central": 5.97,
+     "min": 5.52,
+     "max": 6.42
     },
     {
      "fecha": "2027-01-06",
-     "central": 6.07,
+     "central": 6.02,
      "min": 5.53,
-     "max": 6.61
+     "max": 6.52
     },
     {
      "fecha": "2027-01-07",
-     "central": 6.33,
-     "min": 5.75,
-     "max": 6.91
+     "central": 5.9,
+     "min": 5.36,
+     "max": 6.44
     },
     {
      "fecha": "2027-01-08",
-     "central": 6.08,
-     "min": 5.45,
-     "max": 6.7
+     "central": 5.7,
+     "min": 5.12,
+     "max": 6.28
     },
     {
      "fecha": "2027-01-09",
-     "central": 5.97,
-     "min": 5.31,
-     "max": 6.64
+     "central": 5.74,
+     "min": 5.12,
+     "max": 6.37
     },
     {
      "fecha": "2027-01-10",
-     "central": 6.28,
-     "min": 5.59,
-     "max": 6.97
+     "central": 5.72,
+     "min": 5.06,
+     "max": 6.39
     },
     {
      "fecha": "2027-01-11",
-     "central": 6.04,
-     "min": 5.33,
-     "max": 6.74
+     "central": 5.76,
+     "min": 5.07,
+     "max": 6.44
     },
     {
      "fecha": "2027-01-12",
-     "central": 5.9,
-     "min": 5.17,
-     "max": 6.63
+     "central": 5.54,
+     "min": 4.83,
+     "max": 6.25
     },
     {
      "fecha": "2027-01-13",
-     "central": 5.93,
-     "min": 5.18,
-     "max": 6.68
+     "central": 5.59,
+     "min": 4.86,
+     "max": 6.32
     },
     {
      "fecha": "2027-01-14",
-     "central": 6.04,
-     "min": 5.27,
-     "max": 6.81
+     "central": 5.24,
+     "min": 4.49,
+     "max": 5.99
+    },
+    {
+     "fecha": "2027-01-15",
+     "central": 5.02,
+     "min": 4.25,
+     "max": 5.79
     }
    ]
   },
   "17": {
    "nombre": "Itatí",
-   "dato": "2026-12-30",
-   "altura": 8.96,
+   "dato": "2026-12-31",
+   "altura": 8.92,
    "sube": false,
    "mira": [
     "Itá Ibaté",
@@ -222,101 +222,101 @@
    ],
    "puntos": [
     {
-     "fecha": "2026-12-31",
-     "central": 8.87,
-     "min": 8.75,
-     "max": 8.98
-    },
-    {
      "fecha": "2027-01-01",
-     "central": 8.71,
-     "min": 8.53,
-     "max": 8.89
+     "central": 8.83,
+     "min": 8.71,
+     "max": 8.94
     },
     {
      "fecha": "2027-01-02",
-     "central": 8.55,
-     "min": 8.3,
-     "max": 8.81
+     "central": 8.61,
+     "min": 8.42,
+     "max": 8.79
     },
     {
      "fecha": "2027-01-03",
-     "central": 8.32,
-     "min": 8.0,
-     "max": 8.64
-    },
-    {
-     "fecha": "2027-01-04",
-     "central": 8.32,
-     "min": 7.94,
-     "max": 8.7
-    },
-    {
-     "fecha": "2027-01-05",
-     "central": 8.18,
-     "min": 7.74,
-     "max": 8.61
-    },
-    {
-     "fecha": "2027-01-06",
-     "central": 8.09,
-     "min": 7.6,
-     "max": 8.58
-    },
-    {
-     "fecha": "2027-01-07",
-     "central": 8.04,
-     "min": 7.5,
-     "max": 8.57
-    },
-    {
-     "fecha": "2027-01-08",
-     "central": 7.92,
-     "min": 7.33,
-     "max": 8.51
-    },
-    {
-     "fecha": "2027-01-09",
-     "central": 7.8,
-     "min": 7.16,
-     "max": 8.44
-    },
-    {
-     "fecha": "2027-01-10",
-     "central": 7.97,
-     "min": 7.3,
+     "central": 8.4,
+     "min": 8.15,
      "max": 8.65
     },
     {
+     "fecha": "2027-01-04",
+     "central": 8.12,
+     "min": 7.8,
+     "max": 8.44
+    },
+    {
+     "fecha": "2027-01-05",
+     "central": 7.91,
+     "min": 7.54,
+     "max": 8.29
+    },
+    {
+     "fecha": "2027-01-06",
+     "central": 7.82,
+     "min": 7.39,
+     "max": 8.25
+    },
+    {
+     "fecha": "2027-01-07",
+     "central": 7.66,
+     "min": 7.17,
+     "max": 8.14
+    },
+    {
+     "fecha": "2027-01-08",
+     "central": 7.46,
+     "min": 6.92,
+     "max": 8.0
+    },
+    {
+     "fecha": "2027-01-09",
+     "central": 7.35,
+     "min": 6.76,
+     "max": 7.94
+    },
+    {
+     "fecha": "2027-01-10",
+     "central": 7.27,
+     "min": 6.63,
+     "max": 7.9
+    },
+    {
      "fecha": "2027-01-11",
-     "central": 7.81,
-     "min": 7.11,
-     "max": 8.51
+     "central": 7.13,
+     "min": 6.46,
+     "max": 7.8
     },
     {
      "fecha": "2027-01-12",
-     "central": 7.66,
-     "min": 6.92,
-     "max": 8.39
+     "central": 7.22,
+     "min": 6.52,
+     "max": 7.92
     },
     {
      "fecha": "2027-01-13",
-     "central": 7.71,
-     "min": 6.95,
-     "max": 8.48
+     "central": 7.12,
+     "min": 6.38,
+     "max": 7.85
     },
     {
      "fecha": "2027-01-14",
-     "central": 7.66,
-     "min": 6.86,
-     "max": 8.46
+     "central": 7.34,
+     "min": 6.57,
+     "max": 8.11
+    },
+    {
+     "fecha": "2027-01-15",
+     "central": 7.09,
+     "min": 6.29,
+     "max": 7.89
     }
    ]
   },
   "18": {
    "nombre": "Paso de la Patria",
-   "dato": "2026-12-30",
-   "altura": 8.86,
+   "dato": "2026-12-31",
+   "altura": 8.84,
    "sube": true,
    "mira": [
     "Itatí",
@@ -327,94 +327,94 @@
    ],
    "puntos": [
     {
-     "fecha": "2026-12-31",
-     "central": 8.8,
-     "min": 8.61,
-     "max": 8.98
-    },
-    {
      "fecha": "2027-01-01",
-     "central": 8.74,
-     "min": 8.5,
-     "max": 8.98
+     "central": 8.78,
+     "min": 8.59,
+     "max": 8.97
     },
     {
      "fecha": "2027-01-02",
-     "central": 8.64,
-     "min": 8.35,
+     "central": 8.69,
+     "min": 8.45,
      "max": 8.94
     },
     {
      "fecha": "2027-01-03",
-     "central": 8.49,
-     "min": 8.15,
-     "max": 8.84
+     "central": 8.55,
+     "min": 8.26,
+     "max": 8.85
     },
     {
      "fecha": "2027-01-04",
-     "central": 8.33,
-     "min": 7.93,
-     "max": 8.73
+     "central": 8.48,
+     "min": 8.14,
+     "max": 8.83
     },
     {
      "fecha": "2027-01-05",
-     "central": 8.26,
-     "min": 7.81,
+     "central": 8.31,
+     "min": 7.91,
      "max": 8.71
     },
     {
      "fecha": "2027-01-06",
-     "central": 8.22,
-     "min": 7.72,
-     "max": 8.73
+     "central": 8.1,
+     "min": 7.65,
+     "max": 8.56
     },
     {
      "fecha": "2027-01-07",
-     "central": 8.06,
-     "min": 7.51,
-     "max": 8.62
+     "central": 8.18,
+     "min": 7.67,
+     "max": 8.68
     },
     {
      "fecha": "2027-01-08",
-     "central": 7.99,
-     "min": 7.38,
-     "max": 8.59
+     "central": 8.12,
+     "min": 7.56,
+     "max": 8.67
     },
     {
      "fecha": "2027-01-09",
+     "central": 8.03,
+     "min": 7.43,
+     "max": 8.63
+    },
+    {
+     "fecha": "2027-01-10",
      "central": 7.84,
      "min": 7.19,
      "max": 8.49
     },
     {
-     "fecha": "2027-01-10",
-     "central": 7.98,
-     "min": 7.29,
-     "max": 8.68
-    },
-    {
      "fecha": "2027-01-11",
-     "central": 7.81,
-     "min": 7.07,
-     "max": 8.55
+     "central": 7.91,
+     "min": 7.22,
+     "max": 8.61
     },
     {
      "fecha": "2027-01-12",
-     "central": 7.97,
-     "min": 7.18,
-     "max": 8.75
+     "central": 7.89,
+     "min": 7.15,
+     "max": 8.63
     },
     {
      "fecha": "2027-01-13",
-     "central": 7.91,
-     "min": 7.08,
-     "max": 8.74
+     "central": 7.82,
+     "min": 7.03,
+     "max": 8.6
     },
     {
      "fecha": "2027-01-14",
-     "central": 8.19,
-     "min": 7.31,
-     "max": 9.06
+     "central": 7.84,
+     "min": 7.01,
+     "max": 8.67
+    },
+    {
+     "fecha": "2027-01-15",
+     "central": 7.73,
+     "min": 6.85,
+     "max": 8.6
     }
    ]
   },
@@ -433,93 +433,93 @@
    "puntos": [
     {
      "fecha": "2027-01-01",
-     "central": 8.37,
-     "min": 8.28,
-     "max": 8.45
+     "central": 8.33,
+     "min": 8.25,
+     "max": 8.42
     },
     {
      "fecha": "2027-01-02",
-     "central": 8.33,
-     "min": 8.18,
-     "max": 8.48
+     "central": 8.27,
+     "min": 8.12,
+     "max": 8.42
     },
     {
      "fecha": "2027-01-03",
-     "central": 8.23,
-     "min": 8.01,
-     "max": 8.44
+     "central": 8.2,
+     "min": 7.99,
+     "max": 8.41
     },
     {
      "fecha": "2027-01-04",
-     "central": 8.19,
-     "min": 7.91,
-     "max": 8.47
+     "central": 8.05,
+     "min": 7.77,
+     "max": 8.33
     },
     {
      "fecha": "2027-01-05",
-     "central": 8.14,
-     "min": 7.81,
-     "max": 8.48
+     "central": 7.9,
+     "min": 7.56,
+     "max": 8.23
     },
     {
      "fecha": "2027-01-06",
-     "central": 8.19,
-     "min": 7.8,
-     "max": 8.59
+     "central": 7.73,
+     "min": 7.34,
+     "max": 8.12
     },
     {
      "fecha": "2027-01-07",
-     "central": 8.21,
-     "min": 7.76,
-     "max": 8.66
+     "central": 7.65,
+     "min": 7.2,
+     "max": 8.1
     },
     {
      "fecha": "2027-01-08",
-     "central": 8.25,
-     "min": 7.74,
-     "max": 8.76
+     "central": 7.69,
+     "min": 7.18,
+     "max": 8.2
     },
     {
      "fecha": "2027-01-09",
-     "central": 8.38,
-     "min": 7.81,
-     "max": 8.94
+     "central": 7.54,
+     "min": 6.98,
+     "max": 8.11
     },
     {
      "fecha": "2027-01-10",
-     "central": 8.38,
-     "min": 7.75,
-     "max": 9.0
+     "central": 7.4,
+     "min": 6.78,
+     "max": 8.03
     },
     {
      "fecha": "2027-01-11",
-     "central": 8.24,
-     "min": 7.57,
-     "max": 8.9
+     "central": 7.54,
+     "min": 6.87,
+     "max": 8.2
     },
     {
      "fecha": "2027-01-12",
-     "central": 8.12,
-     "min": 7.41,
-     "max": 8.82
+     "central": 7.41,
+     "min": 6.7,
+     "max": 8.11
     },
     {
      "fecha": "2027-01-13",
-     "central": 8.16,
-     "min": 7.41,
-     "max": 8.9
+     "central": 7.4,
+     "min": 6.65,
+     "max": 8.14
     },
     {
      "fecha": "2027-01-14",
-     "central": 8.13,
-     "min": 7.34,
-     "max": 8.92
+     "central": 7.43,
+     "min": 6.64,
+     "max": 8.21
     },
     {
      "fecha": "2027-01-15",
-     "central": 8.35,
-     "min": 7.53,
-     "max": 9.18
+     "central": 7.47,
+     "min": 6.64,
+     "max": 8.29
     }
    ]
   },
@@ -539,100 +539,100 @@
    "puntos": [
     {
      "fecha": "2027-01-01",
-     "central": 8.09,
-     "min": 8.0,
-     "max": 8.19
+     "central": 8.04,
+     "min": 7.95,
+     "max": 8.14
     },
     {
      "fecha": "2027-01-02",
-     "central": 8.07,
-     "min": 7.9,
-     "max": 8.23
+     "central": 7.97,
+     "min": 7.81,
+     "max": 8.13
     },
     {
      "fecha": "2027-01-03",
-     "central": 8.04,
-     "min": 7.81,
-     "max": 8.27
+     "central": 7.92,
+     "min": 7.69,
+     "max": 8.15
     },
     {
      "fecha": "2027-01-04",
-     "central": 7.94,
-     "min": 7.64,
-     "max": 8.23
+     "central": 7.77,
+     "min": 7.48,
+     "max": 8.07
     },
     {
      "fecha": "2027-01-05",
-     "central": 7.9,
-     "min": 7.55,
-     "max": 8.26
+     "central": 7.79,
+     "min": 7.43,
+     "max": 8.14
     },
     {
      "fecha": "2027-01-06",
-     "central": 7.97,
-     "min": 7.56,
-     "max": 8.39
-    },
-    {
-     "fecha": "2027-01-07",
-     "central": 7.86,
-     "min": 7.39,
+     "central": 7.92,
+     "min": 7.51,
      "max": 8.33
     },
     {
+     "fecha": "2027-01-07",
+     "central": 7.68,
+     "min": 7.21,
+     "max": 8.15
+    },
+    {
      "fecha": "2027-01-08",
-     "central": 7.77,
-     "min": 7.24,
-     "max": 8.29
+     "central": 7.65,
+     "min": 7.13,
+     "max": 8.18
     },
     {
      "fecha": "2027-01-09",
-     "central": 7.7,
-     "min": 7.12,
-     "max": 8.27
+     "central": 7.41,
+     "min": 6.84,
+     "max": 7.99
     },
     {
      "fecha": "2027-01-10",
-     "central": 7.75,
-     "min": 7.12,
-     "max": 8.38
+     "central": 7.6,
+     "min": 6.97,
+     "max": 8.23
     },
     {
      "fecha": "2027-01-11",
-     "central": 7.9,
-     "min": 7.23,
-     "max": 8.57
-    },
-    {
-     "fecha": "2027-01-12",
-     "central": 7.65,
-     "min": 6.93,
+     "central": 7.69,
+     "min": 7.02,
      "max": 8.36
     },
     {
+     "fecha": "2027-01-12",
+     "central": 7.34,
+     "min": 6.63,
+     "max": 8.05
+    },
+    {
      "fecha": "2027-01-13",
-     "central": 7.72,
-     "min": 6.96,
-     "max": 8.47
+     "central": 7.39,
+     "min": 6.64,
+     "max": 8.14
     },
     {
      "fecha": "2027-01-14",
-     "central": 7.76,
-     "min": 6.97,
-     "max": 8.56
+     "central": 7.43,
+     "min": 6.64,
+     "max": 8.23
     },
     {
      "fecha": "2027-01-15",
-     "central": 7.92,
-     "min": 7.08,
-     "max": 8.76
+     "central": 7.6,
+     "min": 6.76,
+     "max": 8.43
     }
    ]
   },
   "21": {
    "nombre": "Empedrado",
-   "dato": "2026-12-30",
-   "altura": 6.88,
+   "dato": "2026-12-31",
+   "altura": 6.92,
    "sube": true,
    "mira": [
     "Barranqueras (Resistencia)",
@@ -644,101 +644,101 @@
    ],
    "puntos": [
     {
-     "fecha": "2026-12-31",
-     "central": 6.77,
-     "min": 6.37,
-     "max": 7.18
-    },
-    {
      "fecha": "2027-01-01",
-     "central": 6.73,
-     "min": 6.31,
-     "max": 7.15
+     "central": 6.79,
+     "min": 6.39,
+     "max": 7.19
     },
     {
      "fecha": "2027-01-02",
-     "central": 6.7,
-     "min": 6.26,
-     "max": 7.14
+     "central": 6.78,
+     "min": 6.35,
+     "max": 7.2
     },
     {
      "fecha": "2027-01-03",
-     "central": 6.71,
-     "min": 6.24,
-     "max": 7.17
+     "central": 6.74,
+     "min": 6.3,
+     "max": 7.19
     },
     {
      "fecha": "2027-01-04",
-     "central": 6.74,
-     "min": 6.22,
+     "central": 6.78,
+     "min": 6.32,
      "max": 7.25
     },
     {
      "fecha": "2027-01-05",
-     "central": 6.72,
-     "min": 6.16,
-     "max": 7.29
+     "central": 6.77,
+     "min": 6.25,
+     "max": 7.28
     },
     {
      "fecha": "2027-01-06",
-     "central": 6.78,
+     "central": 6.73,
      "min": 6.16,
-     "max": 7.4
+     "max": 7.29
     },
     {
      "fecha": "2027-01-07",
-     "central": 6.8,
-     "min": 6.15,
-     "max": 7.46
+     "central": 6.79,
+     "min": 6.17,
+     "max": 7.41
     },
     {
      "fecha": "2027-01-08",
-     "central": 6.77,
-     "min": 6.09,
-     "max": 7.46
+     "central": 6.88,
+     "min": 6.22,
+     "max": 7.53
     },
     {
      "fecha": "2027-01-09",
-     "central": 6.79,
-     "min": 6.07,
-     "max": 7.51
+     "central": 6.7,
+     "min": 6.01,
+     "max": 7.39
     },
     {
      "fecha": "2027-01-10",
-     "central": 6.77,
-     "min": 6.02,
-     "max": 7.52
+     "central": 6.71,
+     "min": 5.99,
+     "max": 7.43
     },
     {
      "fecha": "2027-01-11",
-     "central": 6.69,
-     "min": 5.91,
-     "max": 7.47
+     "central": 6.89,
+     "min": 6.14,
+     "max": 7.64
     },
     {
      "fecha": "2027-01-12",
-     "central": 6.56,
-     "min": 5.75,
-     "max": 7.37
+     "central": 6.75,
+     "min": 5.97,
+     "max": 7.53
     },
     {
      "fecha": "2027-01-13",
-     "central": 6.39,
-     "min": 5.55,
-     "max": 7.22
+     "central": 6.72,
+     "min": 5.92,
+     "max": 7.53
     },
     {
      "fecha": "2027-01-14",
-     "central": 6.42,
-     "min": 5.56,
-     "max": 7.29
+     "central": 6.76,
+     "min": 5.93,
+     "max": 7.6
+    },
+    {
+     "fecha": "2027-01-15",
+     "central": 6.6,
+     "min": 5.74,
+     "max": 7.47
     }
    ]
   },
   "22": {
    "nombre": "Bella Vista",
-   "dato": "2026-12-30",
-   "altura": 7.2,
+   "dato": "2026-12-31",
+   "altura": 7.25,
    "sube": true,
    "mira": [
     "Empedrado",
@@ -750,94 +750,94 @@
    ],
    "puntos": [
     {
-     "fecha": "2026-12-31",
-     "central": 7.22,
-     "min": 7.14,
-     "max": 7.31
-    },
-    {
      "fecha": "2027-01-01",
-     "central": 7.2,
-     "min": 7.09,
-     "max": 7.32
-    },
-    {
-     "fecha": "2027-01-02",
-     "central": 7.21,
-     "min": 7.05,
+     "central": 7.28,
+     "min": 7.2,
      "max": 7.36
     },
     {
+     "fecha": "2027-01-02",
+     "central": 7.23,
+     "min": 7.11,
+     "max": 7.35
+    },
+    {
      "fecha": "2027-01-03",
-     "central": 7.15,
-     "min": 6.96,
-     "max": 7.34
+     "central": 7.26,
+     "min": 7.1,
+     "max": 7.41
     },
     {
      "fecha": "2027-01-04",
+     "central": 7.22,
+     "min": 7.02,
+     "max": 7.41
+    },
+    {
+     "fecha": "2027-01-05",
      "central": 7.21,
      "min": 6.96,
      "max": 7.46
     },
     {
-     "fecha": "2027-01-05",
-     "central": 7.25,
-     "min": 6.94,
-     "max": 7.56
-    },
-    {
      "fecha": "2027-01-06",
-     "central": 7.22,
-     "min": 6.85,
-     "max": 7.59
+     "central": 7.2,
+     "min": 6.89,
+     "max": 7.51
     },
     {
      "fecha": "2027-01-07",
-     "central": 7.16,
-     "min": 6.74,
-     "max": 7.58
+     "central": 7.17,
+     "min": 6.8,
+     "max": 7.54
     },
     {
      "fecha": "2027-01-08",
-     "central": 7.18,
+     "central": 7.14,
      "min": 6.72,
-     "max": 7.65
+     "max": 7.55
     },
     {
      "fecha": "2027-01-09",
-     "central": 7.15,
-     "min": 6.64,
-     "max": 7.66
+     "central": 7.01,
+     "min": 6.54,
+     "max": 7.47
     },
     {
      "fecha": "2027-01-10",
-     "central": 7.04,
-     "min": 6.48,
-     "max": 7.59
+     "central": 6.99,
+     "min": 6.47,
+     "max": 7.5
     },
     {
      "fecha": "2027-01-11",
-     "central": 7.08,
-     "min": 6.49,
-     "max": 7.67
+     "central": 6.93,
+     "min": 6.38,
+     "max": 7.48
     },
     {
      "fecha": "2027-01-12",
-     "central": 7.06,
-     "min": 6.42,
-     "max": 7.69
+     "central": 7.07,
+     "min": 6.47,
+     "max": 7.66
     },
     {
      "fecha": "2027-01-13",
-     "central": 7.06,
-     "min": 6.39,
-     "max": 7.73
+     "central": 6.94,
+     "min": 6.31,
+     "max": 7.57
     },
     {
      "fecha": "2027-01-14",
-     "central": 6.98,
-     "min": 6.27,
-     "max": 7.69
+     "central": 7.0,
+     "min": 6.33,
+     "max": 7.68
+    },
+    {
+     "fecha": "2027-01-15",
+     "central": 6.8,
+     "min": 6.09,
+     "max": 7.51
     }
    ]
   },
@@ -857,93 +857,93 @@
    "puntos": [
     {
      "fecha": "2027-01-01",
-     "central": 6.82,
-     "min": 6.73,
-     "max": 6.91
+     "central": 6.84,
+     "min": 6.74,
+     "max": 6.93
     },
     {
      "fecha": "2027-01-02",
-     "central": 6.83,
-     "min": 6.72,
-     "max": 6.94
-    },
-    {
-     "fecha": "2027-01-03",
-     "central": 6.9,
-     "min": 6.77,
-     "max": 7.02
-    },
-    {
-     "fecha": "2027-01-04",
-     "central": 6.83,
-     "min": 6.68,
+     "central": 6.87,
+     "min": 6.76,
      "max": 6.98
     },
     {
+     "fecha": "2027-01-03",
+     "central": 6.96,
+     "min": 6.83,
+     "max": 7.09
+    },
+    {
+     "fecha": "2027-01-04",
+     "central": 6.93,
+     "min": 6.78,
+     "max": 7.07
+    },
+    {
      "fecha": "2027-01-05",
-     "central": 6.8,
-     "min": 6.6,
-     "max": 7.0
+     "central": 6.9,
+     "min": 6.71,
+     "max": 7.1
     },
     {
      "fecha": "2027-01-06",
-     "central": 6.76,
-     "min": 6.52,
-     "max": 7.01
+     "central": 6.86,
+     "min": 6.61,
+     "max": 7.1
     },
     {
      "fecha": "2027-01-07",
-     "central": 6.74,
-     "min": 6.45,
-     "max": 7.04
+     "central": 6.84,
+     "min": 6.55,
+     "max": 7.14
     },
     {
      "fecha": "2027-01-08",
-     "central": 6.72,
-     "min": 6.38,
-     "max": 7.06
-    },
-    {
-     "fecha": "2027-01-09",
-     "central": 6.67,
-     "min": 6.28,
-     "max": 7.05
-    },
-    {
-     "fecha": "2027-01-10",
-     "central": 6.58,
-     "min": 6.16,
-     "max": 7.01
-    },
-    {
-     "fecha": "2027-01-11",
-     "central": 6.55,
-     "min": 6.09,
-     "max": 7.01
-    },
-    {
-     "fecha": "2027-01-12",
-     "central": 6.5,
-     "min": 6.01,
-     "max": 7.0
-    },
-    {
-     "fecha": "2027-01-13",
-     "central": 6.48,
-     "min": 5.95,
-     "max": 7.01
-    },
-    {
-     "fecha": "2027-01-14",
-     "central": 6.56,
-     "min": 5.99,
+     "central": 6.8,
+     "min": 6.46,
      "max": 7.13
     },
     {
+     "fecha": "2027-01-09",
+     "central": 6.79,
+     "min": 6.41,
+     "max": 7.17
+    },
+    {
+     "fecha": "2027-01-10",
+     "central": 6.79,
+     "min": 6.37,
+     "max": 7.22
+    },
+    {
+     "fecha": "2027-01-11",
+     "central": 6.79,
+     "min": 6.33,
+     "max": 7.25
+    },
+    {
+     "fecha": "2027-01-12",
+     "central": 6.7,
+     "min": 6.21,
+     "max": 7.2
+    },
+    {
+     "fecha": "2027-01-13",
+     "central": 6.76,
+     "min": 6.23,
+     "max": 7.29
+    },
+    {
+     "fecha": "2027-01-14",
+     "central": 6.62,
+     "min": 6.05,
+     "max": 7.19
+    },
+    {
      "fecha": "2027-01-15",
-     "central": 6.5,
-     "min": 5.89,
-     "max": 7.1
+     "central": 6.68,
+     "min": 6.08,
+     "max": 7.28
     }
    ]
   },
@@ -963,87 +963,87 @@
    "puntos": [
     {
      "fecha": "2027-01-01",
-     "central": 6.58,
-     "min": 6.52,
-     "max": 6.64
-    },
-    {
-     "fecha": "2027-01-02",
-     "central": 6.58,
-     "min": 6.5,
+     "central": 6.61,
+     "min": 6.56,
      "max": 6.67
     },
     {
+     "fecha": "2027-01-02",
+     "central": 6.64,
+     "min": 6.56,
+     "max": 6.73
+    },
+    {
      "fecha": "2027-01-03",
-     "central": 6.6,
-     "min": 6.49,
-     "max": 6.7
+     "central": 6.65,
+     "min": 6.54,
+     "max": 6.76
     },
     {
      "fecha": "2027-01-04",
-     "central": 6.65,
-     "min": 6.51,
-     "max": 6.78
-    },
-    {
-     "fecha": "2027-01-05",
-     "central": 6.55,
-     "min": 6.37,
-     "max": 6.72
-    },
-    {
-     "fecha": "2027-01-06",
-     "central": 6.47,
-     "min": 6.26,
-     "max": 6.69
-    },
-    {
-     "fecha": "2027-01-07",
-     "central": 6.54,
-     "min": 6.28,
+     "central": 6.67,
+     "min": 6.53,
      "max": 6.8
     },
     {
+     "fecha": "2027-01-05",
+     "central": 6.62,
+     "min": 6.45,
+     "max": 6.8
+    },
+    {
+     "fecha": "2027-01-06",
+     "central": 6.67,
+     "min": 6.45,
+     "max": 6.89
+    },
+    {
+     "fecha": "2027-01-07",
+     "central": 6.71,
+     "min": 6.45,
+     "max": 6.97
+    },
+    {
      "fecha": "2027-01-08",
-     "central": 6.56,
-     "min": 6.26,
-     "max": 6.85
+     "central": 6.75,
+     "min": 6.46,
+     "max": 7.05
     },
     {
      "fecha": "2027-01-09",
-     "central": 6.58,
-     "min": 6.25,
-     "max": 6.91
+     "central": 6.68,
+     "min": 6.34,
+     "max": 7.01
     },
     {
      "fecha": "2027-01-10",
-     "central": 6.46,
-     "min": 6.09,
-     "max": 6.82
+     "central": 6.71,
+     "min": 6.35,
+     "max": 7.08
     },
     {
      "fecha": "2027-01-11",
-     "central": 6.47,
-     "min": 6.07,
-     "max": 6.87
+     "central": 6.64,
+     "min": 6.24,
+     "max": 7.04
     },
     {
      "fecha": "2027-01-12",
-     "central": 6.6,
-     "min": 6.16,
-     "max": 7.03
+     "central": 6.66,
+     "min": 6.22,
+     "max": 7.09
     },
     {
      "fecha": "2027-01-13",
-     "central": 6.41,
-     "min": 5.94,
-     "max": 6.87
+     "central": 6.53,
+     "min": 6.06,
+     "max": 7.0
     },
     {
      "fecha": "2027-01-14",
-     "central": 6.47,
-     "min": 5.98,
-     "max": 6.97
+     "central": 6.49,
+     "min": 5.99,
+     "max": 6.99
     },
     {
      "fecha": "2027-01-15",
@@ -1055,8 +1055,8 @@
   },
   "25": {
    "nombre": "Esquina",
-   "dato": "2026-12-30",
-   "altura": 6.03,
+   "dato": "2026-12-31",
+   "altura": 6.15,
    "sube": true,
    "mira": [
     "Reconquista",
@@ -1068,94 +1068,94 @@
    ],
    "puntos": [
     {
-     "fecha": "2026-12-31",
-     "central": 6.1,
-     "min": 6.01,
-     "max": 6.19
-    },
-    {
      "fecha": "2027-01-01",
-     "central": 6.15,
-     "min": 6.05,
-     "max": 6.25
+     "central": 6.21,
+     "min": 6.12,
+     "max": 6.29
     },
     {
      "fecha": "2027-01-02",
-     "central": 6.19,
-     "min": 6.08,
-     "max": 6.3
+     "central": 6.28,
+     "min": 6.19,
+     "max": 6.38
     },
     {
      "fecha": "2027-01-03",
-     "central": 6.22,
-     "min": 6.1,
-     "max": 6.34
+     "central": 6.31,
+     "min": 6.2,
+     "max": 6.42
     },
     {
      "fecha": "2027-01-04",
-     "central": 6.25,
-     "min": 6.1,
-     "max": 6.41
+     "central": 6.35,
+     "min": 6.23,
+     "max": 6.47
     },
     {
      "fecha": "2027-01-05",
-     "central": 6.25,
-     "min": 6.06,
-     "max": 6.44
+     "central": 6.33,
+     "min": 6.18,
+     "max": 6.49
     },
     {
      "fecha": "2027-01-06",
-     "central": 6.27,
-     "min": 6.05,
-     "max": 6.5
+     "central": 6.37,
+     "min": 6.18,
+     "max": 6.56
     },
     {
      "fecha": "2027-01-07",
-     "central": 6.26,
-     "min": 6.0,
-     "max": 6.52
+     "central": 6.36,
+     "min": 6.13,
+     "max": 6.58
     },
     {
      "fecha": "2027-01-08",
-     "central": 6.31,
-     "min": 6.02,
-     "max": 6.61
+     "central": 6.37,
+     "min": 6.1,
+     "max": 6.63
     },
     {
      "fecha": "2027-01-09",
-     "central": 6.24,
-     "min": 5.91,
-     "max": 6.57
-    },
-    {
-     "fecha": "2027-01-10",
-     "central": 6.3,
-     "min": 5.93,
-     "max": 6.67
-    },
-    {
-     "fecha": "2027-01-11",
-     "central": 6.26,
-     "min": 5.86,
-     "max": 6.66
-    },
-    {
-     "fecha": "2027-01-12",
-     "central": 6.22,
-     "min": 5.78,
+     "central": 6.35,
+     "min": 6.05,
      "max": 6.65
     },
     {
+     "fecha": "2027-01-10",
+     "central": 6.39,
+     "min": 6.05,
+     "max": 6.72
+    },
+    {
+     "fecha": "2027-01-11",
+     "central": 6.39,
+     "min": 6.02,
+     "max": 6.76
+    },
+    {
+     "fecha": "2027-01-12",
+     "central": 6.28,
+     "min": 5.88,
+     "max": 6.69
+    },
+    {
      "fecha": "2027-01-13",
-     "central": 6.2,
-     "min": 5.73,
-     "max": 6.67
+     "central": 6.27,
+     "min": 5.84,
+     "max": 6.71
     },
     {
      "fecha": "2027-01-14",
+     "central": 6.24,
+     "min": 5.77,
+     "max": 6.71
+    },
+    {
+     "fecha": "2027-01-15",
      "central": 6.17,
-     "min": 5.66,
-     "max": 6.67
+     "min": 5.67,
+     "max": 6.68
     }
    ]
   },
@@ -1175,100 +1175,100 @@
    "puntos": [
     {
      "fecha": "2027-01-01",
-     "central": 6.67,
-     "min": 6.63,
-     "max": 6.71
+     "central": 6.69,
+     "min": 6.65,
+     "max": 6.74
     },
     {
      "fecha": "2027-01-02",
-     "central": 6.73,
-     "min": 6.68,
-     "max": 6.79
+     "central": 6.75,
+     "min": 6.69,
+     "max": 6.81
     },
     {
      "fecha": "2027-01-03",
-     "central": 6.82,
-     "min": 6.74,
-     "max": 6.9
+     "central": 6.84,
+     "min": 6.76,
+     "max": 6.91
     },
     {
      "fecha": "2027-01-04",
-     "central": 6.89,
-     "min": 6.79,
-     "max": 6.98
-    },
-    {
-     "fecha": "2027-01-05",
-     "central": 6.89,
-     "min": 6.76,
+     "central": 6.94,
+     "min": 6.84,
      "max": 7.03
     },
     {
+     "fecha": "2027-01-05",
+     "central": 6.94,
+     "min": 6.8,
+     "max": 7.08
+    },
+    {
      "fecha": "2027-01-06",
-     "central": 6.88,
-     "min": 6.71,
-     "max": 7.06
+     "central": 6.98,
+     "min": 6.81,
+     "max": 7.16
     },
     {
      "fecha": "2027-01-07",
-     "central": 6.97,
-     "min": 6.75,
-     "max": 7.19
-    },
-    {
-     "fecha": "2027-01-08",
-     "central": 6.99,
-     "min": 6.73,
-     "max": 7.25
-    },
-    {
-     "fecha": "2027-01-09",
-     "central": 6.9,
-     "min": 6.6,
-     "max": 7.2
-    },
-    {
-     "fecha": "2027-01-10",
-     "central": 6.93,
-     "min": 6.59,
-     "max": 7.27
-    },
-    {
-     "fecha": "2027-01-11",
-     "central": 6.88,
-     "min": 6.5,
-     "max": 7.26
-    },
-    {
-     "fecha": "2027-01-12",
-     "central": 6.91,
-     "min": 6.49,
-     "max": 7.32
-    },
-    {
-     "fecha": "2027-01-13",
-     "central": 6.75,
-     "min": 6.3,
-     "max": 7.2
-    },
-    {
-     "fecha": "2027-01-14",
-     "central": 6.8,
-     "min": 6.31,
+     "central": 7.07,
+     "min": 6.86,
      "max": 7.29
     },
     {
+     "fecha": "2027-01-08",
+     "central": 7.08,
+     "min": 6.82,
+     "max": 7.34
+    },
+    {
+     "fecha": "2027-01-09",
+     "central": 7.04,
+     "min": 6.74,
+     "max": 7.34
+    },
+    {
+     "fecha": "2027-01-10",
+     "central": 7.06,
+     "min": 6.72,
+     "max": 7.4
+    },
+    {
+     "fecha": "2027-01-11",
+     "central": 7.03,
+     "min": 6.65,
+     "max": 7.41
+    },
+    {
+     "fecha": "2027-01-12",
+     "central": 7.08,
+     "min": 6.67,
+     "max": 7.5
+    },
+    {
+     "fecha": "2027-01-13",
+     "central": 7.04,
+     "min": 6.59,
+     "max": 7.49
+    },
+    {
+     "fecha": "2027-01-14",
+     "central": 7.02,
+     "min": 6.53,
+     "max": 7.51
+    },
+    {
      "fecha": "2027-01-15",
-     "central": 6.94,
-     "min": 6.41,
-     "max": 7.46
+     "central": 7.12,
+     "min": 6.59,
+     "max": 7.64
     }
    ]
   },
   "27": {
    "nombre": "Santa Elena",
-   "dato": "2026-12-30",
-   "altura": 6.53,
+   "dato": "2026-12-31",
+   "altura": 6.75,
    "sube": true,
    "mira": [
     "La Paz",
@@ -1280,101 +1280,101 @@
    ],
    "puntos": [
     {
-     "fecha": "2026-12-31",
-     "central": 6.62,
-     "min": 6.57,
-     "max": 6.68
-    },
-    {
      "fecha": "2027-01-01",
-     "central": 6.7,
-     "min": 6.63,
-     "max": 6.77
+     "central": 6.83,
+     "min": 6.77,
+     "max": 6.89
     },
     {
      "fecha": "2027-01-02",
-     "central": 6.88,
-     "min": 6.8,
-     "max": 6.96
+     "central": 6.97,
+     "min": 6.9,
+     "max": 7.04
     },
     {
      "fecha": "2027-01-03",
-     "central": 6.95,
-     "min": 6.86,
-     "max": 7.05
+     "central": 7.09,
+     "min": 7.01,
+     "max": 7.18
     },
     {
      "fecha": "2027-01-04",
-     "central": 7.01,
-     "min": 6.88,
-     "max": 7.14
+     "central": 7.19,
+     "min": 7.09,
+     "max": 7.28
     },
     {
      "fecha": "2027-01-05",
-     "central": 7.08,
-     "min": 6.92,
-     "max": 7.25
+     "central": 7.28,
+     "min": 7.16,
+     "max": 7.41
     },
     {
      "fecha": "2027-01-06",
-     "central": 7.1,
-     "min": 6.9,
-     "max": 7.29
+     "central": 7.31,
+     "min": 7.15,
+     "max": 7.47
     },
     {
      "fecha": "2027-01-07",
-     "central": 7.16,
-     "min": 6.93,
-     "max": 7.4
+     "central": 7.45,
+     "min": 7.26,
+     "max": 7.65
     },
     {
      "fecha": "2027-01-08",
-     "central": 7.07,
-     "min": 6.8,
-     "max": 7.33
+     "central": 7.45,
+     "min": 7.22,
+     "max": 7.68
     },
     {
      "fecha": "2027-01-09",
-     "central": 7.12,
-     "min": 6.82,
-     "max": 7.42
+     "central": 7.49,
+     "min": 7.23,
+     "max": 7.76
     },
     {
      "fecha": "2027-01-10",
-     "central": 7.17,
-     "min": 6.84,
-     "max": 7.51
+     "central": 7.46,
+     "min": 7.16,
+     "max": 7.76
     },
     {
      "fecha": "2027-01-11",
-     "central": 7.15,
-     "min": 6.78,
-     "max": 7.52
+     "central": 7.33,
+     "min": 7.0,
+     "max": 7.66
     },
     {
      "fecha": "2027-01-12",
-     "central": 7.16,
-     "min": 6.76,
-     "max": 7.56
+     "central": 7.29,
+     "min": 6.92,
+     "max": 7.66
     },
     {
      "fecha": "2027-01-13",
-     "central": 7.19,
-     "min": 6.75,
-     "max": 7.63
+     "central": 7.3,
+     "min": 6.9,
+     "max": 7.71
     },
     {
      "fecha": "2027-01-14",
-     "central": 7.13,
-     "min": 6.66,
-     "max": 7.6
+     "central": 7.29,
+     "min": 6.85,
+     "max": 7.73
+    },
+    {
+     "fecha": "2027-01-15",
+     "central": 7.28,
+     "min": 6.8,
+     "max": 7.75
     }
    ]
   },
   "28": {
    "nombre": "Hernandarias",
-   "dato": "2026-12-30",
-   "altura": 6.6,
+   "dato": "2026-12-31",
+   "altura": 6.94,
    "sube": true,
    "mira": [
     "Santa Elena",
@@ -1386,94 +1386,94 @@
    ],
    "puntos": [
     {
-     "fecha": "2026-12-31",
-     "central": 6.69,
-     "min": 6.57,
-     "max": 6.8
-    },
-    {
      "fecha": "2027-01-01",
-     "central": 6.88,
-     "min": 6.73,
-     "max": 7.03
+     "central": 7.0,
+     "min": 6.89,
+     "max": 7.12
     },
     {
      "fecha": "2027-01-02",
-     "central": 7.04,
-     "min": 6.85,
-     "max": 7.22
+     "central": 7.21,
+     "min": 7.06,
+     "max": 7.36
     },
     {
      "fecha": "2027-01-03",
-     "central": 7.09,
-     "min": 6.87,
-     "max": 7.32
-    },
-    {
-     "fecha": "2027-01-04",
-     "central": 7.22,
-     "min": 6.98,
+     "central": 7.28,
+     "min": 7.09,
      "max": 7.46
     },
     {
+     "fecha": "2027-01-04",
+     "central": 7.47,
+     "min": 7.25,
+     "max": 7.69
+    },
+    {
      "fecha": "2027-01-05",
-     "central": 7.3,
-     "min": 7.04,
-     "max": 7.56
+     "central": 7.43,
+     "min": 7.19,
+     "max": 7.67
     },
     {
      "fecha": "2027-01-06",
-     "central": 7.49,
-     "min": 7.21,
-     "max": 7.77
+     "central": 7.6,
+     "min": 7.34,
+     "max": 7.86
     },
     {
      "fecha": "2027-01-07",
-     "central": 7.4,
-     "min": 7.1,
-     "max": 7.71
+     "central": 7.73,
+     "min": 7.45,
+     "max": 8.01
     },
     {
      "fecha": "2027-01-08",
-     "central": 7.46,
-     "min": 7.14,
-     "max": 7.79
+     "central": 7.72,
+     "min": 7.42,
+     "max": 8.02
     },
     {
      "fecha": "2027-01-09",
-     "central": 7.48,
-     "min": 7.13,
-     "max": 7.82
+     "central": 7.81,
+     "min": 7.48,
+     "max": 8.13
     },
     {
      "fecha": "2027-01-10",
-     "central": 7.65,
-     "min": 7.28,
-     "max": 8.03
+     "central": 7.66,
+     "min": 7.31,
+     "max": 8.0
     },
     {
      "fecha": "2027-01-11",
-     "central": 7.52,
-     "min": 7.11,
-     "max": 7.92
+     "central": 7.7,
+     "min": 7.32,
+     "max": 8.07
     },
     {
      "fecha": "2027-01-12",
-     "central": 7.45,
-     "min": 7.01,
-     "max": 7.88
+     "central": 7.71,
+     "min": 7.31,
+     "max": 8.12
     },
     {
      "fecha": "2027-01-13",
-     "central": 7.64,
-     "min": 7.18,
-     "max": 8.1
+     "central": 7.56,
+     "min": 7.13,
+     "max": 7.99
     },
     {
      "fecha": "2027-01-14",
-     "central": 7.61,
-     "min": 7.12,
-     "max": 8.1
+     "central": 7.34,
+     "min": 6.88,
+     "max": 7.8
+    },
+    {
+     "fecha": "2027-01-15",
+     "central": 7.4,
+     "min": 6.91,
+     "max": 7.89
     }
    ]
   },
@@ -1493,93 +1493,93 @@
    "puntos": [
     {
      "fecha": "2027-01-01",
-     "central": 6.18,
-     "min": 6.12,
-     "max": 6.23
+     "central": 6.23,
+     "min": 6.18,
+     "max": 6.29
     },
     {
      "fecha": "2027-01-02",
-     "central": 6.24,
-     "min": 6.18,
-     "max": 6.31
+     "central": 6.38,
+     "min": 6.31,
+     "max": 6.45
     },
     {
      "fecha": "2027-01-03",
-     "central": 6.3,
-     "min": 6.22,
-     "max": 6.38
+     "central": 6.53,
+     "min": 6.45,
+     "max": 6.61
     },
     {
      "fecha": "2027-01-04",
-     "central": 6.32,
-     "min": 6.23,
-     "max": 6.42
+     "central": 6.65,
+     "min": 6.56,
+     "max": 6.74
     },
     {
      "fecha": "2027-01-05",
-     "central": 6.4,
-     "min": 6.28,
-     "max": 6.52
+     "central": 6.79,
+     "min": 6.67,
+     "max": 6.91
     },
     {
      "fecha": "2027-01-06",
-     "central": 6.52,
-     "min": 6.37,
-     "max": 6.66
+     "central": 6.96,
+     "min": 6.81,
+     "max": 7.1
     },
     {
      "fecha": "2027-01-07",
-     "central": 6.45,
-     "min": 6.29,
-     "max": 6.62
+     "central": 6.96,
+     "min": 6.8,
+     "max": 7.13
     },
     {
      "fecha": "2027-01-08",
-     "central": 6.46,
-     "min": 6.27,
-     "max": 6.65
+     "central": 6.96,
+     "min": 6.77,
+     "max": 7.15
     },
     {
      "fecha": "2027-01-09",
-     "central": 6.53,
-     "min": 6.32,
-     "max": 6.75
+     "central": 7.0,
+     "min": 6.78,
+     "max": 7.21
     },
     {
      "fecha": "2027-01-10",
-     "central": 6.52,
-     "min": 6.28,
-     "max": 6.76
+     "central": 7.03,
+     "min": 6.79,
+     "max": 7.27
     },
     {
      "fecha": "2027-01-11",
-     "central": 6.56,
-     "min": 6.29,
-     "max": 6.83
+     "central": 6.91,
+     "min": 6.64,
+     "max": 7.18
     },
     {
      "fecha": "2027-01-12",
-     "central": 6.6,
-     "min": 6.3,
-     "max": 6.89
+     "central": 7.0,
+     "min": 6.7,
+     "max": 7.29
     },
     {
      "fecha": "2027-01-13",
-     "central": 6.58,
-     "min": 6.26,
-     "max": 6.9
+     "central": 7.0,
+     "min": 6.68,
+     "max": 7.32
     },
     {
      "fecha": "2027-01-14",
-     "central": 6.59,
-     "min": 6.24,
-     "max": 6.94
+     "central": 7.01,
+     "min": 6.66,
+     "max": 7.36
     },
     {
      "fecha": "2027-01-15",
-     "central": 6.59,
-     "min": 6.21,
-     "max": 6.96
+     "central": 7.03,
+     "min": 6.65,
+     "max": 7.4
     }
    ]
   },
@@ -1599,100 +1599,100 @@
    "puntos": [
     {
      "fecha": "2027-01-01",
-     "central": 6.06,
-     "min": 6.02,
-     "max": 6.11
+     "central": 6.16,
+     "min": 6.11,
+     "max": 6.2
     },
     {
      "fecha": "2027-01-02",
-     "central": 6.15,
-     "min": 6.09,
-     "max": 6.21
+     "central": 6.29,
+     "min": 6.23,
+     "max": 6.35
     },
     {
      "fecha": "2027-01-03",
-     "central": 6.29,
-     "min": 6.21,
-     "max": 6.37
+     "central": 6.46,
+     "min": 6.38,
+     "max": 6.53
     },
     {
      "fecha": "2027-01-04",
-     "central": 6.4,
-     "min": 6.31,
-     "max": 6.49
+     "central": 6.56,
+     "min": 6.47,
+     "max": 6.66
     },
     {
      "fecha": "2027-01-05",
-     "central": 6.51,
-     "min": 6.38,
-     "max": 6.63
+     "central": 6.66,
+     "min": 6.54,
+     "max": 6.78
     },
     {
      "fecha": "2027-01-06",
-     "central": 6.65,
-     "min": 6.5,
-     "max": 6.8
+     "central": 6.76,
+     "min": 6.61,
+     "max": 6.91
     },
     {
      "fecha": "2027-01-07",
-     "central": 6.77,
-     "min": 6.59,
-     "max": 6.95
+     "central": 6.74,
+     "min": 6.56,
+     "max": 6.91
     },
     {
      "fecha": "2027-01-08",
-     "central": 6.76,
-     "min": 6.55,
-     "max": 6.96
+     "central": 6.84,
+     "min": 6.64,
+     "max": 7.05
     },
     {
      "fecha": "2027-01-09",
-     "central": 6.8,
-     "min": 6.57,
-     "max": 7.03
+     "central": 6.89,
+     "min": 6.66,
+     "max": 7.12
     },
     {
      "fecha": "2027-01-10",
-     "central": 6.86,
-     "min": 6.61,
-     "max": 7.11
+     "central": 6.91,
+     "min": 6.65,
+     "max": 7.16
     },
     {
      "fecha": "2027-01-11",
-     "central": 6.73,
-     "min": 6.45,
-     "max": 7.01
+     "central": 6.85,
+     "min": 6.57,
+     "max": 7.13
     },
     {
      "fecha": "2027-01-12",
-     "central": 6.78,
-     "min": 6.47,
-     "max": 7.09
+     "central": 6.84,
+     "min": 6.53,
+     "max": 7.15
     },
     {
      "fecha": "2027-01-13",
-     "central": 6.77,
-     "min": 6.43,
-     "max": 7.1
+     "central": 6.83,
+     "min": 6.49,
+     "max": 7.17
     },
     {
      "fecha": "2027-01-14",
-     "central": 6.68,
-     "min": 6.31,
-     "max": 7.04
+     "central": 6.82,
+     "min": 6.45,
+     "max": 7.18
     },
     {
      "fecha": "2027-01-15",
-     "central": 6.63,
-     "min": 6.24,
-     "max": 7.02
+     "central": 6.73,
+     "min": 6.33,
+     "max": 7.12
     }
    ]
   },
   "31": {
    "nombre": "Diamante",
-   "dato": "2026-12-30",
-   "altura": 5.85,
+   "dato": "2026-12-31",
+   "altura": 5.94,
    "sube": true,
    "mira": [
     "Paraná",
@@ -1704,101 +1704,101 @@
    ],
    "puntos": [
     {
-     "fecha": "2026-12-31",
-     "central": 5.92,
-     "min": 5.88,
-     "max": 5.96
-    },
-    {
      "fecha": "2027-01-01",
-     "central": 6.0,
-     "min": 5.94,
-     "max": 6.06
+     "central": 6.05,
+     "min": 6.01,
+     "max": 6.09
     },
     {
      "fecha": "2027-01-02",
-     "central": 6.07,
-     "min": 5.99,
-     "max": 6.15
+     "central": 6.15,
+     "min": 6.09,
+     "max": 6.21
     },
     {
      "fecha": "2027-01-03",
-     "central": 6.18,
-     "min": 6.08,
-     "max": 6.28
+     "central": 6.25,
+     "min": 6.17,
+     "max": 6.33
     },
     {
      "fecha": "2027-01-04",
-     "central": 6.26,
-     "min": 6.13,
-     "max": 6.39
+     "central": 6.38,
+     "min": 6.28,
+     "max": 6.48
     },
     {
      "fecha": "2027-01-05",
-     "central": 6.34,
-     "min": 6.19,
-     "max": 6.5
+     "central": 6.43,
+     "min": 6.3,
+     "max": 6.56
     },
     {
      "fecha": "2027-01-06",
-     "central": 6.4,
-     "min": 6.22,
-     "max": 6.58
+     "central": 6.54,
+     "min": 6.39,
+     "max": 6.7
     },
     {
      "fecha": "2027-01-07",
-     "central": 6.46,
-     "min": 6.25,
-     "max": 6.67
+     "central": 6.59,
+     "min": 6.41,
+     "max": 6.78
     },
     {
      "fecha": "2027-01-08",
-     "central": 6.46,
-     "min": 6.22,
-     "max": 6.69
+     "central": 6.64,
+     "min": 6.43,
+     "max": 6.85
     },
     {
      "fecha": "2027-01-09",
-     "central": 6.49,
-     "min": 6.22,
-     "max": 6.75
+     "central": 6.61,
+     "min": 6.38,
+     "max": 6.85
     },
     {
      "fecha": "2027-01-10",
-     "central": 6.56,
-     "min": 6.27,
-     "max": 6.85
+     "central": 6.68,
+     "min": 6.41,
+     "max": 6.94
     },
     {
      "fecha": "2027-01-11",
-     "central": 6.52,
-     "min": 6.2,
-     "max": 6.84
+     "central": 6.7,
+     "min": 6.41,
+     "max": 6.99
     },
     {
      "fecha": "2027-01-12",
-     "central": 6.5,
-     "min": 6.16,
-     "max": 6.85
+     "central": 6.65,
+     "min": 6.33,
+     "max": 6.97
     },
     {
      "fecha": "2027-01-13",
-     "central": 6.58,
-     "min": 6.21,
-     "max": 6.95
+     "central": 6.67,
+     "min": 6.33,
+     "max": 7.02
     },
     {
      "fecha": "2027-01-14",
-     "central": 6.52,
-     "min": 6.12,
-     "max": 6.92
+     "central": 6.65,
+     "min": 6.28,
+     "max": 7.03
+    },
+    {
+     "fecha": "2027-01-15",
+     "central": 6.64,
+     "min": 6.24,
+     "max": 7.04
     }
    ]
   },
   "32": {
    "nombre": "Victoria",
-   "dato": "2026-12-30",
-   "altura": 5.4,
+   "dato": "2026-12-31",
+   "altura": 5.6,
    "sube": true,
    "mira": [
     "Diamante",
@@ -1810,101 +1810,101 @@
    ],
    "puntos": [
     {
-     "fecha": "2026-12-31",
-     "central": 5.43,
-     "min": 5.29,
-     "max": 5.56
-    },
-    {
      "fecha": "2027-01-01",
-     "central": 5.5,
-     "min": 5.35,
-     "max": 5.65
+     "central": 5.65,
+     "min": 5.51,
+     "max": 5.78
     },
     {
      "fecha": "2027-01-02",
-     "central": 5.59,
-     "min": 5.42,
-     "max": 5.75
+     "central": 5.73,
+     "min": 5.58,
+     "max": 5.88
     },
     {
      "fecha": "2027-01-03",
-     "central": 5.71,
-     "min": 5.53,
-     "max": 5.9
+     "central": 5.84,
+     "min": 5.68,
+     "max": 6.01
     },
     {
      "fecha": "2027-01-04",
-     "central": 5.83,
-     "min": 5.65,
-     "max": 6.02
+     "central": 5.98,
+     "min": 5.8,
+     "max": 6.17
     },
     {
      "fecha": "2027-01-05",
-     "central": 5.92,
-     "min": 5.73,
-     "max": 6.1
+     "central": 6.11,
+     "min": 5.92,
+     "max": 6.29
     },
     {
      "fecha": "2027-01-06",
-     "central": 6.08,
-     "min": 5.89,
-     "max": 6.27
+     "central": 6.19,
+     "min": 6.0,
+     "max": 6.38
     },
     {
      "fecha": "2027-01-07",
-     "central": 6.14,
-     "min": 5.94,
-     "max": 6.35
+     "central": 6.42,
+     "min": 6.23,
+     "max": 6.61
     },
     {
      "fecha": "2027-01-08",
-     "central": 6.25,
-     "min": 6.03,
-     "max": 6.47
+     "central": 6.61,
+     "min": 6.41,
+     "max": 6.82
     },
     {
      "fecha": "2027-01-09",
-     "central": 6.32,
-     "min": 6.09,
-     "max": 6.55
+     "central": 6.66,
+     "min": 6.44,
+     "max": 6.88
     },
     {
      "fecha": "2027-01-10",
-     "central": 6.49,
-     "min": 6.24,
-     "max": 6.74
+     "central": 6.75,
+     "min": 6.51,
+     "max": 6.98
     },
     {
      "fecha": "2027-01-11",
-     "central": 6.44,
-     "min": 6.18,
-     "max": 6.71
+     "central": 6.83,
+     "min": 6.58,
+     "max": 7.08
     },
     {
      "fecha": "2027-01-12",
-     "central": 6.76,
-     "min": 6.48,
-     "max": 7.03
+     "central": 7.05,
+     "min": 6.79,
+     "max": 7.31
     },
     {
      "fecha": "2027-01-13",
-     "central": 6.77,
-     "min": 6.48,
-     "max": 7.07
+     "central": 7.03,
+     "min": 6.76,
+     "max": 7.31
     },
     {
      "fecha": "2027-01-14",
-     "central": 6.87,
-     "min": 6.56,
-     "max": 7.17
+     "central": 7.26,
+     "min": 6.97,
+     "max": 7.55
+    },
+    {
+     "fecha": "2027-01-15",
+     "central": 7.2,
+     "min": 6.9,
+     "max": 7.51
     }
    ]
   },
   "34": {
    "nombre": "Rosario",
    "dato": "2026-12-31",
-   "altura": 5.11,
+   "altura": 5.13,
    "sube": true,
    "mira": [
     "San Lorenzo / Pto. Gral. San Martín",
@@ -1917,100 +1917,100 @@
    "puntos": [
     {
      "fecha": "2027-01-01",
-     "central": 5.15,
-     "min": 5.08,
-     "max": 5.21
+     "central": 5.17,
+     "min": 5.11,
+     "max": 5.24
     },
     {
      "fecha": "2027-01-02",
-     "central": 5.16,
-     "min": 5.07,
-     "max": 5.25
+     "central": 5.22,
+     "min": 5.13,
+     "max": 5.31
     },
     {
      "fecha": "2027-01-03",
-     "central": 5.2,
-     "min": 5.09,
-     "max": 5.31
+     "central": 5.27,
+     "min": 5.16,
+     "max": 5.38
     },
     {
      "fecha": "2027-01-04",
-     "central": 5.18,
-     "min": 5.05,
-     "max": 5.31
-    },
-    {
-     "fecha": "2027-01-05",
-     "central": 5.21,
-     "min": 5.06,
-     "max": 5.37
-    },
-    {
-     "fecha": "2027-01-06",
-     "central": 5.19,
-     "min": 5.01,
-     "max": 5.36
-    },
-    {
-     "fecha": "2027-01-07",
-     "central": 5.21,
-     "min": 5.01,
-     "max": 5.41
-    },
-    {
-     "fecha": "2027-01-08",
-     "central": 5.17,
-     "min": 4.95,
-     "max": 5.39
-    },
-    {
-     "fecha": "2027-01-09",
-     "central": 5.17,
-     "min": 4.92,
-     "max": 5.41
-    },
-    {
-     "fecha": "2027-01-10",
-     "central": 5.2,
-     "min": 4.94,
-     "max": 5.47
-    },
-    {
-     "fecha": "2027-01-11",
-     "central": 5.19,
-     "min": 4.9,
-     "max": 5.48
-    },
-    {
-     "fecha": "2027-01-12",
-     "central": 5.15,
-     "min": 4.84,
+     "central": 5.33,
+     "min": 5.2,
      "max": 5.46
     },
     {
+     "fecha": "2027-01-05",
+     "central": 5.4,
+     "min": 5.25,
+     "max": 5.55
+    },
+    {
+     "fecha": "2027-01-06",
+     "central": 5.44,
+     "min": 5.27,
+     "max": 5.62
+    },
+    {
+     "fecha": "2027-01-07",
+     "central": 5.49,
+     "min": 5.29,
+     "max": 5.69
+    },
+    {
+     "fecha": "2027-01-08",
+     "central": 5.57,
+     "min": 5.35,
+     "max": 5.79
+    },
+    {
+     "fecha": "2027-01-09",
+     "central": 5.62,
+     "min": 5.37,
+     "max": 5.86
+    },
+    {
+     "fecha": "2027-01-10",
+     "central": 5.67,
+     "min": 5.41,
+     "max": 5.94
+    },
+    {
+     "fecha": "2027-01-11",
+     "central": 5.73,
+     "min": 5.44,
+     "max": 6.02
+    },
+    {
+     "fecha": "2027-01-12",
+     "central": 5.77,
+     "min": 5.45,
+     "max": 6.08
+    },
+    {
      "fecha": "2027-01-13",
-     "central": 5.23,
-     "min": 4.89,
-     "max": 5.56
+     "central": 5.83,
+     "min": 5.49,
+     "max": 6.17
     },
     {
      "fecha": "2027-01-14",
-     "central": 5.22,
-     "min": 4.86,
-     "max": 5.58
+     "central": 5.85,
+     "min": 5.49,
+     "max": 6.21
     },
     {
      "fecha": "2027-01-15",
-     "central": 5.25,
-     "min": 4.87,
-     "max": 5.63
+     "central": 5.86,
+     "min": 5.48,
+     "max": 6.24
     }
    ]
   },
   "35": {
    "nombre": "Villa Constitución",
-   "dato": "2026-12-30",
-   "altura": 4.34,
+   "dato": "2026-12-31",
+   "altura": 4.35,
    "sube": true,
    "mira": [
     "Rosario",
@@ -2022,101 +2022,101 @@
    ],
    "puntos": [
     {
-     "fecha": "2026-12-31",
-     "central": 4.37,
-     "min": 4.26,
-     "max": 4.49
-    },
-    {
      "fecha": "2027-01-01",
      "central": 4.41,
-     "min": 4.27,
-     "max": 4.55
+     "min": 4.3,
+     "max": 4.53
     },
     {
      "fecha": "2027-01-02",
-     "central": 4.48,
-     "min": 4.31,
-     "max": 4.64
+     "central": 4.46,
+     "min": 4.32,
+     "max": 4.6
     },
     {
      "fecha": "2027-01-03",
-     "central": 4.55,
-     "min": 4.37,
-     "max": 4.74
+     "central": 4.51,
+     "min": 4.34,
+     "max": 4.67
     },
     {
      "fecha": "2027-01-04",
-     "central": 4.63,
-     "min": 4.43,
+     "central": 4.64,
+     "min": 4.45,
      "max": 4.83
     },
     {
      "fecha": "2027-01-05",
-     "central": 4.68,
-     "min": 4.47,
+     "central": 4.69,
+     "min": 4.49,
      "max": 4.9
     },
     {
      "fecha": "2027-01-06",
-     "central": 4.74,
-     "min": 4.5,
-     "max": 4.97
+     "central": 4.76,
+     "min": 4.54,
+     "max": 4.98
     },
     {
      "fecha": "2027-01-07",
-     "central": 4.82,
-     "min": 4.57,
+     "central": 4.84,
+     "min": 4.6,
      "max": 5.07
     },
     {
      "fecha": "2027-01-08",
-     "central": 4.93,
-     "min": 4.67,
-     "max": 5.2
+     "central": 4.94,
+     "min": 4.69,
+     "max": 5.19
     },
     {
      "fecha": "2027-01-09",
-     "central": 4.94,
-     "min": 4.66,
-     "max": 5.21
+     "central": 5.0,
+     "min": 4.73,
+     "max": 5.26
     },
     {
      "fecha": "2027-01-10",
-     "central": 5.07,
-     "min": 4.77,
-     "max": 5.37
+     "central": 5.0,
+     "min": 4.73,
+     "max": 5.28
     },
     {
      "fecha": "2027-01-11",
-     "central": 5.08,
-     "min": 4.76,
-     "max": 5.39
+     "central": 5.13,
+     "min": 4.83,
+     "max": 5.43
     },
     {
      "fecha": "2027-01-12",
      "central": 5.16,
-     "min": 4.83,
-     "max": 5.49
+     "min": 4.84,
+     "max": 5.47
     },
     {
      "fecha": "2027-01-13",
      "central": 5.18,
-     "min": 4.83,
-     "max": 5.53
+     "min": 4.85,
+     "max": 5.52
     },
     {
      "fecha": "2027-01-14",
-     "central": 5.26,
-     "min": 4.89,
-     "max": 5.63
+     "central": 5.29,
+     "min": 4.94,
+     "max": 5.65
+    },
+    {
+     "fecha": "2027-01-15",
+     "central": 5.29,
+     "min": 4.92,
+     "max": 5.66
     }
    ]
   },
   "36": {
    "nombre": "San Nicolás",
-   "dato": "2026-12-30",
-   "altura": 4.03,
+   "dato": "2026-12-31",
+   "altura": 4.01,
    "sube": true,
    "mira": [
     "Villa Constitución",
@@ -2128,101 +2128,101 @@
    ],
    "puntos": [
     {
-     "fecha": "2026-12-31",
+     "fecha": "2027-01-01",
      "central": 4.04,
      "min": 3.92,
      "max": 4.15
     },
     {
-     "fecha": "2027-01-01",
-     "central": 4.08,
-     "min": 3.94,
-     "max": 4.22
-    },
-    {
      "fecha": "2027-01-02",
-     "central": 4.14,
-     "min": 3.98,
-     "max": 4.3
+     "central": 4.07,
+     "min": 3.93,
+     "max": 4.21
     },
     {
      "fecha": "2027-01-03",
-     "central": 4.21,
-     "min": 4.03,
-     "max": 4.39
+     "central": 4.11,
+     "min": 3.96,
+     "max": 4.27
     },
     {
      "fecha": "2027-01-04",
-     "central": 4.27,
-     "min": 4.07,
-     "max": 4.46
+     "central": 4.18,
+     "min": 4.0,
+     "max": 4.36
     },
     {
      "fecha": "2027-01-05",
-     "central": 4.25,
-     "min": 4.04,
-     "max": 4.46
+     "central": 4.19,
+     "min": 3.99,
+     "max": 4.38
     },
     {
      "fecha": "2027-01-06",
      "central": 4.3,
-     "min": 4.08,
-     "max": 4.53
+     "min": 4.09,
+     "max": 4.5
     },
     {
      "fecha": "2027-01-07",
-     "central": 4.32,
-     "min": 4.08,
-     "max": 4.56
+     "central": 4.33,
+     "min": 4.1,
+     "max": 4.55
     },
     {
      "fecha": "2027-01-08",
-     "central": 4.3,
-     "min": 4.05,
-     "max": 4.56
+     "central": 4.43,
+     "min": 4.19,
+     "max": 4.67
     },
     {
      "fecha": "2027-01-09",
-     "central": 4.46,
-     "min": 4.19,
-     "max": 4.73
+     "central": 4.49,
+     "min": 4.23,
+     "max": 4.75
     },
     {
      "fecha": "2027-01-10",
-     "central": 4.43,
-     "min": 4.14,
-     "max": 4.72
+     "central": 4.51,
+     "min": 4.24,
+     "max": 4.78
     },
     {
      "fecha": "2027-01-11",
-     "central": 4.5,
-     "min": 4.19,
-     "max": 4.8
+     "central": 4.55,
+     "min": 4.26,
+     "max": 4.84
     },
     {
      "fecha": "2027-01-12",
-     "central": 4.54,
-     "min": 4.22,
-     "max": 4.86
+     "central": 4.64,
+     "min": 4.33,
+     "max": 4.94
     },
     {
      "fecha": "2027-01-13",
-     "central": 4.55,
-     "min": 4.21,
-     "max": 4.88
+     "central": 4.7,
+     "min": 4.38,
+     "max": 5.02
     },
     {
      "fecha": "2027-01-14",
-     "central": 4.61,
-     "min": 4.26,
-     "max": 4.96
+     "central": 4.72,
+     "min": 4.38,
+     "max": 5.05
+    },
+    {
+     "fecha": "2027-01-15",
+     "central": 4.85,
+     "min": 4.49,
+     "max": 5.2
     }
    ]
   },
   "37": {
    "nombre": "Ramallo",
-   "dato": "2026-12-30",
-   "altura": 3.71,
+   "dato": "2026-12-31",
+   "altura": 3.7,
    "sube": true,
    "mira": [
     "San Nicolás",
@@ -2234,101 +2234,101 @@
    ],
    "puntos": [
     {
-     "fecha": "2026-12-31",
-     "central": 3.75,
-     "min": 3.61,
-     "max": 3.9
-    },
-    {
      "fecha": "2027-01-01",
-     "central": 3.8,
-     "min": 3.64,
-     "max": 3.97
+     "central": 3.76,
+     "min": 3.62,
+     "max": 3.91
     },
     {
      "fecha": "2027-01-02",
-     "central": 3.83,
+     "central": 3.81,
      "min": 3.64,
-     "max": 4.02
+     "max": 3.98
     },
     {
      "fecha": "2027-01-03",
-     "central": 3.9,
+     "central": 3.87,
      "min": 3.69,
-     "max": 4.11
+     "max": 4.06
     },
     {
      "fecha": "2027-01-04",
      "central": 3.94,
-     "min": 3.71,
-     "max": 4.16
+     "min": 3.73,
+     "max": 4.15
     },
     {
      "fecha": "2027-01-05",
-     "central": 3.98,
-     "min": 3.74,
-     "max": 4.21
+     "central": 3.95,
+     "min": 3.73,
+     "max": 4.17
     },
     {
      "fecha": "2027-01-06",
-     "central": 4.09,
-     "min": 3.85,
-     "max": 4.34
+     "central": 4.03,
+     "min": 3.79,
+     "max": 4.26
     },
     {
      "fecha": "2027-01-07",
-     "central": 4.14,
-     "min": 3.88,
+     "central": 4.16,
+     "min": 3.91,
      "max": 4.4
     },
     {
      "fecha": "2027-01-08",
-     "central": 4.19,
-     "min": 3.91,
+     "central": 4.21,
+     "min": 3.95,
      "max": 4.47
     },
     {
      "fecha": "2027-01-09",
      "central": 4.29,
-     "min": 3.99,
-     "max": 4.59
+     "min": 4.01,
+     "max": 4.57
     },
     {
      "fecha": "2027-01-10",
-     "central": 4.32,
-     "min": 4.01,
-     "max": 4.62
+     "central": 4.27,
+     "min": 3.98,
+     "max": 4.57
     },
     {
      "fecha": "2027-01-11",
-     "central": 4.37,
-     "min": 4.05,
-     "max": 4.69
+     "central": 4.39,
+     "min": 4.09,
+     "max": 4.7
     },
     {
      "fecha": "2027-01-12",
-     "central": 4.39,
-     "min": 4.06,
-     "max": 4.71
+     "central": 4.47,
+     "min": 4.15,
+     "max": 4.79
     },
     {
      "fecha": "2027-01-13",
-     "central": 4.59,
-     "min": 4.25,
-     "max": 4.93
+     "central": 4.55,
+     "min": 4.22,
+     "max": 4.88
     },
     {
      "fecha": "2027-01-14",
-     "central": 4.61,
-     "min": 4.26,
-     "max": 4.97
+     "central": 4.65,
+     "min": 4.31,
+     "max": 4.99
+    },
+    {
+     "fecha": "2027-01-15",
+     "central": 4.69,
+     "min": 4.34,
+     "max": 5.04
     }
    ]
   },
   "38": {
    "nombre": "San Pedro",
-   "dato": "2026-12-30",
-   "altura": 3.16,
+   "dato": "2026-12-31",
+   "altura": 3.25,
    "sube": true,
    "mira": [
     "Ramallo",
@@ -2340,101 +2340,101 @@
    ],
    "puntos": [
     {
-     "fecha": "2026-12-31",
-     "central": 3.17,
-     "min": 2.96,
-     "max": 3.39
-    },
-    {
      "fecha": "2027-01-01",
-     "central": 3.22,
-     "min": 2.99,
-     "max": 3.45
+     "central": 3.25,
+     "min": 3.04,
+     "max": 3.47
     },
     {
      "fecha": "2027-01-02",
-     "central": 3.27,
-     "min": 3.03,
+     "central": 3.29,
+     "min": 3.06,
      "max": 3.52
     },
     {
      "fecha": "2027-01-03",
-     "central": 3.33,
-     "min": 3.07,
+     "central": 3.34,
+     "min": 3.1,
      "max": 3.59
     },
     {
      "fecha": "2027-01-04",
-     "central": 3.34,
-     "min": 3.08,
-     "max": 3.61
+     "central": 3.36,
+     "min": 3.1,
+     "max": 3.62
     },
     {
      "fecha": "2027-01-05",
-     "central": 3.37,
-     "min": 3.09,
-     "max": 3.64
+     "central": 3.42,
+     "min": 3.16,
+     "max": 3.69
     },
     {
      "fecha": "2027-01-06",
-     "central": 3.43,
-     "min": 3.15,
-     "max": 3.7
+     "central": 3.51,
+     "min": 3.24,
+     "max": 3.78
     },
     {
      "fecha": "2027-01-07",
-     "central": 3.51,
-     "min": 3.22,
-     "max": 3.79
+     "central": 3.62,
+     "min": 3.34,
+     "max": 3.89
     },
     {
      "fecha": "2027-01-08",
-     "central": 3.55,
-     "min": 3.26,
-     "max": 3.85
+     "central": 3.71,
+     "min": 3.42,
+     "max": 3.99
     },
     {
      "fecha": "2027-01-09",
-     "central": 3.63,
-     "min": 3.33,
-     "max": 3.93
+     "central": 3.76,
+     "min": 3.46,
+     "max": 4.05
     },
     {
      "fecha": "2027-01-10",
-     "central": 3.7,
-     "min": 3.4,
-     "max": 4.01
+     "central": 3.9,
+     "min": 3.6,
+     "max": 4.2
     },
     {
      "fecha": "2027-01-11",
-     "central": 3.76,
-     "min": 3.44,
-     "max": 4.07
+     "central": 3.87,
+     "min": 3.57,
+     "max": 4.18
     },
     {
      "fecha": "2027-01-12",
-     "central": 3.9,
-     "min": 3.58,
-     "max": 4.22
+     "central": 3.95,
+     "min": 3.64,
+     "max": 4.27
     },
     {
      "fecha": "2027-01-13",
-     "central": 3.92,
-     "min": 3.59,
-     "max": 4.24
+     "central": 4.08,
+     "min": 3.76,
+     "max": 4.4
     },
     {
      "fecha": "2027-01-14",
-     "central": 4.01,
-     "min": 3.67,
-     "max": 4.34
+     "central": 4.03,
+     "min": 3.7,
+     "max": 4.36
+    },
+    {
+     "fecha": "2027-01-15",
+     "central": 4.12,
+     "min": 3.78,
+     "max": 4.45
     }
    ]
   },
   "39": {
    "nombre": "Baradero",
-   "dato": "2026-12-30",
-   "altura": 3.0,
+   "dato": "2026-12-31",
+   "altura": 2.96,
    "sube": true,
    "mira": [
     "San Pedro",
@@ -2446,94 +2446,94 @@
    ],
    "puntos": [
     {
-     "fecha": "2026-12-31",
-     "central": 3.02,
-     "min": 2.77,
-     "max": 3.26
-    },
-    {
      "fecha": "2027-01-01",
-     "central": 3.05,
-     "min": 2.78,
-     "max": 3.31
+     "central": 2.99,
+     "min": 2.75,
+     "max": 3.24
     },
     {
      "fecha": "2027-01-02",
-     "central": 3.04,
-     "min": 2.76,
-     "max": 3.32
+     "central": 2.99,
+     "min": 2.73,
+     "max": 3.25
     },
     {
      "fecha": "2027-01-03",
-     "central": 3.16,
-     "min": 2.86,
-     "max": 3.46
+     "central": 3.06,
+     "min": 2.78,
+     "max": 3.34
     },
     {
      "fecha": "2027-01-04",
-     "central": 3.15,
-     "min": 2.84,
-     "max": 3.46
+     "central": 3.13,
+     "min": 2.83,
+     "max": 3.44
     },
     {
      "fecha": "2027-01-05",
-     "central": 3.16,
-     "min": 2.85,
-     "max": 3.47
+     "central": 3.14,
+     "min": 2.83,
+     "max": 3.45
     },
     {
      "fecha": "2027-01-06",
-     "central": 3.32,
-     "min": 3.0,
-     "max": 3.64
+     "central": 3.19,
+     "min": 2.87,
+     "max": 3.5
     },
     {
      "fecha": "2027-01-07",
-     "central": 3.3,
-     "min": 2.97,
+     "central": 3.31,
+     "min": 2.99,
      "max": 3.63
     },
     {
      "fecha": "2027-01-08",
-     "central": 3.42,
-     "min": 3.08,
-     "max": 3.76
+     "central": 3.36,
+     "min": 3.03,
+     "max": 3.69
     },
     {
      "fecha": "2027-01-09",
-     "central": 3.46,
-     "min": 3.11,
-     "max": 3.81
+     "central": 3.43,
+     "min": 3.09,
+     "max": 3.77
     },
     {
      "fecha": "2027-01-10",
-     "central": 3.51,
-     "min": 3.16,
-     "max": 3.87
+     "central": 3.43,
+     "min": 3.08,
+     "max": 3.78
     },
     {
      "fecha": "2027-01-11",
-     "central": 3.55,
+     "central": 3.53,
      "min": 3.18,
-     "max": 3.91
+     "max": 3.89
     },
     {
      "fecha": "2027-01-12",
      "central": 3.52,
      "min": 3.16,
-     "max": 3.89
+     "max": 3.88
     },
     {
      "fecha": "2027-01-13",
-     "central": 3.63,
-     "min": 3.26,
-     "max": 4.0
+     "central": 3.5,
+     "min": 3.14,
+     "max": 3.87
     },
     {
      "fecha": "2027-01-14",
-     "central": 3.47,
-     "min": 3.09,
-     "max": 3.85
+     "central": 3.58,
+     "min": 3.21,
+     "max": 3.95
+    },
+    {
+     "fecha": "2027-01-15",
+     "central": 3.78,
+     "min": 3.4,
+     "max": 4.16
     }
    ]
   }
