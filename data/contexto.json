@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-30T19:52:52-03:00",
-  "resumen": "Miércoles 30 de diciembre a la noche: el Paraná sigue subiendo y el INA (tabla del 29/12, se actualiza el 31/12) lo ve llegando a 6,43 m en Santa Fe el 5/1 y a 6,79 m el 12/1; Rosario superaría su evacuación (5,30 m) hacia el 5/1. Itaipú reduce el vertido tras el pico de unos 24.000 m³/s del 24/12 y Yacyretá, según su parte de hoy, descarga unos 19.500 m³/s entre los dos brazos con el caudal afluente en baja (32.800 hoy, 29.500 mañana), pero ese alivio tarda días en llegar aguas abajo. Corrientes, Barranqueras, Goya, Reconquista, La Paz, Paraná y Santa Fe siguen sobre su nivel de evacuación; Rosario (5,11 m) está en alerta. En Santa Fe el puerto marcó 5,99 m a las 15 (29 cm sobre la evacuación), hay 420 personas asistidas, las compuertas de la defensa siguen cerradas y el 28/12 hubo que reparar de urgencia una filtración en el terraplén de Colastiné Norte.",
+  "actualizado": "2026-12-31T07:58:00-03:00",
+  "resumen": "Jueves 31 de diciembre por la mañana: el Paraná sigue alto y casi estable en el tramo santafesino. El INA actualiza hoy su tabla de pronóstico; la vigente (29/12) ve el puerto de Santa Fe en 6,43 m el 5/1 y en 6,79 m el 12/1, y Rosario por encima de su evacuación (5,30 m) hacia el 5/1. Itaipú va cerrando compuertas del vertedero y Yacyretá descarga unos 19.500 m³/s con el caudal afluente en baja, pero ese alivio tarda días en llegar aguas abajo. Corrientes, Barranqueras, Goya, Reconquista, La Paz, Paraná y Santa Fe siguen sobre su nivel de evacuación; Rosario (5,11 m) está en alerta. En Santa Fe el puerto marcó 5,99 m ayer a las 15, hay 420 personas asistidas y las compuertas de la defensa siguen cerradas.",
   "represas": [
     {
       "nombre": "Itaipú",
@@ -43,7 +43,7 @@
           "max": 7.9
         }
       ],
-      "nota": "Tabla oficial del INA emitida el 29/12 (tendencias en valores medios diarios al 05/01 y al 12/01); central con rango mínimo-máximo. Corrientes: alerta 6,50 m, evacuación 7,00 m; última lectura (30/12 a la mañana) 8,36 m. El INA actualizará los pronósticos el 31/12."
+      "nota": "Tabla oficial del INA emitida el 29/12 (tendencias en valores medios diarios al 05/01 y al 12/01); central con rango mínimo-máximo. Corrientes: alerta 6,50 m, evacuación 7,00 m; última lectura (30/12 a la mañana) 8,36 m. Pendiente la actualización del INA del 31/12."
     },
     "20": {
       "emitido": "2026-12-29",
@@ -62,7 +62,7 @@
           "max": 7.9
         }
       ],
-      "nota": "Tabla oficial del INA emitida el 29/12 (tendencias en valores medios diarios al 05/01 y al 12/01); central con rango mínimo-máximo. Barranqueras: alerta 6,00 m, evacuación 6,50 m; última lectura (30/12 a la mañana) 8,10 m. El INA actualizará los pronósticos el 31/12."
+      "nota": "Tabla oficial del INA emitida el 29/12 (tendencias en valores medios diarios al 05/01 y al 12/01); central con rango mínimo-máximo. Barranqueras: alerta 6,00 m, evacuación 6,50 m; última lectura (30/12 a la mañana) 8,10 m. Pendiente la actualización del INA del 31/12."
     },
     "23": {
       "emitido": "2026-12-29",
@@ -81,7 +81,7 @@
           "max": 7.3
         }
       ],
-      "nota": "Tabla oficial del INA emitida el 29/12 (tendencias en valores medios diarios al 05/01 y al 12/01); central con rango mínimo-máximo. Goya: alerta 5,20 m, evacuación 5,70 m; última lectura (30/12 a la mañana) 6,72 m. El INA actualizará los pronósticos el 31/12."
+      "nota": "Tabla oficial del INA emitida el 29/12 (tendencias en valores medios diarios al 05/01 y al 12/01); central con rango mínimo-máximo. Goya: alerta 5,20 m, evacuación 5,70 m; última lectura (30/12 a la mañana) 6,72 m. Pendiente la actualización del INA del 31/12."
     },
     "24": {
       "emitido": "2026-12-29",
@@ -100,7 +100,7 @@
           "max": 7.1
         }
       ],
-      "nota": "Tabla oficial del INA emitida el 29/12 (tendencias en valores medios diarios al 05/01 y al 12/01); central con rango mínimo-máximo. Reconquista: alerta 5,10 m, evacuación 5,30 m; última lectura (30/12 a la mañana) 6,44 m. El INA actualizará los pronósticos el 31/12."
+      "nota": "Tabla oficial del INA emitida el 29/12 (tendencias en valores medios diarios al 05/01 y al 12/01); central con rango mínimo-máximo. Reconquista: alerta 5,10 m, evacuación 5,30 m; última lectura (30/12 a la mañana) 6,44 m. Pendiente la actualización del INA del 31/12."
     },
     "26": {
       "emitido": "2026-12-29",
@@ -119,7 +119,7 @@
           "max": 7.35
         }
       ],
-      "nota": "Tabla oficial del INA emitida el 29/12 (tendencias en valores medios diarios al 05/01 y al 12/01); central con rango mínimo-máximo. La Paz: alerta 5,80 m, evacuación 6,15 m; última lectura (30/12 a la mañana) 6,43 m. El INA actualizará los pronósticos el 31/12."
+      "nota": "Tabla oficial del INA emitida el 29/12 (tendencias en valores medios diarios al 05/01 y al 12/01); central con rango mínimo-máximo. La Paz: alerta 5,80 m, evacuación 6,15 m; última lectura (30/12 a la mañana) 6,43 m. Pendiente la actualización del INA del 31/12."
     },
     "29": {
       "emitido": "2026-12-29",
@@ -138,7 +138,7 @@
           "max": 7.0
         }
       ],
-      "nota": "Tabla oficial del INA emitida el 29/12 (tendencias en valores medios diarios al 05/01 y al 12/01); central con rango mínimo-máximo. Paraná: alerta 4,70 m, evacuación 5,00 m; última lectura (30/12 a la mañana) 5,88 m. El INA actualizará los pronósticos el 31/12."
+      "nota": "Tabla oficial del INA emitida el 29/12 (tendencias en valores medios diarios al 05/01 y al 12/01); central con rango mínimo-máximo. Paraná: alerta 4,70 m, evacuación 5,00 m; última lectura (30/12 a la mañana) 5,88 m. Pendiente la actualización del INA del 31/12."
     },
     "30": {
       "emitido": "2026-12-29",
@@ -157,7 +157,7 @@
           "max": 7.0
         }
       ],
-      "nota": "Tabla oficial del INA emitida el 29/12 (tendencias en valores medios diarios al 05/01 y al 12/01); central con rango mínimo-máximo. Santa Fe: alerta 5,30 m, evacuación 5,70 m; última lectura (30/12 a las 15 h) 5,99 m. El INA actualizará los pronósticos el 31/12."
+      "nota": "Tabla oficial del INA emitida el 29/12 (tendencias en valores medios diarios al 05/01 y al 12/01); central con rango mínimo-máximo. Santa Fe: alerta 5,30 m, evacuación 5,70 m; última lectura (30/12 a las 15 h) 5,99 m. Pendiente la actualización del INA del 31/12."
     },
     "34": {
       "emitido": "2026-12-29",
@@ -176,7 +176,7 @@
           "max": 6.1
         }
       ],
-      "nota": "Tabla oficial del INA emitida el 29/12 (tendencias en valores medios diarios al 05/01 y al 12/01); central con rango mínimo-máximo. Rosario: alerta 5,00 m, evacuación 5,30 m; última lectura (30/12 a la mañana) 5,11 m. El central del 05/01 (5,42 m) queda por encima de la evacuación. El INA actualizará los pronósticos el 31/12."
+      "nota": "Tabla oficial del INA emitida el 29/12 (tendencias en valores medios diarios al 05/01 y al 12/01); central con rango mínimo-máximo. Rosario: alerta 5,00 m, evacuación 5,30 m; última lectura (30/12 a la mañana) 5,11 m. El central del 05/01 (5,42 m) queda por encima de la evacuación. Pendiente la actualización del INA del 31/12."
     }
   },
   "noticias": [
@@ -216,11 +216,11 @@
       "resumen": "El relevamiento nacional cuenta 20.359 desplazados en seis provincias; Santa Fe suma 1.352 en siete localidades. Hay 29 pasos fronterizos cerrados y la Ruta Provincial 9 de Corrientes está cubierta por el agua."
     },
     {
-      "titulo": "Colastiné Norte: una filtración en la defensa obligó a reparar de urgencia de madrugada",
-      "fuente": "Mirador Provincial",
+      "titulo": "Dos ondas de crecida bajan por el Paraná y Rosario podría superar su nivel de evacuación",
+      "fuente": "La Capital",
       "fecha": "2026-12-28",
-      "url": "https://www.miradorprovincial.com/2026/12/28/colastine-norte-filtracion-en-la-defensa-obligo-a-colocar-bolsas-de-arena-de-urgencia-durante-la-madrugada/",
-      "resumen": "Cuadrillas municipales estabilizaron la base del talud del terraplén cerca de calle Mocoví. La Municipalidad la calificó de filtración normal y la atribuyó al paso de animales sobre la defensa."
+      "url": "https://www.lacapital.com.ar/la-ciudad/dos-grandes-ondas-crecida-bajan-el-parana-y-amenazan-superar-el-nivel-evacuacion-rosario-n10299925.html",
+      "resumen": "El río marcaba 5,07 m frente al puerto de Rosario y el INA estima que podría pasar la evacuación entre el 2 y el 7 de enero. La crecida combina las ondas de los ríos Paraguay y Alto Paraná con las lluvias y las descargas de Itaipú y Yacyretá."
     }
   ],
   "fuentes_consultadas": [
@@ -234,7 +234,6 @@
     "https://www.canal26.com/clima/2026/12/30/inundaciones-en-corrientes-el-85-de-paso-de-la-patria-esta-bajo-el-agua-y-la-localidad-podria-quedar-completamente-aislada/",
     "https://www.lt9.com.ar/nuevo-pronostico-del-ina-el-rio-llegaria-679-metros-para-mediados-de-enero/",
     "https://www.perfil.com/sociedad/inundaciones-en-el-litoral-mas-de-20.000-personas-desplazadas-localidades-bajo-agua-y-rios-en-niveles-historicos-adq9s4X63M4m",
-    "https://www.miradorprovincial.com/2026/12/28/colastine-norte-filtracion-en-la-defensa-obligo-a-colocar-bolsas-de-arena-de-urgencia-durante-la-madrugada/",
     "https://www.lacapital.com.ar/la-ciudad/dos-grandes-ondas-crecida-bajan-el-parana-y-amenazan-superar-el-nivel-evacuacion-rosario-n10299925.html"
   ]
 }
