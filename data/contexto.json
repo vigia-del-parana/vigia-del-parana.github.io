@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-31T19:52:00-03:00",
-  "resumen": "Jueves 31 de diciembre: el INA actualizó su tabla y ahora ve el puerto de Santa Fe en 6,63 m el 5/1 y 7,04 m el 12/1, y Rosario en 5,40 m el 5/1, por encima de su evacuación (5,30 m). En Santa Fe el Paraná marcó 6,10 m al mediodía, 18 cm más que ayer según la altura del INA, ya cubre el Paseo de los Pescadores y hay unas 400 personas asistidas con las compuertas de la defensa cerradas. Corrientes (8,38 m), Barranqueras, Goya, Reconquista, La Paz y Paraná siguen sobre su nivel de evacuación y Rosario (5,13 m) está en alerta; Itaipú viene reduciendo su descarga y Yacyretá sigue vertiendo por los dos brazos, pero ese alivio tarda días en llegar aguas abajo.",
+  "actualizado": "2027-01-01T08:05:00-03:00",
+  "resumen": "Viernes 1° de enero: el INA no publicó tabla nueva (la última es del 31/12 y la próxima llega el 5/1), que ve el Paraná en Santa Fe en 6,63 m el 5/1 y 7,04 m el 12/1, y Rosario en 5,40 m el 5/1, por encima de su nivel de evacuación (5,30 m). En el puerto de Santa Fe el río marcó 6,09 m el 31/12, 18 cm más que el día anterior y 79 cm sobre la evacuación; hay más de 400 personas asistidas, 64 a 65 km de defensas dimensionadas para 8 a 8,50 m y vigilancia de bombas y filtraciones. Corrientes, Barranqueras, Goya, Reconquista, La Paz y Paraná siguen sobre su nivel de evacuación y Rosario (5,13 m) sigue en alerta; Itaipú viene cerrando compuertas y Yacyretá sigue vertiendo por los dos brazos, pero ese alivio tarda días en llegar aguas abajo y no hay datos más nuevos de las represas desde el 29 y el 30/12.",
   "represas": [
     {
       "nombre": "Itaipú",
@@ -181,11 +181,32 @@
   },
   "noticias": [
     {
+      "titulo": "Argentina despide el año con ríos desbordados: 23.245 afectados en cinco provincias del Litoral",
+      "fuente": "elDiarioAR",
+      "fecha": "2027-01-01",
+      "url": "https://www.eldiarioar.com/sociedad/medio-ambiente/argentina-recibe-2027-inundaciones-rios-desbordados-calor-extremo-provincias-afectadas_1_13768184.html",
+      "resumen": "El balance de la Agencia Federal de Emergencias suma más de 23.000 personas afectadas en 43 localidades, con Formosa, Corrientes y Chaco a la cabeza. Se espera que la creciente se intensifique en enero entre Paraná y Rosario."
+    },
+    {
       "titulo": "El Paraná llegó a 6,10 metros en el puerto de Santa Fe y supera por 40 cm la evacuación",
       "fuente": "El Litoral",
       "fecha": "2026-12-31",
       "url": "https://www.ellitoral.com/area-metropolitana/rio-parana-altura-rio-parana-santa-fe-nivel-evacuacion-crecida-parana-rio-salado_0_vaLWxPax9v.html",
       "resumen": "Con la lectura del mediodía, el río suma 68 cm desde el 4 de diciembre. Hay 398 personas en tres centros, las compuertas siguen cerradas y funcionan 81 equipos de bombeo en 35 puntos."
+    },
+    {
+      "titulo": "Qué implica un Paraná a más de 6,50 m en Santa Fe: defensas, filtraciones y zonas vulnerables",
+      "fuente": "Aire de Santa Fe",
+      "fecha": "2026-12-31",
+      "url": "https://airedesantafe.com.ar/santa-fe/crecida-del-parana-que-se-espera-los-proximos-dias-y-cuales-son-las-implicancias-un-rio-mas-650-metros-santa-fe-n681943",
+      "resumen": "Un especialista explica que desde esa altura aparecen problemas en zonas bajas dentro de los anillos defensivos. Unos 64 a 65 km de defensas están dimensionados para 8 a 8,50 m, en 17 km hubo que recomponer el talud y las filtraciones se atienden con bolseo."
+    },
+    {
+      "titulo": "Chaco suma casi 3.900 evacuados y autoevacuados con alerta roja en Barranqueras y Puerto Vilelas",
+      "fuente": "Diario Época Corrientes",
+      "fecha": "2026-12-31",
+      "url": "https://www.diarioepoca.com/1398789-la-crecida-de-los-rios-no-da-tregua-ya-son-casi-3900-los-evacuados-y-autoevacuados",
+      "resumen": "El parte chaqueño cuenta 3.889 personas fuera de sus casas y 540 aisladas. El Paraná marcaba 8,10 m en Barranqueras y varias localidades ribereñas están en alerta roja."
     },
     {
       "titulo": "Clausuraron el Paseo de los Pescadores mientras el agua cubre escalinatas y veredas bajas",
@@ -195,32 +216,11 @@
       "resumen": "La Municipalidad puso carteles de cierre en la costanera oeste. Las proyecciones apuntan a 7 metros o más hacia el 12 de enero, cerca de los grandes registros históricos."
     },
     {
-      "titulo": "Santa Fe prepara un cuarto centro de asistencia y una brigada vigila bombas y terraplenes",
-      "fuente": "Mirador Provincial",
-      "fecha": "2026-12-31",
-      "url": "https://www.miradorprovincial.com/2026/12/31/en-santa-fe-preparan-el-cuarto-centro-de-asistencia-y-una-brigada-especial-monitorea-bombas-y-defensas/",
-      "resumen": "El municipio amplió los puntos de bombeo de 54 a 85 y ya asiste a más de 420 personas. Los técnicos evalúan una altura máxima de 7 metros y el comité de riesgo se reúne el sábado."
-    },
-    {
-      "titulo": "Crecida del Paraná: imágenes de la costanera de Santa Fe bajo el agua",
-      "fuente": "Rosario3",
-      "fecha": "2026-12-31",
-      "url": "https://www.rosario3.com/informaciongeneral/crecida-del-parana-las-imagenes-de-la-costanera-de-santa-fe-bajo-agua-20261231-0037.html",
-      "resumen": "El río subió 18 cm en un día hasta 6,09 m y la laguna Setúbal también inunda sectores de la ribera santafesina."
-    },
-    {
       "titulo": "Paso de la Patria: el 85% de la localidad está bajo el agua y podría quedar aislada",
       "fuente": "Canal 26",
       "fecha": "2026-12-30",
       "url": "https://www.canal26.com/clima/2026/12/30/inundaciones-en-corrientes-el-85-de-paso-de-la-patria-esta-bajo-el-agua-y-la-localidad-podria-quedar-completamente-aislada/",
-      "resumen": "Según el intendente, más de 870 familias se autoevacuaron y otras 150 siguen aisladas; el agua cubre unos 800 metros de la Ruta 9 y solo pasan camiones. El Paraná marcó 8,87 m, a 3 cm de la marca de 1992."
-    },
-    {
-      "titulo": "Emergencia hídrica en el Chaco: ya son 3.570 los evacuados y Puerto Vilelas concentra más de la mitad",
-      "fuente": "Diario Norte",
-      "fecha": "2026-12-30",
-      "url": "https://www.diarionorte.com/339161-emergencia-hidrica-en-el-chaco-ya-son-3570-los-evacuados-y-puerto-vilelas-concentra-mas-de-la-mitad",
-      "resumen": "El parte oficial del Chaco suma 404 evacuados más en 24 horas, además de 540 personas aisladas. Puerto Vilelas y Barranqueras están en alerta roja y el Paraná marcó 8,10 m."
+      "resumen": "Según el intendente, más de 870 familias se autoevacuaron y otras 150 siguen aisladas; el agua cubre unos 800 metros de la Ruta 9 y solo pasan camiones."
     }
   ],
   "fuentes_consultadas": [
@@ -237,6 +237,10 @@
     "https://www.ellitoral.com/area-metropolitana/rio-parana-altura-rio-parana-santa-fe-nivel-evacuacion-crecida-parana-rio-salado_0_vaLWxPax9v.html",
     "https://www.unosantafe.com.ar/santa-fe/alarma-la-crecida-santa-fe-el-parana-alcanzo-los-610-metros-y-clausuraron-el-paseo-los-pescadores-n10300530.html",
     "https://www.miradorprovincial.com/2026/12/31/en-santa-fe-preparan-el-cuarto-centro-de-asistencia-y-una-brigada-especial-monitorea-bombas-y-defensas/",
-    "https://www.rosario3.com/informaciongeneral/crecida-del-parana-las-imagenes-de-la-costanera-de-santa-fe-bajo-agua-20261231-0037.html"
+    "https://www.rosario3.com/informaciongeneral/crecida-del-parana-las-imagenes-de-la-costanera-de-santa-fe-bajo-agua-20261231-0037.html",
+    "https://www.eldiarioar.com/sociedad/medio-ambiente/argentina-recibe-2027-inundaciones-rios-desbordados-calor-extremo-provincias-afectadas_1_13768184.html",
+    "https://airedesantafe.com.ar/santa-fe/crecida-del-parana-que-se-espera-los-proximos-dias-y-cuales-son-las-implicancias-un-rio-mas-650-metros-santa-fe-n681943",
+    "https://www.diarioepoca.com/1398789-la-crecida-de-los-rios-no-da-tregua-ya-son-casi-3900-los-evacuados-y-autoevacuados",
+    "https://www.iprofesional.com/actualidad/473905-rio-parana-niveles-criticos-puso-vilo-miles-romper-records-historicos-diciembre-2026"
   ]
 }
