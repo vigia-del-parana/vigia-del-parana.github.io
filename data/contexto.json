@@ -1,6 +1,6 @@
 {
-  "actualizado": "2027-01-01T19:58-03:00",
-  "resumen": "Viernes 1° de enero a la noche: el INA no publicó tabla nueva (la última es del 31/12 y la próxima llega el 5/1), que ve el Paraná en Santa Fe en 6,63 m el 5/1 y 7,04 m el 12/1, y Rosario en 5,40 m el 5/1, por encima de su nivel de evacuación (5,30 m). En el puerto de Santa Fe el río marcó 6,24 m a las 18 h, unos 14 cm más que a esta hora ayer y 54 cm sobre la evacuación; hay 435 personas asistidas en tres centros (se prepara un cuarto en Alto Verde), compuertas cerradas salvo Costanera y noroeste, 54 puntos de bombeo y arreglos de zanjones en el terraplén de El Bañado. Reconquista (6,56 m), Corrientes (8,38 m), Barranqueras, Goya, La Paz y Paraná siguen sobre su evacuación y Rosario sigue en alerta; Itaipú viene cerrando compuertas y Yacyretá sigue vertiendo por los dos brazos, pero ese alivio tarda días en llegar y no hay datos nuevos de las represas desde el 29 y el 30/12.",
+  "actualizado": "2027-01-02T07:58-03:00",
+  "resumen": "Sábado 2 de enero a la mañana: no hay tabla nueva del INA (la última es del 31/12 y la próxima llega el 5/1), que ve el Paraná en Santa Fe en 6,63 m el 5/1 y 7,04 m el 12/1, y Rosario en 5,40 m el 5/1, por encima de su nivel de evacuación (5,30 m). La última lectura que pude confirmar en el puerto de Santa Fe es de 6,24 m (viernes 18 h), 54 cm sobre la evacuación, con más de 420 personas asistidas en tres centros, compuertas cerradas y un Comité de Riesgo que se reúne hoy a las 12. Reconquista, Corrientes, Barranqueras, Goya, La Paz y Paraná siguen sobre su evacuación y Rosario sigue en alerta; Itaipú viene cerrando compuertas y Yacyretá sigue vertiendo por los dos brazos, pero el alivio tarda días en llegar y no hay datos nuevos de las represas desde el 29 y el 30/12.",
   "represas": [
     {
       "nombre": "Itaipú",
@@ -188,6 +188,13 @@
       "resumen": "A las 18 h el puerto marcó 54 cm sobre la evacuación. Hay 245 adultos y 190 menores alojados en tres centros, se amplía Colastiné Norte con 38 módulos y se prepara un cuarto espacio en Alto Verde."
     },
     {
+      "titulo": "Santa Fe convoca al Comité de Riesgo por una creciente del Paraná que podría superar los 7 metros",
+      "fuente": "UNO Santa Fe",
+      "fecha": "2027-01-01",
+      "url": "https://www.unosantafe.com.ar/santa-fe/se-reune-el-comite-riesgo-santa-fe-un-pronostico-creciente-del-rio-parana-superior-7-metros-n10300657.html",
+      "resumen": "Con el río en 6,24 m, 54 cm sobre la evacuación, la Municipalidad reúne este sábado al comité para coordinar la asistencia. El INA ve 6,63 m el 5 de enero y 7,04 m el 12, con máximos de hasta 7,40 m."
+    },
+    {
       "titulo": "Santa Fe: el Paraná sube, las compuertas siguen cerradas y se tapan zanjones en el terraplén de El Bañado",
       "fuente": "UNO Santa Fe",
       "fecha": "2027-01-01",
@@ -214,13 +221,6 @@
       "fecha": "2027-01-01",
       "url": "https://www.eldiarioar.com/sociedad/medio-ambiente/argentina-recibe-2027-inundaciones-rios-desbordados-calor-extremo-provincias-afectadas_1_13768184.html",
       "resumen": "El balance de la Agencia Federal de Emergencias suma más de 23.000 personas afectadas en 43 localidades, con Formosa, Corrientes y Chaco a la cabeza. Se espera que la creciente se intensifique en enero entre Paraná y Rosario."
-    },
-    {
-      "titulo": "Chaco suma casi 3.900 evacuados y autoevacuados con alerta roja en Barranqueras y Puerto Vilelas",
-      "fuente": "Diario Época Corrientes",
-      "fecha": "2026-12-31",
-      "url": "https://www.diarioepoca.com/1398789-la-crecida-de-los-rios-no-da-tregua-ya-son-casi-3900-los-evacuados-y-autoevacuados",
-      "resumen": "El parte chaqueño cuenta 3.889 personas fuera de sus casas y 540 aisladas. El Paraná marcaba 8,10 m en Barranqueras y varias localidades ribereñas están en alerta roja."
     }
   ],
   "fuentes_consultadas": [
@@ -247,6 +247,8 @@
     "https://www.unosantafe.com.ar/santa-fe/el-parana-llego-los-614-metros-santa-fe-hay-435-personas-asistidas-la-crecida-n10300550.html",
     "https://www.reconquistahoy.com/95122-arranco-2027-con-el-rio-126-m-sobre-la-etapa-de-evacuacion-y-las-defensas-resisten-hay-nuevo-pronostico-hidrologico-informe-completo",
     "https://www.diariouno.com.ar/sociedad/inundaciones-corrientes-el-parana-supero-los-8-metros-y-ya-son-mas-1100-los-evacuados-n1631520",
-    "https://www.miradorprovincial.com/2027/01/01/la-crecida-del-parana-ya-dejo-mas-de-60-familias-evacuadas-y-autoevacuadas-en-reconquista/"
+    "https://www.miradorprovincial.com/2027/01/01/la-crecida-del-parana-ya-dejo-mas-de-60-familias-evacuadas-y-autoevacuadas-en-reconquista/",
+    "https://www.unosantafe.com.ar/santa-fe/se-reune-el-comite-riesgo-santa-fe-un-pronostico-creciente-del-rio-parana-superior-7-metros-n10300657.html",
+    "https://www.examedia.com.ar/portada/post/88536033"
   ]
 }
